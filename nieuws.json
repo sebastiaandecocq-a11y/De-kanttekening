@@ -1,65 +1,137 @@
 {
-  "bijgewerkt": "28 Nov 2026 09:58 UTC",
+  "bijgewerkt": "28 Nov 2026 18:07 UTC",
   "artikelen": [
     {
-      "titel": "Bewakers Artsen zonder Grenzen gedood in Gaza, Israël spreekt van Hamas-leden",
-      "beschrijving": "Artsen zonder Grenzen (AzG) heeft vol afschuw gereageerd op een Israëlische aanval op de Gazastrook waarbij twee medewerkers zijn gedood. De hulporganisatie is diep bedroefd en woedend over de dood van de mannen en wil dat Israël ter verantwoording wordt geroepen. Het Israëlische leger erkent de luchtaanval in Gaza-Stad, maar zegt dat de twee in werkelijkheid leden van de gewapende vleugel van Ham",
-      "url": "https://nos.nl/l/2641333",
-      "datum": "8 uur geleden",
-      "regio": "Gaza/Israël",
-      "urgentie": "hoog",
-      "bron": "NOS"
-    },
-    {
-      "titel": "Britse ITV News toont beelden van live aangestuurde aanslag in VK vanuit Irak",
-      "beschrijving": "Er zijn beelden opgedoken waarop te zien is hoe een aanslag in Londen, waarbij brand werd gesticht, live wordt aangestuurd vanuit een loods in de Iraakse hoofdstad Bagdad. De Britse televisiezender ITV News heeft de beelden in handen gekregen. Op de beelden is te zien hoe een man via een videogesprek instructies geeft voor de brandstichting. De jongen die de brand sticht, filmt zijn handelingen. O",
-      "url": "https://nos.nl/l/2641328",
-      "datum": "11 uur geleden",
-      "regio": "Midden-Oosten",
-      "urgentie": "hoog",
-      "bron": "NOS"
-    },
-    {
-      "titel": "Polen wil sneller Russische drones en raketten kunnen neerhalen: 'We kunnen niet wachten'",
-      "beschrijving": "Maar liefst drie Russische raketten kwamen een week geleden neer in het zuidoosten van Polen. En dat op de dag dat internationale media waren uitgenodigd bij een oefening van Europese bondgenoten niet ver van de grens met Oekraïne. \"Dat was zeker geen toeval\", reageerde de Poolse minister van Defensie tegenover de NOS. En voor Polen is de maat nu vol. Na alle Russische schendingen van het luchtrui",
-      "url": "https://nos.nl/l/2641325",
-      "datum": "12 uur geleden",
-      "regio": "Oekraïne",
-      "urgentie": "hoog",
-      "bron": "NOS"
-    },
-    {
-      "titel": "At least six students killed in blast beside school in Afghanistan’s Kunar",
-      "beschrijving": "Official says the figures were preliminary and the casualty numbers could change as more information becomes available.",
-      "url": "https://www.aljazeera.com/news/2026/11/28/students-killed-injured-in-school-explosion-in-afghanistans-kunar-region?traffic_source=rss",
-      "datum": "2 uur geleden",
+      "titel": "Dozens reported killed in series of Myanmar air attacks",
+      "beschrijving": "A wedding party, school, monastery, market and camp for displaced people were bombed.",
+      "url": "https://www.aljazeera.com/news/2026/11/28/dozens-reported-killed-in-series-of-myanmar-air-attacks?traffic_source=rss",
+      "datum": "37 min geleden",
       "regio": "Wereld",
       "urgentie": "hoog",
       "bron": "Al Jazeera"
     },
     {
-      "titel": "Eight killed in Peruvian military helicopter crash",
-      "beschrijving": "The pilot was the sole survivor of the crash during a rescue mission in a remote area known for drug trafficking.",
-      "url": "https://www.bbc.co.uk/news/articles/cwp9d85mlp88o?at_medium=RSS&at_campaign=rss",
-      "datum": "5 uur geleden",
+      "titel": "Dozens killed in Myanmar military strikes on wedding venue and school",
+      "beschrijving": "Air strikes by Myanmar's military government have killed dozens of civilians across the South East Asian nation in recent days.",
+      "url": "https://www.bbc.co.uk/news/articles/cm752q30q5leo?at_medium=RSS&at_campaign=rss",
+      "datum": "1 uur geleden",
       "regio": "Wereld",
       "urgentie": "hoog",
       "bron": "BBC World"
     },
     {
-      "titel": "Acht Peruaanse militairen omgekomen bij helikoptercrash",
-      "beschrijving": "Bij een ongeluk met een helikopter van de luchtmacht van Peru zijn acht militairen om het leven gekomen. Alleen de piloot heeft de crash overleefd. Hij is met onbekende verwondingen naar een ziekenhuis in de hoofdstad Lima gebracht. Het toestel, een Mi-17 van Russische makelij, stortte donderdagavond neer in heuvelachtig gebied in het zuiden van het land. De bemanning had drie militairen opgehaald",
-      "url": "https://nos.nl/l/2641335",
-      "datum": "6 uur geleden",
+      "titel": "Two staff killed in Israeli strike on Gaza medical clinic, MSF says",
+      "beschrijving": "The Israeli military says it targeted \"Hamas terrorists\" in the strike which has been condemned by the World Health Organization.",
+      "url": "https://www.bbc.co.uk/news/articles/cm5y10yydln3o?at_medium=RSS&at_campaign=rss",
+      "datum": "7 uur geleden",
+      "regio": "Gaza/Israël",
+      "urgentie": "hoog",
+      "bron": "BBC World"
+    },
+    {
+      "titel": "Eight killed in Peruvian military helicopter crash",
+      "beschrijving": "The pilot was the sole survivor of the crash during a rescue mission in a remote area known for drug trafficking.",
+      "url": "https://www.bbc.co.uk/news/articles/cwp9d85mlp88o?at_medium=RSS&at_campaign=rss",
+      "datum": "13 uur geleden",
+      "regio": "Wereld",
+      "urgentie": "hoog",
+      "bron": "BBC World"
+    },
+    {
+      "titel": "Aan de vooravond van de verkiezingen worstelt Spanje met de toekomst van het spoor",
+      "beschrijving": "Migratie, economie en wonen. Het zijn de gebruikelijke verkiezingsthema's die ook bij de Spaanse parlementsverkiezingen de boventoon gaan voeren. Maar de Spanjaarden, die morgen vervroegd naar de stembus gaan, zijn daarnaast met een heel ander onderwerp bezig: treinen. Eind vorige maand werd Spanje opgeschrikt door de tweede grote treinramp van dit jaar. Bij de twee ongelukken vielen in totaal 115",
+      "url": "https://nos.nl/l/2641418",
+      "datum": "1 uur geleden",
       "regio": "Wereld",
       "urgentie": "midden",
+      "bron": "NOS"
+    },
+    {
+      "titel": "Advertisement urging end of US military aid to Israel dropped by NBC: Reports",
+      "beschrijving": "The IMEU Policy Project told Al Jazeera it had yet to hear from NBC after reports the advertisement would not air again.",
+      "url": "https://www.aljazeera.com/news/2026/11/28/advertisement-urging-end-of-us-military-aid-to-israel-dropped-by-nbc-reports?traffic_source=rss",
+      "datum": "1 uur geleden",
+      "regio": "Gaza/Israël",
+      "urgentie": "midden",
+      "bron": "Al Jazeera"
+    },
+    {
+      "titel": "Argentina's bid to stop Falklands oil drilling rejected",
+      "beschrijving": "A joint venture between UK-Israeli companies is set to start exploring for oil and gas, but Argentina sought to block it as part of its claim to sovereignty.",
+      "url": "https://www.bbc.co.uk/news/articles/c84gnq3qq9rno?at_medium=RSS&at_campaign=rss",
+      "datum": "5 min geleden",
+      "regio": "Gaza/Israël",
+      "urgentie": "midden",
+      "bron": "BBC World"
+    },
+    {
+      "titel": "Rellen bij protest tegen de regering in Albanië, elf mensen gewond geraakt",
+      "beschrijving": "Een demonstratie in Albanië tegen de regering is uitgelopen op gewelddadige confrontaties met de politie. De betogers eisen het aftreden van premier Edi Rama. Elf mensen zijn door het geweld gewond geraakt. Acht zijn naar het ziekenhuis gebracht, meldt het ministerie van Volksgezondheid in het land. Honderden demonstranten uit het hele land waren vanochtend, ondanks de stromende regen, op de Alban",
+      "url": "https://nos.nl/l/2641415",
+      "datum": "1 uur geleden",
+      "regio": "Wereld",
+      "urgentie": "laag",
+      "bron": "NOS"
+    },
+    {
+      "titel": "Koffers tjokvol wiet: twee Nederlanders opgepakt op luchthaven Boedapest",
+      "beschrijving": "Op de internationale luchthaven van Boedapest zijn woensdag twee Nederlandse mannen aangehouden, nadat zij waren betrapt met 72 kilo marihuana in hun koffer. Volgens de Hongaarse politie was het duo vanuit Bangkok via Doha in Boedapest aangekomen. De drugs zaten verstopt in vier grote koffers, verspreid over 125 vacuüm getrokken verpakkingen. De opsporingsdiensten op de luchthaven kwamen de mannen",
+      "url": "https://nos.nl/l/2641409",
+      "datum": "1 uur geleden",
+      "regio": "Wereld",
+      "urgentie": "laag",
+      "bron": "NOS"
+    },
+    {
+      "titel": "Olieboringen bij Falklandeilanden mogen doorgaan, Argentijnse eis afgewezen",
+      "beschrijving": "Het Internationaal Zeerechttribunaal in Hamburg heeft een eis van Argentinië voor een tijdelijk verbod op het boren naar olie bij de Falklandeilanden afgewezen. Achttien rechters stemden tegen, drie stemden voor. De Falklands zijn sinds 1833 een Brits overzees gebiedsdeel. Het bestuur van de Falklands gaf een Brits-Israëlisch consortium toestemming om bijna 500 kilometer uit de kust naar olie te g",
+      "url": "https://nos.nl/l/2641396",
+      "datum": "3 uur geleden",
+      "regio": "Wereld",
+      "urgentie": "laag",
+      "bron": "NOS"
+    },
+    {
+      "titel": "Piraten van boord na kaping voor Somalische kust, bemanning heeft weer controle over schip",
+      "beschrijving": "Voor de kust van Somalië hebben vanochtend zes gewapende piraten een schip gekaapt. Dat meldt het Europese maritieme veiligheidscentrum voor de Indische Oceaan (MSCIO). Niemand raakte gewond. De piraten zijn niet langer aan boord van het schip, meldt MSCIO in een update. De bemanning heeft inmiddels weer controle over het schip. Hoe dat is gelukt, is niet bekendgemaakt. Eerder trok de bemanning zi",
+      "url": "https://nos.nl/l/2641390",
+      "datum": "4 uur geleden",
+      "regio": "Afrika",
+      "urgentie": "laag",
+      "bron": "NOS"
+    },
+    {
+      "titel": "Stroomvoorziening in VS komt weer op gang na dagenlang noodweer",
+      "beschrijving": "In delen van de Verenigde Staten komt de stroomvoorziening langzaam weer op gang na dagen van hevig noodweer. De afgelopen dagen werden verschillende staten zwaar getroffen door stormen, overstromingen en sneeuwval. Op het hoogtepunt donderdag zaten ruim 900.000 huishoudens zonder stroom. Inmiddels is dat aantal gedaald tot ongeveer 185.000, meldt een website die de stroomstoringen bijhoudt. Voora",
+      "url": "https://nos.nl/l/2641389",
+      "datum": "5 uur geleden",
+      "regio": "VS",
+      "urgentie": "laag",
+      "bron": "NOS"
+    },
+    {
+      "titel": "Identiteit Afghaanse vrouwen steeds verder uitgewist, nu ook geen voornaam meer",
+      "beschrijving": "Niet zonder man naar buiten, niet je stem laten horen als je buiten bent en je volledig bedekkend kleden buiten het huis. Het zijn enkele van de streng-conservatieve regels die de Afghaanse Taliban na hun machtsovername hebben ingevoerd voor vrouwen. Volgens journalistiek onderzoeksplatform Zan Times gaan de Taliban nu nog een stap verder. In het noorden van het land worden de voornamen van vrouwe",
+      "url": "https://nos.nl/l/2641372",
+      "datum": "7 uur geleden",
+      "regio": "Wereld",
+      "urgentie": "laag",
+      "bron": "NOS"
+    },
+    {
+      "titel": "Rusland claimt neerhalen meer dan 1200 Oekraïense drones, deel bij Moskou",
+      "beschrijving": "Rusland heeft vannacht 1246 Oekraïense drones neergehaald. Dat meldt het Russische ministerie van Defensie. Zo'n 462 drones werden gelanceerd richting Moskou. Het grootste deel daarvan werd al op grote afstand van de stad neergehaald, schrijft de burgemeester op Telegram. 123 drones zouden in de buurt van Moskou zijn neergehaald. In de stad Klimovo werd een bus getroffen door een drone, meldt de g",
+      "url": "https://nos.nl/l/2641366",
+      "datum": "7 uur geleden",
+      "regio": "Oekraïne",
+      "urgentie": "laag",
       "bron": "NOS"
     },
     {
       "titel": "Zeker 7 doden en bijna 100 gewonden door explosie bij school in Afghanistan",
       "beschrijving": "Bij een explosie bij een middelbare school in het oosten van Afghanistan zijn zeker zeven leerlingen omgekomen. Ook vielen er bijna honderd gewonden, zeggen de lokale autoriteiten van de provincie Kunar. De cijfers zijn voorlopig, benadrukt het hoofd van het provinciale ziekenhuis. Het gaat om een school in het Anda Ser-gebied in de oostelijke provincie Kunar, aan de grens met Pakistan. De woordvo",
       "url": "https://nos.nl/l/2641356",
-      "datum": "54 min geleden",
+      "datum": "9 uur geleden",
       "regio": "Wereld",
       "urgentie": "laag",
       "bron": "NOS"
@@ -68,103 +140,40 @@
       "titel": "Nederlandse Hitler-bewonderaar in Duitsland veroordeeld wegens aanzetten tot haat",
       "beschrijving": "De 59-jarige neonazi Stefan Wijkamp is in Duitsland veroordeeld tot een voorwaardelijke gevangenisstraf van 8 maanden wegens het verheerlijken van Adolf Hitler. De rechter in Münster acht hem schuldig aan het aanzetten tot haat. De Hitler-lookalike moet daarnaast 1000 euro betalen en opdraaien voor de proceskosten. Wijkamp, afkomstig uit Oosterbeek, verschijnt al langer in het openbaar met kenmerk",
       "url": "https://nos.nl/l/2641344",
-      "datum": "3 uur geleden",
+      "datum": "11 uur geleden",
       "regio": "Wereld",
       "urgentie": "laag",
       "bron": "NOS"
     },
     {
-      "titel": "'Als de Chinese geheime dienst aanklopt, is nee zeggen geen optie'",
-      "beschrijving": "Weken na de onthullingen over de affaire van Nvidia-topman Jensen Huang met een vermeende Chinese spion, houdt de zaak de gemoederen nog altijd bezig. Onderzoeken moeten uitwijzen of er daadwerkelijk bedrijfsgeheimen in handen van de Chinese autoriteiten zijn beland. Hoe dan ook: de Nvidia-affaire is volgens deskundigen slechts het topje van de Chinese spionage-ijsberg. Onder president Xi Jinping ",
-      "url": "https://nos.nl/l/2641338",
-      "datum": "3 uur geleden",
-      "regio": "China/Taiwan",
-      "urgentie": "laag",
-      "bron": "NOS"
-    },
-    {
-      "titel": "Wekdienst 28/11: Partijcongres VVD • World Tour shorttrack in Shanghai",
-      "beschrijving": "Goedemorgen! Vandaag komen in Den Bosch de leden van de VVD bijeen voor het partijcongres. En in Shanghai wordt de World Tour shorttrack geschaatst. Eerst het weer: Vandaag is het droog met eerst ruimte voor de zon, later komt vanuit het westen wat meer bewolking. De maxima liggen tussen 1 en 3 graden. In de nacht naar zondag gaat het regenen. Meer over het weer van de komende dagen in deze video:",
-      "url": "https://nos.nl/l/2641337",
-      "datum": "4 uur geleden",
-      "regio": "Wereld",
-      "urgentie": "laag",
-      "bron": "NOS"
-    },
-    {
-      "titel": "25 jaar cel geëist tegen Canadees die gif verzond aan kwetsbare mensen",
-      "beschrijving": "Aanklagers in Canada hebben 25 jaar cel geëist tegen een man die wereldwijd gif verkocht aan mensen die een einde aan hun leven wilden maken. Kenneth Law (61) heeft bekend dat hij de zelfdodingspakketten verstuurde. Law werd al in de zomer van 2023 opgepakt. Volgens de aanklagers was hij puur uit op financieel gewin. Ze omschreven hem als een gewetenloze crimineel die misbruik maakte van kwetsbare",
-      "url": "https://nos.nl/l/2641330",
-      "datum": "10 uur geleden",
-      "regio": "Wereld",
-      "urgentie": "laag",
-      "bron": "NOS"
-    },
-    {
-      "titel": "Servische Studentenlijst schuift scheikundehoogleraar naar voren als presidentskandidaat",
-      "beschrijving": "Een Servische scheikundeprofessor is in de race om president van Servië te worden. De Studentenlijst, de partij die in oktober de parlementsverkiezingen won, heeft Radomir Saicic (65) naar voren geschoven als presidentskandidaat. Hij kan hierdoor mogelijk de in september opgestapte president Vucic opvolgen. Gisteren werd bekend dat Serviërs op 27 december, over een maand, naar de stembus mogen van",
-      "url": "https://nos.nl/l/2641315",
-      "datum": "12 uur geleden",
-      "regio": "Wereld",
-      "urgentie": "laag",
-      "bron": "NOS"
-    },
-    {
-      "titel": "Gaza’s chess players survive a genocide and rebuild a community",
-      "beschrijving": "Gaza&#039;s chess players are returning to the sport after three years of genocide.",
-      "url": "https://www.aljazeera.com/features/2026/11/28/gazas-chess-players-survive-a-genocide-and-rebuild-a-community?traffic_source=rss",
-      "datum": "16 min geleden",
-      "regio": "Gaza/Israël",
-      "urgentie": "laag",
-      "bron": "Al Jazeera"
-    },
-    {
-      "titel": "Yemen government forces hit Houthi positions as UN warns of hunger crisis",
-      "beschrijving": "About 1.8 million people face emergency levels of hunger in government-held areas, according to the UN.",
-      "url": "https://www.aljazeera.com/news/2026/11/28/yemen-governmen-forces-hit-houthi-positions-as-un-warns-of-hunger-crisis?traffic_source=rss",
-      "datum": "22 min geleden",
-      "regio": "Wereld",
-      "urgentie": "laag",
-      "bron": "Al Jazeera"
-    },
-    {
-      "titel": "What can we learn from successful peace deals? | Episode 2",
-      "beschrijving": "Top conflict negotiators who brokered historic peace deals reveal the secrets to ending intractable wars.",
-      "url": "https://www.aljazeera.com/video/the-art-of-negotiation/2026/11/28/what-can-we-learn-from-successful-peace-deals-episode-2?traffic_source=rss",
-      "datum": "1 uur geleden",
-      "regio": "Wereld",
-      "urgentie": "laag",
-      "bron": "Al Jazeera"
-    },
-    {
-      "titel": "How Israel is fast-tracking data centres in bid to become ‘AI superpower’",
-      "beschrijving": "Israel is looking to data centres to boost its data processing, military strength and global clout.",
-      "url": "https://www.aljazeera.com/news/2026/11/28/how-israel-is-fast-tracking-data-centres-in-bid-to-become-ai-superpower?traffic_source=rss",
+      "titel": "Video shows aftermath of deadly air strike at Myanmar wedding venue",
+      "beschrijving": "A rights group says that at least 21 people have been killed after Myanmar’s military struck a wedding venue.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/11/28/video-shows-aftermath-of-deadly-air-strike-at-myanmar-wedding-venue?traffic_source=rss",
       "datum": "2 uur geleden",
-      "regio": "Gaza/Israël",
+      "regio": "Wereld",
       "urgentie": "laag",
       "bron": "Al Jazeera"
     },
     {
-      "titel": "Zelensky criticises 'strange' Trump-Putin friendship in BBC interview",
-      "beschrijving": "Ukraine's president voices frustration with US and says it is not pushing Russia hard enough in peace talks to end the war.",
-      "url": "https://www.bbc.co.uk/news/articles/c820q9wgrpyyo?at_medium=RSS&at_campaign=rss",
-      "datum": "15 uur geleden",
-      "regio": "Oekraïne",
+      "titel": "US environmental agency says no rise in contamination after Iowa detonation",
+      "beschrijving": "US Army blew up five tonnes of dangerous outdated lead azide used to make munitions.",
+      "url": "https://www.aljazeera.com/news/2026/11/28/us-environmental-agency-says-no-rise-in-contamination-after-iowa-detonation?traffic_source=rss",
+      "datum": "2 uur geleden",
+      "regio": "Wereld",
       "urgentie": "laag",
-      "bron": "BBC World"
+      "bron": "Al Jazeera"
     }
   ],
   "ticker": [
-    "Bewakers Artsen zonder Grenzen gedood in Gaza, Israël spreekt van Hamas-leden",
-    "Britse ITV News toont beelden van live aangestuurde aanslag in VK vanuit Irak",
-    "Polen wil sneller Russische drones en raketten kunnen neerhalen: 'We kunnen niet wachten'",
-    "At least six students killed in blast beside school in Afghanistan’s Kunar",
+    "Dozens reported killed in series of Myanmar air attacks",
+    "Dozens killed in Myanmar military strikes on wedding venue and school",
+    "Two staff killed in Israeli strike on Gaza medical clinic, MSF says",
     "Eight killed in Peruvian military helicopter crash",
-    "Acht Peruaanse militairen omgekomen bij helikoptercrash",
-    "Zeker 7 doden en bijna 100 gewonden door explosie bij school in Afghanistan",
-    "Nederlandse Hitler-bewonderaar in Duitsland veroordeeld wegens aanzetten tot haat",
-    "'Als de Chinese geheime dienst aanklopt, is nee zeggen geen optie'",
-    "Wekdienst 28/11: Partijcongres VVD • World Tour shorttrack in Shanghai"
+    "Aan de vooravond van de verkiezingen worstelt Spanje met de toekomst van het spoor",
+    "Advertisement urging end of US military aid to Israel dropped by NBC: Reports",
+    "Argentina's bid to stop Falklands oil drilling rejected",
+    "Rellen bij protest tegen de regering in Albanië, elf mensen gewond geraakt",
+    "Koffers tjokvol wiet: twee Nederlanders opgepakt op luchthaven Boedapest",
+    "Olieboringen bij Falklandeilanden mogen doorgaan, Argentijnse eis afgewezen"
   ]
 }
