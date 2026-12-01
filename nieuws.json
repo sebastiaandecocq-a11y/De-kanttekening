@@ -1,38 +1,110 @@
 {
-  "bijgewerkt": "30 Nov 2026 20:58 UTC",
+  "bijgewerkt": "01 Dec 2026 09:50 UTC",
   "artikelen": [
     {
-      "titel": "Lebanon arrests Syrian ex-general wanted in connection with chemical weapons attacks",
-      "beschrijving": "Bassam al-Hassan oversaw Syria's chemical weapons programme and was a senior adviser to ousted President Bashar al-Assad.",
-      "url": "https://www.bbc.co.uk/news/articles/cmly74nvjglzo?at_medium=RSS&at_campaign=rss",
-      "datum": "1 uur geleden",
+      "titel": "Zes doden bij nieuwe Amerikaanse aanval op 'drugsboot' Caribische zee",
+      "beschrijving": "Het Amerikaanse leger heeft opnieuw een boot in de Caribische Zee aangevallen. Daarbij zijn gisteren zes mensen gedood, meldt het Amerikaanse Zuidelijke Commando op X. Het leger spreekt van een dodelijke aanval op een zogeheten go-fast boot, die zou hebben gevaren op een bekende drugssmokkelroute. Zoals bij vrijwel alle eerdere acties ontbreekt daarvan elk openbaar bewijs. Het past in een vast pat",
+      "url": "https://nos.nl/l/2641742",
+      "datum": "6 uur geleden",
+      "regio": "Wereld",
+      "urgentie": "hoog",
+      "bron": "NOS"
+    },
+    {
+      "titel": "Israeli settlers target churches in attacks on Palestinian villages",
+      "beschrijving": "US ambassador to Israel condemns attacks on churches in Taybeh and Aboud near Ramallah in the occupied West Bank.",
+      "url": "https://www.aljazeera.com/news/2026/12/1/israeli-settlers-target-churches-in-attacks-on-palestinian-villages?traffic_source=rss",
+      "datum": "7 min geleden",
+      "regio": "Gaza/Israël",
+      "urgentie": "hoog",
+      "bron": "Al Jazeera"
+    },
+    {
+      "titel": "Angry India coach Gambhir attacks ex-cricketers criticising Siraj exclusion",
+      "beschrijving": "&#039;Their opinions don&#039;t hold any value&#039; and &#039;neither have they anything to offer to Indian cricket&#039;, Gautam Gambhir said.",
+      "url": "https://www.aljazeera.com/sports/2026/12/1/angry-india-coach-gambhir-attacks-ex-cricketers-criticising-siraj-exclusion?traffic_source=rss",
+      "datum": "49 min geleden",
+      "regio": "Wereld",
+      "urgentie": "hoog",
+      "bron": "Al Jazeera"
+    },
+    {
+      "titel": "US judge pauses planned firing squad execution of Fort Hood attacker",
+      "beschrijving": "Nidal Hasan was scheduled to be executed Thursday for the 2009 attack in which he killed 13 unarmed soldiers.",
+      "url": "https://www.bbc.co.uk/news/articles/cw30gv1myq3vo?at_medium=RSS&at_campaign=rss",
+      "datum": "0 min geleden",
       "regio": "Wereld",
       "urgentie": "hoog",
       "bron": "BBC World"
     },
     {
-      "titel": "Spain's right wing seeks coalition as PM resigns as party leader over election loss",
-      "beschrijving": "Alberto Núñez Feijóo's People's Party can command a majority in Spain if it works with the anti-immigration Vox.",
-      "url": "https://www.bbc.co.uk/news/articles/cmly52nyq0ldo?at_medium=RSS&at_campaign=rss",
-      "datum": "5 uur geleden",
-      "regio": "Wereld",
-      "urgentie": "midden",
-      "bron": "BBC World"
+      "titel": "Rapport: Rusland deporteerde 38.601 kinderen uit Oekraïne, indoctrinatie in kampen",
+      "beschrijving": "Sinds het begin van de Russische invasie in Oekraïne in 2022 heeft Rusland 38.601 kinderen meegenomen naar Rusland of de door Rusland bezette Krim. Dat blijkt uit een rapport van het humanitaire onderzoekslab van de Amerikaanse Yale-universiteit, dat gisteren werd gepubliceerd. Het werkelijke aantal kinderen dat (tijdelijk) in Rusland en de door Rusland bezette gebieden werd geplaatst, ligt waarsc",
+      "url": "https://nos.nl/l/2641778",
+      "datum": "12 min geleden",
+      "regio": "Oekraïne",
+      "urgentie": "laag",
+      "bron": "NOS"
     },
     {
-      "titel": "What Spain's election means for Europe",
-      "beschrijving": "Spain's is one of a series of elections that could reshape the continent if voters elsewhere follow its lead and embrace parties of the right.",
-      "url": "https://www.bbc.co.uk/news/articles/c9kgmz28x484o?at_medium=RSS&at_campaign=rss",
-      "datum": "1 uur geleden",
+      "titel": "Netflix krijgt boete in Italië vanwege grap over piemel Michelangelo's David",
+      "beschrijving": "Netflix moet een boete betalen van 420.000 euro vanwege een grap in een film over het geslachtsdeel van Michelangelo's beroemde beeldhouwwerk David. De streamingsdienst moet dit bedrag betalen aan het Italiaanse ministerie van cultuur, heeft het hof in Florence bepaald. De grap zit in de actiefilm 6 Underground van Michael Bay uit 2019. Tijdens een achtervolgingsscène scheuren hoofdrolspelers Ryan",
+      "url": "https://nos.nl/l/2641758",
+      "datum": "2 uur geleden",
       "regio": "Wereld",
-      "urgentie": "midden",
-      "bron": "BBC World"
+      "urgentie": "laag",
+      "bron": "NOS"
     },
     {
-      "titel": "Turkse oppositieleider volgt in cel opleiding aan Vrije Universiteit Brussel en haalt diploma",
-      "beschrijving": "Turks oppositieleider en voormalig burgemeester van Istanbul, de 55-jarige Ekrem Imamoglu, heeft in de gevangenis een opleiding aan de Vrije Universiteit Brussel (VUB) gevolgd én een bachelor-diploma behaald. Eerder deze maand verklaarde een Turkse rechtbank de oudere diploma's van Imamoglu nog ongeldig. Een academische titel is cruciaal voor de oppositieleider. In Turkije is een universitair dipl",
+      "titel": "Thomas Noguchi (99), lijkschouwer van Amerikaanse sterren, overleden",
+      "beschrijving": "Thomas Noguchi, de man die bekendstaat als de lijkschouwer van de Amerikaanse sterren, is op 99-jarige leeftijd overleden. Als hoofdlijkschouwer van de regio Los Angeles voerde hij onder meer autopsies uit op Marilyn Monroe, Robert F. Kennedy, Sharon Tate en Natalie Wood. Noguchi verkreeg in 1962 nationale bekendheid toen hij de autopsie op Marilyn Monroe uitvoerde nadat ze dood in bed was gevonde",
+      "url": "https://nos.nl/l/2641757",
+      "datum": "2 uur geleden",
+      "regio": "Wereld",
+      "urgentie": "laag",
+      "bron": "NOS"
+    },
+    {
+      "titel": "Kim Jong-un als eerste Noord-Koreaanse leider sinds 1982 op staatsbezoek in China",
+      "beschrijving": "Na een treinreis van zo'n twintig uur is de Noord-Koreaanse leider Kim Jong-un aangekomen in Peking. Hij reisde met zijn kenmerkende zwaarbewapende en gepantserde trein, die met een gemiddelde snelheid van zo'n 55 kilometer per uur rijdt. Hoewel Xi en Kim elkaar vaker ontmoeten, is dit Kim Jong-uns eerste officiële staatsbezoek aan China. Het laatste Noord-Koreaanse staatsbezoek aan China werd ged",
+      "url": "https://nos.nl/l/2641756",
+      "datum": "2 uur geleden",
+      "regio": "China/Taiwan",
+      "urgentie": "laag",
+      "bron": "NOS"
+    },
+    {
+      "titel": "Ests-Russische grens dicht: 'Ik weet niet wanneer ik mijn familie weer zie'",
+      "beschrijving": "Estland heeft de grensovergangen met Rusland gesloten. Het land had de grenssluitingen al aangekondigd, en sinds 06.00 uur vanochtend zijn alle grensovergangen officieel dicht. Aanleiding zijn sabotageacties waarvan Estland zegt dat Rusland erachter zit. De sluiting heeft grote gevolgen voor Esten, Russen en ook voor Oekraïners. De 75-jarige Russische Tatjana woont vlak bij de grensstad Narva in E",
+      "url": "https://nos.nl/l/2641744",
+      "datum": "4 uur geleden",
+      "regio": "Oekraïne",
+      "urgentie": "laag",
+      "bron": "NOS"
+    },
+    {
+      "titel": "Amerikaanse rechter stelt executie Fort Hood-schutter uit",
+      "beschrijving": "Een Amerikaanse rechter heeft de executie van oud-militair Nidal Hasan tegengehouden. De majoor, die in 2009 dertien militairen doodschoot op een legerbasis, zou deze week geëxecuteerd worden door een vuurpeloton. De executie stond voor donderdag gepland, maar wordt mogelijk met maanden tot jaren uitgesteld. Met een speciale procedure probeert Hasan zijn vonnis aan te vechten. De rechtbank wil hem",
+      "url": "https://nos.nl/l/2641741",
+      "datum": "8 uur geleden",
+      "regio": "Wereld",
+      "urgentie": "laag",
+      "bron": "NOS"
+    },
+    {
+      "titel": "Rihanna blikt terug op schietpartij bij woning: 'Kogel miste mijn hoofd op paar centimeters'",
+      "beschrijving": "Zangeres Rihanna heeft voor het eerst publiekelijk gereageerd op de schietpartij bij haar huis in Los Angeles eerder dit jaar. In een interview in haar geboorteland Barbados vertelde ze dat een kogel haar op slechts een paar centimeters miste. De 38-jarige zangeres vertelde dat haar huis en een trailer op haar terrein op 8 maart meerdere keren werden beschoten. Daarbij ontdekte ze een kogelgat vla",
+      "url": "https://nos.nl/l/2641735",
+      "datum": "11 uur geleden",
+      "regio": "Wereld",
+      "urgentie": "laag",
+      "bron": "NOS"
+    },
+    {
+      "titel": "Prominente Turkse oppositiepoliticus haalt in cel academische titel aan Vrije Universiteit Brussel",
+      "beschrijving": "Turks oppositiepoliticus en voormalig burgemeester van Istanbul, de 55-jarige Ekrem Imamoglu, heeft in de gevangenis een opleiding aan de Vrije Universiteit Brussel (VUB) gevolgd én een bachelor-diploma behaald. Eerder deze maand verklaarde een Turkse rechtbank de oudere diploma's van Imamoglu nog ongeldig. Een academische titel is cruciaal voor de oppositieleider. In Turkije is een universitair d",
       "url": "https://nos.nl/l/2641729",
-      "datum": "33 min geleden",
+      "datum": "13 uur geleden",
       "regio": "Europa",
       "urgentie": "laag",
       "bron": "NOS"
@@ -41,157 +113,85 @@
       "titel": "Poolse president blokkeert versoepeling van abortuswet",
       "beschrijving": "De Poolse president Nawrocki heeft twee wetten tegengehouden die de strenge abortuswetgeving in zijn land hadden moeten versoepelen. Het ene voorstel ging over het toestaan van abortus bij een foetus met een afwijking, het andere over het niet-strafbaar stellen van hulp aan vrouwen die een abortus willen. Premier Tusk en voorzitter Czarzasty van het parlement bekritiseerden de veto's. Czarzasty no",
       "url": "https://nos.nl/l/2641728",
-      "datum": "55 min geleden",
+      "datum": "13 uur geleden",
       "regio": "Wereld",
       "urgentie": "laag",
       "bron": "NOS"
     },
     {
-      "titel": "Hoe een 'perfecte storm' door de Franse economie raast",
-      "beschrijving": "Wie de economische cijfers van Frankrijk op een rij zet, ziet wat veel Fransen al in hun portemonnee voelen: de economie staat er beroerd voor. Licht aan het einde van de tunnel is niet in zicht. De toch al torenhoge staatsschuld en het begrotingstekort lopen verder op en eind vorige week werd bekend dat het land officieel in een recessie is beland. Daarmee komt voor burgers ook de koopkracht verd",
-      "url": "https://nos.nl/l/2641720",
+      "titel": "UN investigation says Israel committed war crimes in Lebanon",
+      "beschrijving": "This is a breaking news story.",
+      "url": "https://www.aljazeera.com/news/2026/12/1/un-says-israel-may-have-committed-war-crimes-in-lebanon-since-march-2026?traffic_source=rss",
+      "datum": "32 min geleden",
+      "regio": "Gaza/Israël",
+      "urgentie": "laag",
+      "bron": "Al Jazeera"
+    },
+    {
+      "titel": "US kills six people in strike on suspected ‘narco-vessel’ in Caribbean",
+      "beschrijving": "The US military says it killed six people in a strike on a suspected drug trafficking boat in the Caribbean Sea.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/1/us-kills-six-people-in-strike-on-suspected-narco-vessel-in-caribbean?traffic_source=rss",
       "datum": "1 uur geleden",
       "regio": "Wereld",
       "urgentie": "laag",
-      "bron": "NOS"
+      "bron": "Al Jazeera"
     },
     {
-      "titel": "Twee dakloze Albanezen bekennen inbraak in koninklijk landhuis van William en Kate",
-      "beschrijving": "Twee Albanese daklozen hebben schuld bekend aan een inbraak in het landhuis van de Britse prins William en prinses Catherine. In de rechtbank toonden zij berouw voor hun daad. De 34-jarige Mirgen Doku en 32-jarige Arilen Ndoci maakten bij de inbraak zes manchetknopen en een klok buit. \"Ik ben schuldig en het spijt me enorm\", zei Ndoci via een tolk. \"Hetzelfde geldt voor mij, ik vraag om vergeving\"",
-      "url": "https://nos.nl/l/2641719",
+      "titel": "Israel’s Eisenkot speaks with Trump amid push to form government",
+      "beschrijving": "The former military chief discusses Iran in first known conversation with the US president.",
+      "url": "https://www.aljazeera.com/news/2026/12/1/israels-eisenkot-speaks-with-trump-amid-push-to-form-government?traffic_source=rss",
       "datum": "2 uur geleden",
-      "regio": "Wereld",
+      "regio": "Gaza/Israël",
       "urgentie": "laag",
-      "bron": "NOS"
+      "bron": "Al Jazeera"
     },
     {
-      "titel": "Ulf Kristersson herbenoemd als premier van Zweden",
-      "beschrijving": "Ulf Kristersson is drie maanden na de verkiezingen in het parlement herkozen tot premier van Zweden. Zijn conservatief-liberale partij Moderaterna vormt samen met de Centrumpartij, de Christendemocraten en de Liberalen een rechtse minderheidscoalitie die de naam 'samenwerkingsregering' heeft gekregen. \"We nemen gezamenlijk de taak op ons om een samenwerkingsregering te vormen voor groei en welzijn",
-      "url": "https://nos.nl/l/2641712",
-      "datum": "2 uur geleden",
-      "regio": "VS",
-      "urgentie": "laag",
-      "bron": "NOS"
-    },
-    {
-      "titel": "Steenrijke Nigeriaan maakt continent trots met grootste Afrikaanse beursgang ooit",
-      "beschrijving": "De Nigeriaanse miljardair Aliko Dangote, de rijkste man van Afrika, brengt morgen zijn olieraffinaderij naar de beurs. Met een verwachte opbrengst van bijna 2 miljard euro zou het de grootste beursgang ooit zijn op het Afrikaanse continent. Dangote is de trots van Afrika, maar er is ook kritiek op zijn machtspositie. De 69-jarige Dangote komt uit een rijke Nigeriaanse zakenfamilie. Zelf bouwde hij",
-      "url": "https://nos.nl/l/2641705",
+      "titel": "An Iran-US deal is still possible",
+      "beschrijving": "But it needs concerted international effort and persuasion to materialise.",
+      "url": "https://www.aljazeera.com/opinions/2026/12/1/an-iran-us-deal-is-still-possible?traffic_source=rss",
       "datum": "3 uur geleden",
-      "regio": "Wereld",
+      "regio": "Iran",
       "urgentie": "laag",
-      "bron": "NOS"
+      "bron": "Al Jazeera"
     },
     {
-      "titel": "EU steunt Nederland in strijd tegen Amerikaanse 'anti-ASML-wet'",
-      "beschrijving": "De Europese Unie wil alles op alles zetten om te voorkomen dat de Amerikaanse Match-wet van kracht wordt. Met die wet verplichten de Amerikanen Nederland en andere Europese landen de export van geavanceerde apparatuur in te perken. Hoogwaardige technologie van onder meer ASML zou niet meer aan China geleverd mogen worden. Nederland kreeg in Brussel brede steun voor het verzet tegen het ingaan van ",
-      "url": "https://nos.nl/l/2641702",
-      "datum": "4 uur geleden",
+      "titel": "Cosmetics a luxury for Palestinians in Gaza as shortages bite",
+      "beschrijving": "As prices soar and supplies dwindle, women in Gaza struggle to afford cosmetics once part of their daily routines.",
+      "url": "https://www.aljazeera.com/news/2026/12/1/cosmetics-a-luxury-for-palestinians-in-gaza-as-shortages-bite?traffic_source=rss",
+      "datum": "3 uur geleden",
+      "regio": "Gaza/Israël",
+      "urgentie": "laag",
+      "bron": "Al Jazeera"
+    },
+    {
+      "titel": "Nvidia's Huang faces national security questions from Congress over alleged China spy",
+      "beschrijving": "The Nvidia CEO's questioning could become a politically tricky subject for Donald Trump.",
+      "url": "https://www.bbc.co.uk/news/articles/cv5y1l4k1gwdo?at_medium=RSS&at_campaign=rss",
+      "datum": "1 uur geleden",
       "regio": "China/Taiwan",
       "urgentie": "laag",
-      "bron": "NOS"
+      "bron": "BBC World"
     },
     {
-      "titel": "Eerste dag proces ex-president Duterte met spanning bekeken op de Filipijnen",
-      "beschrijving": "Op de Filipijnen waren vandaag alle ogen gericht op Den Haag. Op televisies in het land domineerde het beeld van de zittingszaal van het Internationaal Strafhof (ICC) in Den Haag, waar de strafzaak tegen oud-president Rodrigo Duterte (81) begon. Hij wordt vervolgd voor misdaden tegen de menselijkheid. De oud-president staat terecht voor 85 moorden tussen 2011 en 2019, al is dat volgens de aanklage",
-      "url": "https://nos.nl/l/2641700",
-      "datum": "4 uur geleden",
-      "regio": "Wereld",
-      "urgentie": "laag",
-      "bron": "NOS"
-    },
-    {
-      "titel": "Franse Europarlementariër Hassan veroordeeld voor verheerlijken terrorisme",
-      "beschrijving": "In Frankrijk is politica Rima Hassan veroordeeld tot een voorwaardelijke gevangenisstraf van zes maanden. De Palestijnse-Franse Europarlementariër is schuldig bevonden aan het verheerlijken van terrorisme. Aanleiding voor de veroordeling was een bericht op X waarin de 34-jarige Hassan de veroordeelde Japanse terrorist Kozo Okamoto aanhaalde. Hij pleegde in 1972 een aanslag op de luchthaven van Tel",
-      "url": "https://nos.nl/l/2641695",
-      "datum": "5 uur geleden",
-      "regio": "Europa",
-      "urgentie": "laag",
-      "bron": "NOS"
-    },
-    {
-      "titel": "Hit van Duitse schlagerzanger Heino leidt tot ophef door teksten uit nazi-lied",
-      "beschrijving": "De 87-jarige Duitse schlagerzanger Heino heeft met het nummer Erika een nieuwe hit te pakken: sinds gisteren staat het nummer op 1 bij iTunes in Duitsland. Maar onomstreden is het nummer niet. Want al gaat Heino's nummer naar eigen zeggen over de Lüneburger Heide, de eerste regels zijn precies dezelfde als die van een bekend soldatenlied uit nazi-Duitsland. En dat zorgt in Duitsland voor commotie.",
-      "url": "https://nos.nl/l/2641688",
-      "datum": "6 uur geleden",
-      "regio": "Wereld",
-      "urgentie": "laag",
-      "bron": "NOS"
-    },
-    {
-      "titel": "Germany, Italy caution Ukraine on widening war after Libya, Baltic strikes",
-      "beschrijving": "European states reiterate support for Kyiv but say they fear broader escalation of conflict with Russia.",
-      "url": "https://www.aljazeera.com/news/2026/11/30/germany-italy-caution-ukraine-on-widening-war-after-libya-baltic-strikes?traffic_source=rss",
-      "datum": "1 uur geleden",
+      "titel": "Estonia's border shutdown with Russia poses dilemma for families",
+      "beschrijving": "Estonia has shut its road and pedestrian border crossings with Russia for at least six months over national security concerns.",
+      "url": "https://www.bbc.co.uk/news/articles/ck0531v1551yo?at_medium=RSS&at_campaign=rss",
+      "datum": "11 uur geleden",
       "regio": "Oekraïne",
-      "urgentie": "laag",
-      "bron": "Al Jazeera"
-    },
-    {
-      "titel": "Los Angeles residents receive evacuation warnings ahead of US winter storm",
-      "beschrijving": "Authorities warn residents to take precautions as heavy rain brings potentially dangerous flash flooding to region.",
-      "url": "https://www.aljazeera.com/news/2026/11/30/los-angeles-residents-receive-evacuation-warnings-ahead-of-us-winter-storm?traffic_source=rss",
-      "datum": "1 uur geleden",
-      "regio": "Wereld",
-      "urgentie": "laag",
-      "bron": "Al Jazeera"
-    },
-    {
-      "titel": "Bolivia deploys army nationwide amid strike over diesel price hike",
-      "beschrijving": "Bolivia&#039;s ⁠transport unions announce that the strike will be indefinite and ⁠nationwide.",
-      "url": "https://www.aljazeera.com/news/2026/11/30/bolivia-deploys-army-nationwide-amid-strike-over-diesel-price-hike?traffic_source=rss",
-      "datum": "2 uur geleden",
-      "regio": "Wereld",
-      "urgentie": "laag",
-      "bron": "Al Jazeera"
-    },
-    {
-      "titel": "Can Eisenkot break Israel’s political deadlock?",
-      "beschrijving": "The prime minister-designate faces a December 6 deadline to form a coalition.",
-      "url": "https://www.aljazeera.com/video/inside-story/2026/11/30/can-eisenkot-break-israels-political-deadlock?traffic_source=rss",
-      "datum": "2 uur geleden",
-      "regio": "Gaza/Israël",
-      "urgentie": "laag",
-      "bron": "Al Jazeera"
-    },
-    {
-      "titel": "French court finds MEP Rima Hassan guilty of glorifying ‘terrorism’",
-      "beschrijving": "Paris court hands down six-month suspended prison sentence over social media post on 1972 airport attack in Israel.",
-      "url": "https://www.aljazeera.com/news/2026/11/30/french-court-finds-mep-rima-hassan-guilty-of-glorifying-terrorism?traffic_source=rss",
-      "datum": "2 uur geleden",
-      "regio": "Gaza/Israël",
-      "urgentie": "laag",
-      "bron": "Al Jazeera"
-    },
-    {
-      "titel": "Board of Peace officials due to brief Trump on Gaza stabilization force",
-      "beschrijving": "Board of Peace envoy Mladenov says Israel has approved an initial deployment of the International Stabilization Force.",
-      "url": "https://www.aljazeera.com/news/2026/11/30/kosovo-albania-and-morocco-sign-onto-board-of-peace-gaza-force?traffic_source=rss",
-      "datum": "2 uur geleden",
-      "regio": "Gaza/Israël",
-      "urgentie": "laag",
-      "bron": "Al Jazeera"
-    },
-    {
-      "titel": "New Israeli government is opportunity for reset, Unrwa chief tells BBC",
-      "beschrijving": "Christian Saunders also says that a pilot project to allow a so-called International Stabilisation Force into Gaza could work if done properly.",
-      "url": "https://www.bbc.co.uk/news/articles/cm2l5pxvw0xlo?at_medium=RSS&at_campaign=rss",
-      "datum": "2 uur geleden",
-      "regio": "Gaza/Israël",
       "urgentie": "laag",
       "bron": "BBC World"
     }
   ],
   "ticker": [
-    "Lebanon arrests Syrian ex-general wanted in connection with chemical weapons attacks",
-    "Spain's right wing seeks coalition as PM resigns as party leader over election loss",
-    "What Spain's election means for Europe",
-    "Turkse oppositieleider volgt in cel opleiding aan Vrije Universiteit Brussel en haalt diploma",
-    "Poolse president blokkeert versoepeling van abortuswet",
-    "Hoe een 'perfecte storm' door de Franse economie raast",
-    "Twee dakloze Albanezen bekennen inbraak in koninklijk landhuis van William en Kate",
-    "Ulf Kristersson herbenoemd als premier van Zweden",
-    "Steenrijke Nigeriaan maakt continent trots met grootste Afrikaanse beursgang ooit",
-    "EU steunt Nederland in strijd tegen Amerikaanse 'anti-ASML-wet'"
+    "Zes doden bij nieuwe Amerikaanse aanval op 'drugsboot' Caribische zee",
+    "Israeli settlers target churches in attacks on Palestinian villages",
+    "Angry India coach Gambhir attacks ex-cricketers criticising Siraj exclusion",
+    "US judge pauses planned firing squad execution of Fort Hood attacker",
+    "Rapport: Rusland deporteerde 38.601 kinderen uit Oekraïne, indoctrinatie in kampen",
+    "Netflix krijgt boete in Italië vanwege grap over piemel Michelangelo's David",
+    "Thomas Noguchi (99), lijkschouwer van Amerikaanse sterren, overleden",
+    "Kim Jong-un als eerste Noord-Koreaanse leider sinds 1982 op staatsbezoek in China",
+    "Ests-Russische grens dicht: 'Ik weet niet wanneer ik mijn familie weer zie'",
+    "Amerikaanse rechter stelt executie Fort Hood-schutter uit"
   ]
 }
