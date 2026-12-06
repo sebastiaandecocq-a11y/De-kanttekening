@@ -1,29 +1,83 @@
 {
-  "bijgewerkt": "06 Dec 2026 03:49 UTC",
+  "bijgewerkt": "06 Dec 2026 13:01 UTC",
   "artikelen": [
     {
-      "titel": "Pakistan doodt gijzelnemers bij kopermijn, aanvallers schieten acht gijzelaars dood",
-      "beschrijving": "Bij een gijzeling in een Pakistaanse mijn zijn acht gijzelaars gedood. Volgens de regering van Pakistan zijn het twee Zuid-Afrikanen, een Australiër en vijf Pakistanen. De zeven gijzelnemers zijn doodgeschoten door een speciale eenheid. In het vuurgevecht kwam ook een militair om het leven. Gewapende mannen vielen vanochtend een koper- en goudmijn aan in de zuidwestelijke provincie Beloetsjistan. ",
-      "url": "https://nos.nl/l/2642476",
-      "datum": "6 uur geleden",
+      "titel": "Israël doodt leider gewapende tak Hamas bij luchtaanval Gaza",
+      "beschrijving": "Israël zegt het hoofd van de gewapende tak van Hamas te hebben gedood. Nafez Sabih kwam vannacht om bij een luchtaanval op Gaza-Stad, staat in een gezamenlijke verklaring van het Israëlische leger en de binnenlandse inlichtingendienst, Shin Bet. Sabih had de afgelopen jaren sleutelposities binnen de terroristische organisatie. Zo was hij onder meer hoofd van de inlichtingendienst van Hamas. Daarna",
+      "url": "https://nos.nl/l/2642534",
+      "datum": "3 uur geleden",
+      "regio": "Gaza/Israël",
+      "urgentie": "hoog",
+      "bron": "NOS"
+    },
+    {
+      "titel": "Russische bombardementen intensiveren maar aan de frontlinie winnen de Oekraïners",
+      "beschrijving": "In Oekraïne gaat geen dag voorbij zonder dat er burgers sterven door Russische raketten en drones. Iedere maand vallen er meer burgerslachtoffers dan de voorgaande. De Russen hopen dat de steeds heviger bombardementen de Oekraïners tot het besef zullen brengen, dat ze hun verzet moeten opgeven. Het tegendeel is het geval, zeker wat het Oekraïense leger betreft. Dat heeft dit jaar meer grondgebied ",
+      "url": "https://nos.nl/l/2642504",
+      "datum": "7 uur geleden",
+      "regio": "Oekraïne",
+      "urgentie": "hoog",
+      "bron": "NOS"
+    },
+    {
+      "titel": "Surfer in Australië overleden na haaiaanval, bekenden zagen het vanaf het strand",
+      "beschrijving": "Een surfer is om het leven gekomen nadat hij was aangevallen door een haai voor de zuidoostkust van Australië. De politie meldt dat menselijke resten zijn gevonden en een deel van een surfplank. Vermoedelijk zijn ze van de vermiste surfer, een man van in de 20. Vanochtend kregen de hulpdiensten een melding binnen dat een surfer was aangevallen door een haai en niet meer boven water was gekomen, sc",
+      "url": "https://nos.nl/l/2642501",
+      "datum": "8 uur geleden",
       "regio": "Wereld",
       "urgentie": "hoog",
       "bron": "NOS"
     },
     {
-      "titel": "New Yorkers march to honour Chinese chef killed in subway attack",
-      "beschrijving": "The fatal beating of Jacky Liang Jiecai has prompted calls for justice and accountability in New York.",
-      "url": "https://www.aljazeera.com/news/2026/12/6/new-yorkers-march-to-honour-chinese-chef-killed-in-subway-attack?traffic_source=rss",
-      "datum": "2 uur geleden",
+      "titel": "Aanvallers Pakistan schieten acht gijzelaars dood, onder wie buitenlanders",
+      "beschrijving": "Bij een gijzeling in een Pakistaanse mijn zijn acht gijzelaars gedood. Volgens de regering van Pakistan zijn het twee Zuid-Afrikanen, een Australiër en vijf Pakistanen. De zeven gijzelnemers zijn doodgeschoten door een speciale eenheid. In het vuurgevecht kwam ook een militair om het leven. Gewapende mannen vielen vanochtend een koper- en goudmijn aan in de zuidwestelijke provincie Beloetsjistan. ",
+      "url": "https://nos.nl/l/2642476",
+      "datum": "16 uur geleden",
+      "regio": "Wereld",
+      "urgentie": "hoog",
+      "bron": "NOS"
+    },
+    {
+      "titel": "Is Iran using Oman cove smugglers as cover for attacks on Hormuz ships?",
+      "beschrijving": "Attacks near Oman&#039;s Khasab have surged since October, with Iranian craft reportedly hiding among smugglers&#039; speedboats.",
+      "url": "https://www.aljazeera.com/news/2026/12/6/is-iran-using-oman-cove-smugglers-as-cover-for-attacks-on-hormuz-ships?traffic_source=rss",
+      "datum": "41 min geleden",
+      "regio": "Iran",
+      "urgentie": "hoog",
+      "bron": "Al Jazeera"
+    },
+    {
+      "titel": "New Yorkers demand justice after Chinese chef dies from subway attack",
+      "beschrijving": "New Yorkers demand justice after Chinese chef dies from subway attack",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/new-yorkers-demand-justice-after-chinese-chef-dies-from-subway-attack?traffic_source=rss",
+      "datum": "1 uur geleden",
       "regio": "Wereld",
       "urgentie": "hoog",
       "bron": "Al Jazeera"
     },
     {
+      "titel": "Hamas military chief killed in overnight Gaza strike",
+      "beschrijving": "The IDF says Nafez Sabih, the head of Hamas's military wing, was killed \"to remove the threat he posed\".",
+      "url": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss",
+      "datum": "44 min geleden",
+      "regio": "Gaza/Israël",
+      "urgentie": "hoog",
+      "bron": "BBC World"
+    },
+    {
       "titel": "US military executes Fort Hood attacker by firing squad",
       "beschrijving": "The execution, the first carried out by the US military since 1961, had been the subject of a years-long legal battle.",
       "url": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
-      "datum": "6 uur geleden",
+      "datum": "15 uur geleden",
+      "regio": "Wereld",
+      "urgentie": "hoog",
+      "bron": "BBC World"
+    },
+    {
+      "titel": "Surfer dies in shark attack in eastern Australia",
+      "beschrijving": "Police said the remains of a man in his 20s were found during a search and rescue mission at Handkerchief beach in New South Wales.",
+      "url": "https://www.bbc.co.uk/news/articles/cqg7le3xp31eo?at_medium=RSS&at_campaign=rss",
+      "datum": "9 uur geleden",
       "regio": "Wereld",
       "urgentie": "hoog",
       "bron": "BBC World"
@@ -32,25 +86,52 @@
       "titel": "Three foreigners among eight killed in militant attack on Pakistan mine",
       "beschrijving": "Dozens more were held hostage in the attack on the Reko Diq mining project in Balochistan.",
       "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
-      "datum": "28 min geleden",
+      "datum": "9 uur geleden",
       "regio": "Wereld",
       "urgentie": "hoog",
       "bron": "BBC World"
     },
     {
-      "titel": "Greece tax site temporarily taken offline over cyber-attack",
-      "beschrijving": "Greek authorities are investigating the extent and the origins of the hack, which targeted government systems.",
-      "url": "https://www.bbc.co.uk/news/articles/c615ex72kw9ko?at_medium=RSS&at_campaign=rss",
-      "datum": "7 uur geleden",
+      "titel": "Meta verwijdert opnieuw 750.000 accounts van minderjarigen uit Australië",
+      "beschrijving": "Meta heeft sinds juli 750.000 accounts van minderjarigen uit Australië verwijderd. In totaal heeft het moederbedrijf van onder meer Facebook en Instagram dit jaar 1,5 miljoen accounts verwijderd, als gevolg van de nieuwe socialemediawet in het land. De Australische minister van Communicatie is tevreden over de vooruitgang, maar stelt dat socialemediaplatforms meer moeten doen, schrijft de Australi",
+      "url": "https://nos.nl/l/2642554",
+      "datum": "0 min geleden",
       "regio": "Wereld",
-      "urgentie": "hoog",
-      "bron": "BBC World"
+      "urgentie": "laag",
+      "bron": "NOS"
+    },
+    {
+      "titel": "Wekdienst 6/12: COC bestaat 80 jaar • Demonstratie voor Internationaal Strafhof",
+      "beschrijving": "Goedemorgen! In Den Haag wordt vandaag gedemonstreerd voor de toekomst van het Internationaal Strafhof, en vanavond weet het Nederlands elftal tegen wie er gespeeld moet worden voor de EK-kwalificatie. Eerst het weer: Vandaag verloopt grijs met bewolking of mist. Vooral in het noorden valt er motregen. Alleen in het zuidoosten is kans op een beetje zon. Bij weinig wind wordt het 3 tot 9 graden. He",
+      "url": "https://nos.nl/l/2642514",
+      "datum": "5 uur geleden",
+      "regio": "Europa",
+      "urgentie": "laag",
+      "bron": "NOS"
+    },
+    {
+      "titel": "Podcast De Dag: Van onze correspondent... Gülsah Ercetin (Turkije)",
+      "beschrijving": "Van onze correspondent is een serie van de makers van podcast De Dag. Iedere zondag maken we kennis met een van de correspondenten van de NOS, het land waar ze wonen en de verhalen die wat hen betreft meer aandacht verdienen. Vandaag: Gülsah Ercetin, onze correspondent in Turkije. Luister hier: Deze aflevering van De Dag luister je via NPO Luister en alle andere podcastapps. Bevalt het? Vergeet je",
+      "url": "https://nos.nl/l/2642507",
+      "datum": "7 uur geleden",
+      "regio": "Midden-Oosten",
+      "urgentie": "laag",
+      "bron": "NOS"
+    },
+    {
+      "titel": "Rusland test grenzen van artikel 5 in Zwarte Zee, 'NAVO worstelt met reactie'",
+      "beschrijving": "Niet de Straat van Hormuz, maar de Zwarte Zee is op dit moment de gevaarlijkste zee ter wereld voor de commerciële scheepvaart. Oekraïne en Rusland vallen veelvuldig schepen aan, maar met name Rusland heeft het aantal droneaanvallen op koopvaardijschepen de afgelopen tijd opgeschroefd. Ook deze week claimde Rusland de verantwoordelijkheid voor de aanval op twee tankers in de Zwarte Zee. Steeds vak",
+      "url": "https://nos.nl/l/2642506",
+      "datum": "7 uur geleden",
+      "regio": "Oekraïne",
+      "urgentie": "laag",
+      "bron": "NOS"
     },
     {
       "titel": "Braziliaanse oud-president Bolsonaro ontslagen uit ziekenhuis, terug in huisarrest",
       "beschrijving": "De oud-president van Brazilië, Jair Bolsonaro, is gisteren ontslagen uit het ziekenhuis, meldt persbureau Reuters op basis van een medische verklaring. Hij werd daar ruim twee weken geleden opgenomen. Bolsonaro (71) zal thuis verder herstellen. De oud-president heeft huisarrest. Zo zit hij een gevangenisstraf uit van 27 jaar. Die kreeg hij opgelegd, omdat hij heeft geprobeerd een staatsgreep te pl",
       "url": "https://nos.nl/l/2642500",
-      "datum": "1 uur geleden",
+      "datum": "10 uur geleden",
       "regio": "Wereld",
       "urgentie": "laag",
       "bron": "NOS"
@@ -59,130 +140,58 @@
       "titel": "MI6: wereld moet zich voorbereiden op complexe cyberverstoringen door AI",
       "beschrijving": "De chef van de Britse inlichtingendienst MI6 heeft gewaarschuwd dat de wereld zich moet voorbereiden op \"een periode van grootschalige en complexe cyberverstoringen\" door de opkomst van kunstmatige intelligentie. In een onaangekondigde toespraak op het Doha Forum in Qatar zei het hoofd van de Britse buitenlandse inlichtingendienst, Blaise Metreweli, dat AI wordt gebruikt \"om conflicten te versnell",
       "url": "https://nos.nl/l/2642478",
-      "datum": "6 uur geleden",
+      "datum": "15 uur geleden",
       "regio": "Wereld",
       "urgentie": "laag",
       "bron": "NOS"
     },
     {
-      "titel": "Snelst groeiende hiv-epidemie ter wereld op eilandstaat Fiji",
-      "beschrijving": "De straten van Suva, de hoofdstad van Fiji in de Stille Oceaan, zijn ver verwijderd van de idyllische stranden. Hier heeft een drugscrisis de snelst groeiende hiv-epidemie ter wereld veroorzaakt. Het probleem is zo groot dat de regering de noodtoestand heeft afgekondigd. Fiji, een archipel op 2500 kilometer van de Australische oostkust, bestaat uit honderden eilanden en atollen. Er wonen minder da",
-      "url": "https://nos.nl/l/2642472",
-      "datum": "7 uur geleden",
+      "titel": "WHO warns violence in DRC making it ‘nearly impossible’ to contain Ebola",
+      "beschrijving": "WHO chief says two drivers transporting supplies for the Ebola outbreak were killed in armed attack.",
+      "url": "https://www.aljazeera.com/news/2026/12/6/who-warns-violence-in-drc-making-it-nearly-impossible-to-contain-ebola?traffic_source=rss",
+      "datum": "12 min geleden",
       "regio": "Wereld",
       "urgentie": "laag",
-      "bron": "NOS"
+      "bron": "Al Jazeera"
     },
     {
-      "titel": "Fort Hood-schutter Nidal Hasan geëxecuteerd door vuurpeloton",
-      "beschrijving": "Op de Texaanse legerbasis Fort Hood is de 56-jarige Nidal Hasan geëxecuteerd, de voormalige majoor die in 2009 op diezelfde basis 13 collega's doodschoot. Hij werd om 20.15 uur (Nederlandse tijd) gedood door een vuurpeloton. Het was de eerste keer sinds 1961 dat het Amerikaanse leger de doodstraf uitvoerde, en de eerste keer sinds 1945 dat de doodstraf via een vuurpeloton werd voltrokken. De execu",
-      "url": "https://nos.nl/l/2642466",
-      "datum": "8 uur geleden",
-      "regio": "Afrika",
+      "titel": "Who is Ebba Busch, Sweden’s new pro-Israel foreign minister?",
+      "beschrijving": "Busch is a vocal supporter of Israel and previously advocated for recognising Jerusalem as Israel&#039;s capital.",
+      "url": "https://www.aljazeera.com/news/2026/12/6/who-is-ebba-busch-swedens-new-pro-israel-foreign-minister?traffic_source=rss",
+      "datum": "1 uur geleden",
+      "regio": "Gaza/Israël",
       "urgentie": "laag",
-      "bron": "NOS"
+      "bron": "Al Jazeera"
     },
     {
-      "titel": "Konvooi Venezolaanse oppositieleider Machado bekogeld",
-      "beschrijving": "Een konvooi auto's van de Venezolaanse oppositieleider María Corina Machado is aangevallen en bekogeld door aanhangers van oud-president Nicolas Maduro, zo melden Venezolaanse media en persbureau Reuters. Daarbij zou niemand gewond zijn geraakt. Het is de eerste keer dat er fysiek geweld is gebruikt tegen oppositiepolitici sinds de terugkeer van Machado naar het land, in oktober. Zij was gevlucht ",
-      "url": "https://nos.nl/l/2642437",
-      "datum": "10 uur geleden",
-      "regio": "Wereld",
-      "urgentie": "laag",
-      "bron": "NOS"
-    },
-    {
-      "titel": "Iran en VS houden elkaar in de houdgreep, Golfregio probeert escalatie te voorkomen",
-      "beschrijving": "De vraag die de Golfregio al weken bezighoudt is of het geweld tussen Iran en de Verenigde Staten opnieuw zal oplaaien, of dat er een tijdelijk akkoord mogelijk is. Voorlopig lijkt onzekerheid de nieuwe status quo. Terwijl de militaire spanningen oplopen, zitten de diplomatieke onderhandelingen muurvast. Omdat Iran en de VS geen diplomatieke betrekkingen onderhouden, verlopen de gesprekken indirec",
-      "url": "https://nos.nl/l/2642431",
-      "datum": "11 uur geleden",
+      "titel": "Iran says it seized US sea drone that rescued downed F-16 pilot",
+      "beschrijving": "Iran released video it says shows the US-made drone boat used to rescue a pilot from a downed F-16 jet over the Strait.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/iran-says-it-seized-us-sea-drone-that-rescued-downed-f-16-pilot?traffic_source=rss",
+      "datum": "2 uur geleden",
       "regio": "Iran",
       "urgentie": "laag",
-      "bron": "NOS"
-    },
-    {
-      "titel": "Door nazi's gestolen archeologische schat terug naar Griekenland",
-      "beschrijving": "De Duitse deelstaat Saksen-Anhalt heeft archeologische schatten die door de nazi's waren geroofd, teruggegeven aan Griekenland. Het gaat om vondsten uit de steentijd die verloren waren gewaand. In de Griekse ambassade in Berlijn zijn 29 kisten overgedragen. Daarin zitten onder meer zo'n 8000 stenen en stenen voorwerpen, 677 dierenbotten en 29 keramiekfragmenten. De cultuurschatten zijn van groot b",
-      "url": "https://nos.nl/l/2642430",
-      "datum": "11 uur geleden",
-      "regio": "Wereld",
-      "urgentie": "laag",
-      "bron": "NOS"
-    },
-    {
-      "titel": "Canadees die 6-jarige zoon neerschoot bij jagen op prairiewolf hoeft niet de gevangenis in",
-      "beschrijving": "Een Canadese man die tijdens het jagen per ongeluk zijn 6-jarige zoon neerschoot, gaat voorwaardelijk vrijuit. Dat meldt de Canadese omroep CBC News, op basis van vrijgegeven rechtbankdocumenten. Het ongeluk gebeurde begin 2024 toen de man en zijn gezin illegaal op jacht waren naar coyotes, Canadese prairiewolven. De vader en moeder reden met hun zoontje in een pick-uptruck over een landweg, toen ",
-      "url": "https://nos.nl/l/2642410",
-      "datum": "13 uur geleden",
-      "regio": "Wereld",
-      "urgentie": "laag",
-      "bron": "NOS"
-    },
-    {
-      "titel": "Russische 'ballistische terreur' op Kyiv, op dag van nationale rouw",
-      "beschrijving": "Bij Russische aanvallen op Oekraïne zijn vannacht en vandaag twaalf mensen gedood en meerdere mensen gewond geraakt, melden Oekraïense autoriteiten. Een onbekend aantal ballistische raketten werd afgevuurd op Kyiv en Kaniv, waar een stuwdam ligt in de rivier Dnjepr. Volgens burgemeester Klitsjko van Kyiv waren er gedurende de avond en nacht explosies in de hoofdstad te horen. Volgens the Kyiv Inde",
-      "url": "https://nos.nl/l/2642408",
-      "datum": "13 uur geleden",
-      "regio": "Oekraïne",
-      "urgentie": "laag",
-      "bron": "NOS"
-    },
-    {
-      "titel": "Israeli ultra-Orthodox leaders discuss Eisenkot’s coalition proposal",
-      "beschrijving": "Talks over military service exemptions continue as Eisenkot faces a deadline to form a new government.",
-      "url": "https://www.aljazeera.com/news/2026/12/6/israeli-ultra-orthodox-leaders-discuss-eisenkots-coalition-proposal?traffic_source=rss",
-      "datum": "1 uur geleden",
-      "regio": "Gaza/Israël",
-      "urgentie": "laag",
       "bron": "Al Jazeera"
     },
     {
-      "titel": "Why are Israeli quadcopters dropping cigarettes on Gaza?",
-      "beschrijving": "Israeli quadcopters are dropping cigarettes, coffee and lighters over Gaza alongside leaflets.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/why-are-israeli-quadcopters-dropping-cigarettes-on-gaza?traffic_source=rss",
-      "datum": "1 uur geleden",
-      "regio": "Gaza/Israël",
-      "urgentie": "laag",
-      "bron": "Al Jazeera"
-    },
-    {
-      "titel": "France to slash Russian tourist visas by half in 2027",
-      "beschrijving": "Russian diplomats will also have to obtain French approval to travel from France to other Schengen countries.",
-      "url": "https://www.aljazeera.com/news/2026/12/6/france-to-slash-russian-tourist-visas-by-half-in-2027?traffic_source=rss",
-      "datum": "2 uur geleden",
-      "regio": "Oekraïne",
-      "urgentie": "laag",
-      "bron": "Al Jazeera"
-    },
-    {
-      "titel": "Iran war live: IRGC says five tankers on fire; Hezbollah protests in Beirut",
-      "beschrijving": "Hezbollah says its supporters will continue protests against decision to send a weapons case to country&#039;s highest court.",
-      "url": "https://www.aljazeera.com/news/liveblog/2026/12/6/iran-war-live-irgc-says-5-ships-on-fire-hezbollah-protests-in-beirut?traffic_source=rss",
+      "titel": "Israel Adesanya loses to Roman Kopylov on return to UFC Fight Night",
+      "beschrijving": "Russia&#039;s Kopylov defeated Nigerian-New Zealander Adesanya 48-47, 49-46, 48-47 during the main event in Riyadh.",
+      "url": "https://www.aljazeera.com/sports/2026/12/6/israel-adesanya-loses-to-roman-kopylov-on-return-to-ufc-fight-night?traffic_source=rss",
       "datum": "3 uur geleden",
-      "regio": "Gaza/Israël",
+      "regio": "Oekraïne",
       "urgentie": "laag",
       "bron": "Al Jazeera"
-    },
-    {
-      "titel": "Highway tunnel fire in China kills 26, state media reports",
-      "beschrijving": "A lorry caught fire inside a highway tunnel in a southern province of China, according to state media.",
-      "url": "https://www.bbc.co.uk/news/articles/cmg46g5657e6o?at_medium=RSS&at_campaign=rss",
-      "datum": "21 uur geleden",
-      "regio": "China/Taiwan",
-      "urgentie": "laag",
-      "bron": "BBC World"
     }
   ],
   "ticker": [
-    "Pakistan doodt gijzelnemers bij kopermijn, aanvallers schieten acht gijzelaars dood",
-    "New Yorkers march to honour Chinese chef killed in subway attack",
+    "Israël doodt leider gewapende tak Hamas bij luchtaanval Gaza",
+    "Russische bombardementen intensiveren maar aan de frontlinie winnen de Oekraïners",
+    "Surfer in Australië overleden na haaiaanval, bekenden zagen het vanaf het strand",
+    "Aanvallers Pakistan schieten acht gijzelaars dood, onder wie buitenlanders",
+    "Is Iran using Oman cove smugglers as cover for attacks on Hormuz ships?",
+    "New Yorkers demand justice after Chinese chef dies from subway attack",
+    "Hamas military chief killed in overnight Gaza strike",
     "US military executes Fort Hood attacker by firing squad",
-    "Three foreigners among eight killed in militant attack on Pakistan mine",
-    "Greece tax site temporarily taken offline over cyber-attack",
-    "Braziliaanse oud-president Bolsonaro ontslagen uit ziekenhuis, terug in huisarrest",
-    "MI6: wereld moet zich voorbereiden op complexe cyberverstoringen door AI",
-    "Snelst groeiende hiv-epidemie ter wereld op eilandstaat Fiji",
-    "Fort Hood-schutter Nidal Hasan geëxecuteerd door vuurpeloton",
-    "Konvooi Venezolaanse oppositieleider Machado bekogeld"
+    "Surfer dies in shark attack in eastern Australia",
+    "Three foreigners among eight killed in militant attack on Pakistan mine"
   ]
 }
