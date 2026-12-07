@@ -1,12 +1,12 @@
 {
-  "bijgewerkt": "07 Dec 2026 03:07 UTC",
+  "bijgewerkt": "07 Dec 2026 14:53 UTC",
   "artikelen": [
     {
-      "titel": "Pakistan says huge car bomb used in mine attack, blames India",
-      "beschrijving": "Pakistani interior minister accuses India&#039;s intelligence agency of orchestrating the deadly assault.",
-      "url": "https://www.aljazeera.com/news/2026/12/7/pakistan-says-huge-car-bomb-used-in-mine-attack-blames-india?traffic_source=rss",
-      "datum": "38 min geleden",
-      "regio": "Wereld",
+      "titel": "Iranians fear renewed attacks despite Israel’s leadership change",
+      "beschrijving": "Israel may be on the cusp of new leadership, but fears of renewed war persist in Tehran.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/iranians-fear-renewed-attacks-despite-israels-leadership-change?traffic_source=rss",
+      "datum": "28 min geleden",
+      "regio": "Gaza/Israël",
       "urgentie": "hoog",
       "bron": "Al Jazeera"
     },
@@ -14,44 +14,17 @@
       "titel": "New Yorkers march to honour immigrant chef killed in subway attack",
       "beschrijving": "Liang Jie Cai, a 42-year-old chef and Chinese immigrant, was riding the train home from work in November when three teenagers attacked him.",
       "url": "https://www.bbc.co.uk/news/articles/cr782l5pwg94o?at_medium=RSS&at_campaign=rss",
-      "datum": "10 uur geleden",
+      "datum": "5 uur geleden",
       "regio": "Wereld",
       "urgentie": "hoog",
       "bron": "BBC World"
     },
     {
-      "titel": "Hamas military chief killed in overnight Gaza strike",
-      "beschrijving": "The IDF says Nafez Sabih, the head of Hamas's military wing, was killed \"to remove the threat he posed\".",
-      "url": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss",
-      "datum": "14 uur geleden",
-      "regio": "Gaza/Israël",
-      "urgentie": "hoog",
-      "bron": "BBC World"
-    },
-    {
-      "titel": "Dozens killed in attacks in Nigerian plateau, local group says",
-      "beschrijving": "Violence has spread across at least 11 villages, leaving houses destroyed and residents fleeing their homes.",
-      "url": "https://www.bbc.co.uk/news/articles/c6ewv711r4n0o?at_medium=RSS&at_campaign=rss",
-      "datum": "9 uur geleden",
-      "regio": "Wereld",
-      "urgentie": "hoog",
-      "bron": "BBC World"
-    },
-    {
-      "titel": "Twee vrouwen strijden om toppositie VN, maar het kan ook nog zomaar iemand anders worden",
-      "beschrijving": "Het kiezen van de nieuwe secretaris-generaal van de VN verloopt op zijn zachts gezegd nogal moeizaam. Er zijn al tien stemrondes geweest. Misschien komen ze er morgen wel uit. Dan is de elfde stemronde: een record. De tijd dringt, want op 1 januari stopt secretaris-generaal António Guterres ermee. Dan heeft de Portugees er twee termijnen op zitten. Waarom is het zo moeilijk om een opvolger te vind",
-      "url": "https://nos.nl/l/2642594",
-      "datum": "11 uur geleden",
-      "regio": "Wereld",
-      "urgentie": "midden",
-      "bron": "NOS"
-    },
-    {
-      "titel": "US military launches another boat strike in Caribbean Sea, killing two",
-      "beschrijving": "The death toll from Donald Trump&#039;s boat-strike campaign has risen to more than 250 since its launch in September 2025.",
-      "url": "https://www.aljazeera.com/news/2026/12/7/us-military-launches-another-boat-strike-in-caribbean-sea-killing-two?traffic_source=rss",
-      "datum": "2 uur geleden",
-      "regio": "VS",
+      "titel": "China flaunts military hardware in biggest air show",
+      "beschrijving": "China’s biggest air show has taken flight in Zhuhai, showcasing its latest jets and defence technologies.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/china-flaunts-military-hardware-in-biggest-air-show?traffic_source=rss",
+      "datum": "1 uur geleden",
+      "regio": "China/Taiwan",
       "urgentie": "midden",
       "bron": "Al Jazeera"
     },
@@ -59,139 +32,166 @@
       "titel": "Fighter jet downed near Hormuz was 'friendly fire' incident, US military says",
       "beschrijving": "The pilot ejected and was rescued by a drone boat after the F-16 fighter jet was accidentally targeted by another US aircraft.",
       "url": "https://www.bbc.co.uk/news/articles/cje39dnq1lplo?at_medium=RSS&at_campaign=rss",
+      "datum": "4 uur geleden",
+      "regio": "Wereld",
+      "urgentie": "midden",
+      "bron": "BBC World"
+    },
+    {
+      "titel": "Meerderheid in zicht om verbod van AfD te onderzoeken, hoe kansrijk is dat?",
+      "beschrijving": "Moet de Duitse partij AfD verboden worden? Sinds de monsterzege van de rechts-radicale en deels extreemrechtse partij in Saksen-Anhalt is deze discussie opgelaaid. Een partijverbod is een vergaand besluit met een lange juridische aanloop, maar er lijkt een meerderheid in zicht om deze procedure te onderzoeken. Linkse partijen, inclusief regeringspartij SPD, roepen al langer op tot een verbod van d",
+      "url": "https://nos.nl/l/2642745",
+      "datum": "21 min geleden",
+      "regio": "Wereld",
+      "urgentie": "laag",
+      "bron": "NOS"
+    },
+    {
+      "titel": "Podcast De Dag: een politieke partij verbieden?",
+      "beschrijving": "Wordt de AfD verboden? Die vraag ligt deze week op tafel in Duitsland, nu de partij voor het eerst een deelstaatpremier zou kunnen gaan leveren in Saksen-Anhalt. De binnenlandse veiligheidsdienst houdt de AfD al langer in de gaten als mogelijk extreemrechtse partij. De partij zou een bedreiging vormen voor de democratie en plannen hebben om grondrechten van etnische minderheden af te nemen. Luiste",
+      "url": "https://nos.nl/l/2642744",
+      "datum": "27 min geleden",
+      "regio": "Wereld",
+      "urgentie": "laag",
+      "bron": "NOS"
+    },
+    {
+      "titel": "Bijna jaar na spectaculaire Duitse kluisjesroof wordt schade op 150 miljoen geschat",
+      "beschrijving": "Bijna een jaar na de spectaculaire bankroof in het Duitse Gelsenkirchen wordt door onderzoekers de schade op ongeveer 150 miljoen euro geschat. Dat heeft de Duitse politie bekendgemaakt in een persbericht over de inbraak. Dat bedrag komt tot stand door de meer dan 3000 getuigenverklaringen waarin slachtoffers van de bankroof een totale schadevergoeding van meer dan 150 miljoen euro claimen. Volgen",
+      "url": "https://nos.nl/l/2642740",
+      "datum": "43 min geleden",
+      "regio": "Wereld",
+      "urgentie": "laag",
+      "bron": "NOS"
+    },
+    {
+      "titel": "Doorrijblij, chauffleur en verslijt-me-nietje, Vlamingen kiezen ontbreekwoord van het jaar",
+      "beschrijving": "'Doorrijblij', 'chauffleur', 'verslijt-me-nietje': woorden die niet bestaan, maar waar volgens luisteraars van het Belgische VRT-radioprogramma Nieuwe Feiten wel behoefte aan is. Het zijn ontbreekwoorden; woorden die er zouden moeten zijn. Nieuwe Feiten heeft al vier jaar een rubriek waarin de presentator en luisteraars samen op zoek gaan naar ontbreekwoorden. Sinds een paar jaar mondt dat uit in ",
+      "url": "https://nos.nl/l/2642739",
+      "datum": "1 uur geleden",
+      "regio": "Wereld",
+      "urgentie": "laag",
+      "bron": "NOS"
+    },
+    {
+      "titel": "Nigeria ebolavrij verklaard, na 42 dagen zonder nieuwe besmettingen",
+      "beschrijving": "Nigeria is ebolavrij. Dat heeft de minister van Volksgezondheid, Muhammad Pate, bekendgemaakt op een bijeenkomst in de hoofdstad Abuja. \"We hebben het virus goed onder controle gekregen en gelukkig zonder één enkel nieuw besmettingsgeval. Daarom verklaren we ons land vanaf vandaag ebolavrij.\" Volgens de Wereldgezondheidsorganisatie (WHO) mag een land zich ebolavrij verklaren als er 42 dagen achter",
+      "url": "https://nos.nl/l/2642737",
+      "datum": "1 uur geleden",
+      "regio": "Wereld",
+      "urgentie": "laag",
+      "bron": "NOS"
+    },
+    {
+      "titel": "Waarschuwing voor theaterproducenten: gezamenlijke boycot om vrijkaarten mag niet",
+      "beschrijving": "Mededingingswaakhond ACM waarschuwt theaterproducenten dat een gezamenlijke boycot wegens vrijkaartjes voor kinderen verboden zou zijn. Brancheorganisatie VVTP zinspeelde daar eerder dit jaar op, maar volgens de Autoriteit Consument en Markt (ACM) valt dat onder verboden samenwerking. Steeds vaker maken theaters het mogelijk voor kinderen om gratis langs te komen, bijvoorbeeld door de kaartjes te ",
+      "url": "https://nos.nl/l/2642724",
+      "datum": "1 uur geleden",
+      "regio": "Wereld",
+      "urgentie": "laag",
+      "bron": "NOS"
+    },
+    {
+      "titel": "Macron onthult nieuwe glas-in-loodramen in gerenoveerde Notre-Dame: 'Belangrijke dag'",
+      "beschrijving": "De Franse president Macron onthulde vanochtend de zes nieuwe glas-in-loodramen in de Parijse kathedraal de Notre-Dame. Elk raam uit de serie genaamd \"Pinksterglas-in-loodraam\" toont een vers uit de Bijbel over de neerdaling van de Heilige Geest. Er was een speciale ceremonie in de kathedraal. Naast Macron waren onder anderen medewerkers van het project, de aartsbisschop van Parijs en de Parijse bu",
+      "url": "https://nos.nl/l/2642717",
       "datum": "2 uur geleden",
       "regio": "Wereld",
-      "urgentie": "midden",
-      "bron": "BBC World"
+      "urgentie": "laag",
+      "bron": "NOS"
     },
     {
-      "titel": "Democratic Senate leader Chuck Schumer will not seek re-election in 2028",
-      "beschrijving": "The incoming Senate majority leader, who first won office in 1974, says that \"this is where I pass the baton\".",
-      "url": "https://www.bbc.co.uk/news/articles/c804w3w6el56o?at_medium=RSS&at_campaign=rss",
-      "datum": "9 uur geleden",
-      "regio": "Wereld",
-      "urgentie": "midden",
-      "bron": "BBC World"
-    },
-    {
-      "titel": "Gambian president wins third term in tight election",
-      "beschrijving": "Adama Barrow narrowly beats his main rival and former vice-president Ousainu Darboe, results show.",
-      "url": "https://www.bbc.co.uk/news/articles/cxq6ejrddn1vo?at_medium=RSS&at_campaign=rss",
-      "datum": "8 uur geleden",
-      "regio": "VS",
-      "urgentie": "midden",
-      "bron": "BBC World"
-    },
-    {
-      "titel": "Bij Straat van Hormuz neergestorte Amerikaanse F-16 werd geraakt door eigen vuur",
-      "beschrijving": "De Amerikaanse F-16 die twee dagen geleden neerstortte in het Midden-Oosten, is neergeschoten door een ander Amerikaans gevechtsvliegtuig. Dat blijkt uit voorlopig onderzoek, meldt het Amerikaanse leger. Het leger spreekt van incorrect targeting, het verkeerde doel kiezen. De piloot kon zich met zijn schietstoel redden. Hij werd voor de kust van Oman opgepikt uit zee door een zeedrone en daarna op",
-      "url": "https://nos.nl/l/2642651",
-      "datum": "5 uur geleden",
+      "titel": "Een na laatste Navajo-codespreker uit WO II overleden",
+      "beschrijving": "De op een na laatste Navajo-codespreker uit de Tweede Wereldoorlog is overleden. Thomas Begay, van wie de geboorte nooit officieel werd geregistreerd, zal ongeveer 101 zijn geweest. Het Amerikaanse leger zette vanaf 1942 zo'n 400 Navajo-sprekers in om op het slagveld te kunnen communiceren in een niet te kraken codetaal. Omdat het Navajo nooit op schrift was gesteld, was het voor de Duitse of Japa",
+      "url": "https://nos.nl/l/2642713",
+      "datum": "2 uur geleden",
       "regio": "Wereld",
       "urgentie": "laag",
       "bron": "NOS"
     },
     {
-      "titel": "Eisenkot heeft Israëlisch minderheidskabinet rond, einde premierschap Netanyahu dichtbij",
-      "beschrijving": "In Israël heeft formateur Eisenkot vlak voor het aflopen van zijn mandaat aan president Herzog gemeld dat hij erin is geslaagd een regering te vormen. Hij wil leiding gaan geven aan een minderheidskabinet. Daarmee komt het einde van het premierschap van Netanyahu dichtbij. Eisenkot liet Herzog weten dat hij zijn regering ter goedkeuring aan de Knesset zal voorleggen. De voorzitter van het parlemen",
-      "url": "https://nos.nl/l/2642642",
-      "datum": "7 uur geleden",
+      "titel": "Noodtoestand in Stille Oceaan en extreme hitte in Australië door 'super-El Niño'",
+      "beschrijving": "Extreme hitte en droogte leiden in Australië en de eilandstaten in de Stille Oceaan tot grote problemen, aangewakkerd door een 'super-El Niño'. De oostkust van Australië zucht onder een recordbrekende hittegolf. Nooit eerder was het aan het begin van de zomer zo warm in het land. De hitte ontstaat door een groot hogedrukgebied dat al dagen bijna stil boven het binnenland ligt, ook wel een 'hitteko",
+      "url": "https://nos.nl/l/2642700",
+      "datum": "4 uur geleden",
+      "regio": "Wereld",
+      "urgentie": "laag",
+      "bron": "NOS"
+    },
+    {
+      "titel": "Trouwen wordt mogelijk in Stonehenge, maar slechts beperkt en zeer prijzig",
+      "beschrijving": "Wat is nou een betere plek om elkaar de eeuwige liefde te verklaren dan een monument dat al millennia meegaat? Stonehenge wordt volgend jaar viermaal opengesteld voor trouwerijen, maakt beheerder English Heritage vandaag bekend. \"Het doet ons vreugd om mensen toe te laten die bijna net zo veel van Stonehege houden als van elkaar\", zegt directeur Georgia Butters van Stonehenge in een persbericht. \"",
+      "url": "https://nos.nl/l/2642698",
+      "datum": "4 uur geleden",
+      "regio": "Wereld",
+      "urgentie": "laag",
+      "bron": "NOS"
+    },
+    {
+      "titel": "Norway FM: Israeli government created ‘permissive environment’ for Gaza war",
+      "beschrijving": "Norway’s Foreign Minister Espen Barth Eide says Israel&#039;s government has undermined respect for international law.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/norway-fm-israeli-government-created-permissive-environment-for-gaza-war?traffic_source=rss",
+      "datum": "29 min geleden",
       "regio": "Gaza/Israël",
       "urgentie": "laag",
-      "bron": "NOS"
+      "bron": "Al Jazeera"
     },
     {
-      "titel": "Vrouw ontsnapt uit Belgische gevangenis door wisseltruc met dochter",
-      "beschrijving": "Een vrouwelijke gevangene is vanmiddag op slinkse wijze ontsnapt uit de gevangenis in Haren, een wijk in het noorden van Brussel. Tijdens het bezoekuur nam haar 15-jarige dochter haar plek in en kon de vrouw naar buiten lopen. Buiten stond haar vriend haar met zijn auto op te wachten en gingen de twee er samen vandoor, schrijven Vlaamse media. Er is een grote zoekactie op touw gezet. De minderjari",
-      "url": "https://nos.nl/l/2642638",
-      "datum": "7 uur geleden",
-      "regio": "Europa",
+      "titel": "Iran refutes UN chief’s claim that NPT caps enrichment: Who’s right?",
+      "beschrijving": "The Nuclear Non-Proliferation Treaty (NPT) does not set a specific numerical percentage or limit on uranium enrichment.",
+      "url": "https://www.aljazeera.com/news/2026/12/7/iran-refutes-un-chiefs-claim-that-npt-caps-enrichment-whos-right?traffic_source=rss",
+      "datum": "39 min geleden",
+      "regio": "Iran",
       "urgentie": "laag",
-      "bron": "NOS"
+      "bron": "Al Jazeera"
     },
     {
-      "titel": "Met iPhones op hun voorhoofd maken Indiase fabrieksarbeiders hun eigen werk overbodig",
-      "beschrijving": "\"Robotica startup uit San Francisco, met een waarde van 150 miljoen dollar, zoekt een Indiaas team voor het verzamelen van data.\" De 21-jarige Iqbal Mohammad, uit Bangalore in India, zag meteen een kans toen deze tekst op zijn LinkedIn-profiel verscheen. Minder dan een jaar later verzamelen honderden arbeiders in verschillende fabrieken in de stad data voor hem. Dat doen ze door tijdens hun werk m",
-      "url": "https://nos.nl/l/2642624",
-      "datum": "9 uur geleden",
-      "regio": "Wereld",
+      "titel": "World facing ‘full-scale assault’ on humanitarian law warns UN chief",
+      "beschrijving": "From Gaza to Ukraine, Guterres decries disregard for laws safeguarding civilians in conflicts worldwide.",
+      "url": "https://www.aljazeera.com/news/2026/12/7/world-facing-full-scale-assault-on-humanitarian-law-warns-un-chief?traffic_source=rss",
+      "datum": "43 min geleden",
+      "regio": "Oekraïne",
       "urgentie": "laag",
-      "bron": "NOS"
+      "bron": "Al Jazeera"
     },
     {
-      "titel": "Pakistan beschuldigt India van betrokkenheid bij dodelijke gijzeling in goudmijn",
-      "beschrijving": "De Pakistaanse regering beschuldigt de Indiase inlichtingendienst RAW ervan achter de aanval van gisteren op een goud- en kopermijn te zitten. De hoogste regionale bestuurder van de provincie Beloetsjistan, Sarfraz Bugti, uitte kort na de aanval dezelfde beschuldiging. \"Er bestaat geen enkele twijfel over dat India hierachter zit\", zei minister van Binnenlandse Zaken Mohsin Naqvih op een gezamenli",
-      "url": "https://nos.nl/l/2642613",
-      "datum": "9 uur geleden",
-      "regio": "Wereld",
-      "urgentie": "laag",
-      "bron": "NOS"
-    },
-    {
-      "titel": "Nederlands cruiseschip vaart weer, na 24 uur op een zandbank in Brazilië",
-      "beschrijving": "Een Nederlands cruiseschip heeft ruim 24 uur vastgelegen op een zandbank in de Braziliaanse Amazone. De eerste pogingen om het schip met sleepboten los te krijgen, mislukten. Vanmiddag rond 17.30 uur lukte het wel om de Volendam van de Holland America Line van de zandbank te krijgen. Volgens de website Cruisemapper vaart het schip weer. Het schip was gestrand in een rivierdelta, waar het vanaf de ",
-      "url": "https://nos.nl/l/2642600",
-      "datum": "10 uur geleden",
-      "regio": "Wereld",
-      "urgentie": "laag",
-      "bron": "NOS"
-    },
-    {
-      "titel": "Hevige regenval overvalt Azoren, 'meegesleurde auto's vormen dammen'",
-      "beschrijving": "Op het Portugese eiland São Miguel zijn zeker 18 mensen gewond geraakt door overstromingen na hevige regenval, schrijven lokale media. Bijna honderd mensen moesten hun huis verlaten. São Miguel is het grootste en dichtstbevolkte eiland van de Azoren, een Portugese eilandengroep in de Atlantische Oceaan. Er wonen ongeveer 140.000 mensen. De gemeente Lagoa is het zwaarst getroffen, ongeveer 90 mense",
-      "url": "https://nos.nl/l/2642586",
-      "datum": "11 uur geleden",
-      "regio": "Wereld",
-      "urgentie": "laag",
-      "bron": "NOS"
-    },
-    {
-      "titel": "6/12 in Nieuwsuur: Vervangt Eisenkot Netanyahu? • De eerste AfD-premier • Filmhit Fjord",
-      "beschrijving": "Eisenkot dicht bij nieuwe Israëlische regering Gadi Eisenkot is dicht bij de opvolging van Benjamin Netanyahu als premier van Israël. Mogelijk komt de leider van de Yashar-partij vandaag al met nieuws over de vorming van een regering. Het zou betekenen dat Netanyahu, die sinds 2022 premier is, moet wijken. De leider van de Likud-partij vecht voor zijn politieke leven. Wat zou het betekenen als Isr",
-      "url": "https://nos.nl/l/2642577",
-      "datum": "12 uur geleden",
+      "titel": "Why has Israel’s Eisenkot not named members of his government?",
+      "beschrijving": "Details of Gadi Eisenkot&#039;s minority coalition remain under wraps as he seeks to widen support before a Knesset vote.",
+      "url": "https://www.aljazeera.com/news/2026/12/7/why-has-israels-eisenkot-not-named-members-of-his-government?traffic_source=rss",
+      "datum": "46 min geleden",
       "regio": "Gaza/Israël",
       "urgentie": "laag",
-      "bron": "NOS"
+      "bron": "Al Jazeera"
     },
     {
-      "titel": "Twee journalisten bij executie Fort Hood-schutter: 'Hij kon geen laatste woorden spreken'",
-      "beschrijving": "De Amerikaanse pers was massaal uitgerukt, maar slechts twee journalisten mochten bij de executie van Nidal Hasan zijn. Op de Texaanse legerbasis Fort Hood waren Phil Stewart van persbureau Reuters en Lucas Tomlinson van Fox News er getuige van hoe Hasan door een vuurpeloton werd gedood. Achteraf deelden zij een ooggetuigenverslag. De twee werden naar een speciale ruimte geleid, van waaruit ze de ",
-      "url": "https://nos.nl/l/2642575",
-      "datum": "12 uur geleden",
-      "regio": "Wereld",
-      "urgentie": "laag",
-      "bron": "NOS"
-    },
-    {
-      "titel": "Eisenkot wants to be different from Netanyahu",
-      "beschrijving": "Al Jazeera’s Marwan Bishara says Eisenkot’s bid to replace Netanyahu is a turning point for Israeli politics.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/eisenkot-wants-to-be-different-from-netanyahu?traffic_source=rss",
+      "titel": "Israel’s war and economic crisis worsen food insecurity in Lebanon",
+      "beschrijving": "Conflict and government mismanagement mean 1 in 4 people could soon struggle to get enough to eat.",
+      "url": "https://www.aljazeera.com/features/2026/12/7/israels-war-and-economic-crisis-worsen-food-insecurity-in-lebanon?traffic_source=rss",
       "datum": "1 uur geleden",
       "regio": "Gaza/Israël",
       "urgentie": "laag",
       "bron": "Al Jazeera"
     },
     {
-      "titel": "Context as Eisenkot says he has formed a new government in Israel",
-      "beschrijving": "Gadi Eisenkot says he is ready to present a new government to Israel’s parliament, potentially ending Netanyahu&#039;s rule.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/context-as-eisenkot-says-he-has-formed-a-new-government-in-israel?traffic_source=rss",
-      "datum": "1 uur geleden",
+      "titel": "Eisenkot in talks to broaden coalition ahead of vote that would unseat Netanyahu as Israel PM",
+      "beschrijving": "Gadi Eisenkot has been negotiating with former coalition partners of Benjamin Netanyahu for weeks.",
+      "url": "https://www.bbc.co.uk/news/articles/cmp3e89w1k08o?at_medium=RSS&at_campaign=rss",
+      "datum": "2 uur geleden",
       "regio": "Gaza/Israël",
       "urgentie": "laag",
-      "bron": "Al Jazeera"
+      "bron": "BBC World"
     }
   ],
   "ticker": [
-    "Pakistan says huge car bomb used in mine attack, blames India",
+    "Iranians fear renewed attacks despite Israel’s leadership change",
     "New Yorkers march to honour immigrant chef killed in subway attack",
-    "Hamas military chief killed in overnight Gaza strike",
-    "Dozens killed in attacks in Nigerian plateau, local group says",
-    "Twee vrouwen strijden om toppositie VN, maar het kan ook nog zomaar iemand anders worden",
-    "US military launches another boat strike in Caribbean Sea, killing two",
+    "China flaunts military hardware in biggest air show",
     "Fighter jet downed near Hormuz was 'friendly fire' incident, US military says",
-    "Democratic Senate leader Chuck Schumer will not seek re-election in 2028",
-    "Gambian president wins third term in tight election",
-    "Bij Straat van Hormuz neergestorte Amerikaanse F-16 werd geraakt door eigen vuur"
+    "Meerderheid in zicht om verbod van AfD te onderzoeken, hoe kansrijk is dat?",
+    "Podcast De Dag: een politieke partij verbieden?",
+    "Bijna jaar na spectaculaire Duitse kluisjesroof wordt schade op 150 miljoen geschat",
+    "Doorrijblij, chauffleur en verslijt-me-nietje, Vlamingen kiezen ontbreekwoord van het jaar",
+    "Nigeria ebolavrij verklaard, na 42 dagen zonder nieuwe besmettingen",
+    "Waarschuwing voor theaterproducenten: gezamenlijke boycot om vrijkaarten mag niet"
   ]
 }
