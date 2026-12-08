@@ -1,161 +1,197 @@
 {
-  "bijgewerkt": "08 Dec 2026 04:06 UTC",
+  "bijgewerkt": "08 Dec 2026 16:23 UTC",
   "artikelen": [
     {
-      "titel": "Reports of up to 100 killed in southern Somalia",
-      "beschrijving": "Fighting has intensified in southwestern Somalia between the central government and an ousted state leader",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/reports-of-up-to-100-killed-in-southern-somalia?traffic_source=rss",
+      "titel": "Meerdere doden bij Pakistaanse luchtaanvallen op Afghanistan",
+      "beschrijving": "Bij Pakistaanse luchtaanvallen op het zuidwesten van Afghanistan zijn drie militairen gedood en raakten vier anderen gewond, schrijft nieuwszender Al Jazeera op basis van een Afghaanse regeringsfunctionaris. De aanval is een vergelding op een dodelijke aanval op een koper- en goudmijn in Pakistan afgelopen zaterdag. Een gebouw van de inlichtingendienst in de provincie Nimruz was volgens de functio",
+      "url": "https://nos.nl/l/2642889",
+      "datum": "2 uur geleden",
+      "regio": "Wereld",
+      "urgentie": "hoog",
+      "bron": "NOS"
+    },
+    {
+      "titel": "Gunmen kill dozens in coordinated attacks in Nigeria",
+      "beschrijving": "Gunmen have killed at least 80 people as they swept through villages in Nigeria’s Plateau state.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/gunmen-kill-dozens-in-coordinated-attacks-in-nigeria?traffic_source=rss",
       "datum": "1 uur geleden",
-      "regio": "Afrika",
+      "regio": "Wereld",
       "urgentie": "hoog",
       "bron": "Al Jazeera"
     },
     {
-      "titel": "Trump dreigt met vertrek troepen uit Europa en stop steun Oekraïne bij shutdown",
-      "beschrijving": "De Amerikaanse president Trump dreigt met het terugtrekken van troepen uit onder meer NAVO-landen als er deze week geen akkoord wordt bereikt over de financiering van de Amerikaanse overheid. Ook dreigt hij de hulp aan Oekraïne stil te zetten. De huidige financiering loopt in de nacht van vrijdag op zaterdag af. Als er voor die tijd geen akkoord is in het Congres, volgt er een zogenoemde shutdown.",
-      "url": "https://nos.nl/l/2642800",
-      "datum": "2 uur geleden",
-      "regio": "Oekraïne",
-      "urgentie": "midden",
-      "bron": "NOS"
-    },
-    {
-      "titel": "Banksy eert overleden acteur Michael Caine (93) met nieuw kunstwerk",
-      "beschrijving": "In Londen is een nieuw kunstwerk opgedoken van Banksy. Dit keer gaat het om een eerbetoon aan de Britse acteur Michael Caine, die vorige week op 93-jarige leeftijd overleed. De bekende straatkunstenaar deelde op Instagram een foto van het kunstwerk met de tekst: \"Rust in vrede Michael Caine\". Het gaat om een graffitikunstwerk onder twee beveiligingscamera's. Twee zwarte lijnen vormen de neus en mo",
-      "url": "https://nos.nl/l/2642801",
+      "titel": "UN Security Council demands end to attacks on hospitals in war",
+      "beschrijving": "The US and Russia abstain as 13 council members back a resolution condemning attacks on medical workers.",
+      "url": "https://www.aljazeera.com/news/2026/12/8/un-security-council-demands-end-to-attacks-on-hospitals-in-war?traffic_source=rss",
       "datum": "1 uur geleden",
-      "regio": "Wereld",
-      "urgentie": "laag",
-      "bron": "NOS"
+      "regio": "Oekraïne",
+      "urgentie": "hoog",
+      "bron": "Al Jazeera"
     },
     {
-      "titel": "Belgische die uit gevangenis ontsnapte op Europese opsporingslijst gezet",
-      "beschrijving": "De vrouw die gisteren in België is ontsnapt uit een gevangenis, is op de Belgische en de Europese Most Wanted-opsporingslijst geplaatst. Jessica Lancini (44) werd in maart veroordeeld tot dertig jaar cel voor de moord op haar ex-man. Gisteren ontsnapte ze met een wisseltruc uit de gevangenis in Haren, een wijk in Brussel. Belgische media schrijven dat Lancini kon ontsnappen nadat zij met haar ouds",
-      "url": "https://nos.nl/l/2642795",
+      "titel": "Ethiopian athlete Frehiwot Gesese found killed at home",
+      "beschrijving": "Gesese, 20, rose to national prominence in 2024 when she won bronze in the 3,000m steeplechase at the World Athletics Under-20 Championships in Peru.",
+      "url": "https://www.bbc.co.uk/news/articles/c9ly4rkzg0d8o?at_medium=RSS&at_campaign=rss",
+      "datum": "5 uur geleden",
+      "regio": "Wereld",
+      "urgentie": "hoog",
+      "bron": "BBC World"
+    },
+    {
+      "titel": "Why is the US lifting sanctions on some of Iran’s ‘shadow’ fleet?",
+      "beschrijving": "Experts warn that lifting sanctions could benefit oil-exporting countries without significantly reducing energy prices.",
+      "url": "https://www.aljazeera.com/news/2026/12/8/why-is-the-us-lifting-sanctions-on-some-of-irans-shadow-fleet?traffic_source=rss",
+      "datum": "31 min geleden",
+      "regio": "Iran",
+      "urgentie": "midden",
+      "bron": "Al Jazeera"
+    },
+    {
+      "titel": "Indonesia’s military evacuates thousands from Papua after riots",
+      "beschrijving": "Thousands were evacuated from the Papuan city of Wamena after at least 60 people died in riots last week.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/indonesias-military-evacuates-thousands-from-papua-after-riots?traffic_source=rss",
+      "datum": "1 uur geleden",
+      "regio": "VS",
+      "urgentie": "midden",
+      "bron": "Al Jazeera"
+    },
+    {
+      "titel": "Nvidia made 'non-public' agreement with China, top lawyer tells Congress",
+      "beschrijving": "Nvidia's general counsel Tim Teter was questioned about the terms to which his company agreed when acquiring an Israeli firm.",
+      "url": "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo?at_medium=RSS&at_campaign=rss",
       "datum": "6 uur geleden",
+      "regio": "Gaza/Israël",
+      "urgentie": "midden",
+      "bron": "BBC World"
+    },
+    {
+      "titel": "Qatar bemiddelt steeds vaker, ook studenten worden klaargestoomd",
+      "beschrijving": "Ze hebben er jarenlang naartoe gewerkt: een prominente rol als bemiddelaar op het wereldtoneel. Van het Midden-Oosten tot Afrika: steeds vaker duikt Qatar op als onderhandelaar bij internationale conflicten. Die ambities staan ook centraal tijdens het Nederlandse staatsbezoek aan Qatar, dat vanavond begint. Maar hoe doe je dat, bemiddelaar worden? Op de campus van Georgetown University in Doha pro",
+      "url": "https://nos.nl/l/2642892",
+      "datum": "2 uur geleden",
       "regio": "Europa",
       "urgentie": "laag",
       "bron": "NOS"
     },
     {
-      "titel": "Gaza-docu NAZA wereldwijd gratis online te bekijken, ook in Israël",
-      "beschrijving": "De Gaza-documentaire NAZA is vanaf vandaag gratis online te bekijken. Dat hebben de regisseurs Yuval Abraham en Rachel Szor bekendgemaakt. De film is te zien via de website van de Britse krant The Guardian, die betrokken was bij de productie. Doordat de documentaire nu wereldwijd te zien is, kunnen ook Israëliërs hem bekijken. Tot nu toe was dat niet mogelijk, doordat geen enkele Israëlische biosc",
-      "url": "https://nos.nl/l/2642760",
+      "titel": "AfD levert voor het eerst een Duitse deelstaatpremier, partij geldt in Saksen-Anhalt als extreemrechts",
+      "beschrijving": "Voor het eerst sinds de Tweede Wereldoorlog krijgt een Duitse deelstaat een premier van een partij die als extreemrechts is bestempeld. Met Ulrich Siegmund gaat de AfD in Saksen-Anhalt voor het eerst in zijn 13-jarig bestaan een regering leiden. Siegmund werd in het parlement van Saksen-Anhalt gekozen met 44 van de 83 stemmen. Zijn beëdiging liep kort daarna vertraging op doordat iemand in het par",
+      "url": "https://nos.nl/l/2642860",
+      "datum": "4 uur geleden",
+      "regio": "Wereld",
+      "urgentie": "laag",
+      "bron": "NOS"
+    },
+    {
+      "titel": "Twee jaar na de val van Assad weer hoop in Syrië, maar armoede is groot",
+      "beschrijving": "Twee jaar na de val van het bewind van president Assad is Syrië onherkenbaar veranderd. De portretten en standbeelden van Assad en zijn vader zijn uit het straatbeeld verdwenen. Voor het eerst durven Syriërs hun mening in het openbaar te delen en is er ruimte voor politieke discussie en protest. Het land is weer zichtbaar op het wereldtoneel. Na een razendsnelle opmars van de rebellen onder leidin",
+      "url": "https://nos.nl/l/2642858",
+      "datum": "5 uur geleden",
+      "regio": "Midden-Oosten",
+      "urgentie": "laag",
+      "bron": "NOS"
+    },
+    {
+      "titel": "Australiër snijdt bij burenruzie met samoeraizwaard vinger af van buurman",
+      "beschrijving": "Een burenruzie heeft een man in Australië zijn vinger gekost. Het slachtoffer werd door zijn buurman aangevallen met een samoeraizwaard. De dader is vandaag veroordeeld tot een celstraf, schrijven Australische media. De aanval vond vorig jaar januari plaats in de hoofdstad Canberra. De twee buurmannen waren voorafgaand aan de aanval de hele dag met elkaar aan het ruziën. Het slachtoffer zag dat de",
+      "url": "https://nos.nl/l/2642857",
+      "datum": "5 uur geleden",
+      "regio": "Wereld",
+      "urgentie": "laag",
+      "bron": "NOS"
+    },
+    {
+      "titel": "Artsen zonder Grenzen: voedselcrisis in Sudan verslechtert, 'er is niets te eten'",
+      "beschrijving": "Vanaf half mei tot eind oktober zijn in een ziekenhuis in Zuid-Darfur in Sudan 149 kinderen gestorven aan ondervoeding. In augustus waren dat er alleen al 45, schrijft Artsen zonder Grenzen (AzG) in een persbericht. Kinderen die herstellen van ondervoeding, keren volgens AzG vaak alsnog ernstig ondervoed terug naar het ziekenhuis omdat er niets te eten is. De Sudanese bevolking wordt al ruim drie ",
+      "url": "https://nos.nl/l/2642856",
+      "datum": "5 uur geleden",
+      "regio": "Wereld",
+      "urgentie": "laag",
+      "bron": "NOS"
+    },
+    {
+      "titel": "Israëlische 'apartheidsapp' verwerkt data in Nederlands datacenter, zeggen ngo's",
+      "beschrijving": "Mensenrechtenorganisaties hebben bij de Autoriteit Persoonsgegevens (AP) een handhavingsverzoek ingediend tegen Microsoft. Volgens ngo's The Rights Forum en het in de VS gevestigde Eko worden data van een controversiële Israëlische app verwerkt in een in Nederland gevestigd datacenter van het techbedrijf. Het zou gaan om het enorme datacenter van Microsoft in Middenmeer in Noord-Holland, schrijven",
+      "url": "https://nos.nl/l/2642835",
+      "datum": "7 uur geleden",
+      "regio": "Wereld",
+      "urgentie": "laag",
+      "bron": "NOS"
+    },
+    {
+      "titel": "Duitse politie zorgt voor verbazing met opvallende compositietekening",
+      "beschrijving": "In Duitsland is ophef ontstaan over een compositietekening van de politie van twee inbrekers. De tekening oogt nogal kinderlijk. In Dresden braken gisteren twee vrouwen in in een appartementencomplex van een 89-jarige vrouw. De inbrekers hadden niet verwacht dat de vrouw thuis was. Toen de inbrekers dat doorhadden, sloegen ze op de vlucht. Op basis van verklaringen van de bewoonster werden er twee",
+      "url": "https://nos.nl/l/2642824",
+      "datum": "8 uur geleden",
+      "regio": "Wereld",
+      "urgentie": "laag",
+      "bron": "NOS"
+    },
+    {
+      "titel": "The New York Times klaagt Elon Musks SpaceXSI aan wegens auteursrechtschending Grok",
+      "beschrijving": "The New York Times heeft SpaceXSI, het bedrijf achter socialemediaplatform X en AI-chatbot Grok, voor de federale rechtbank in San Francisco aangeklaagd. De krant zegt dat het bedrijf van Elon Musk miljoenen artikelen van de krant zonder toestemming heeft gebruikt om de chatbot Grok te trainen. De krant eist een schadevergoeding van miljarden dollars, melden Amerikaanse media. Een exact bedrag is ",
+      "url": "https://nos.nl/l/2642821",
+      "datum": "8 uur geleden",
+      "regio": "Wereld",
+      "urgentie": "laag",
+      "bron": "NOS"
+    },
+    {
+      "titel": "Wekdienst 8/12: Krijgt Duitse deelstaat AfD-premier? • Hercules landt in Soesterberg",
+      "beschrijving": "Goedemorgen! In Duitsland kiest het parlement van Saksen-Anhalt een nieuwe premier, en in Soesterberg landt vandaag voor het eerst in bijna 20 jaar een militair vliegtuig. Eerst het weer: Bewolkt en grijs met lokaal motregen, vooral in het noorden en oosten van het land. In het zuiden kan de zon er soms doorpiepen. Het wordt 3 graden in Limburg tot 9 graden in het noordwesten. Vanavond en vannacht",
+      "url": "https://nos.nl/l/2642805",
       "datum": "11 uur geleden",
+      "regio": "Europa",
+      "urgentie": "laag",
+      "bron": "NOS"
+    },
+    {
+      "titel": "US congressman backtracks on calling Israel’s war in Gaza a ‘genocide’",
+      "beschrijving": "Democratic lawmaker Jerry Nadler made the remarks in an exit interview as he prepares to leave the US Congress.",
+      "url": "https://www.aljazeera.com/news/2026/12/8/us-congressman-backtracks-on-calling-israels-war-in-gaza-a-genocide?traffic_source=rss",
+      "datum": "43 min geleden",
       "regio": "Gaza/Israël",
       "urgentie": "laag",
-      "bron": "NOS"
+      "bron": "Al Jazeera"
     },
     {
-      "titel": "Vergadering Strafhof loopt af met een sisser, maar het ICC is nog niet gered",
-      "beschrijving": "Na negen dagen vergaderen hebben de 125 landen die het Internationaal Strafhof (ICC) erkennen in ieder geval de rijen rondom het hof gesloten. Zij vinden unaniem dat het hof in Den Haag onafhankelijk en onpartijdig moet blijven en moet strijden tegen straffeloosheid. Tussen de regels door valt te lezen in de aangenomen besluiten dat het hof vooral niet ten onder mag gaan aan de aangekondigde Ameri",
-      "url": "https://nos.nl/l/2642753",
-      "datum": "12 uur geleden",
-      "regio": "Wereld",
+      "titel": "Could China hold the key to ending the Russia-Ukraine war?",
+      "beschrijving": "Could China hold the key to ending the Russia-Ukraine war?",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/could-china-hold-the-key-to-ending-the-russia-ukraine-war?traffic_source=rss",
+      "datum": "58 min geleden",
+      "regio": "Oekraïne",
       "urgentie": "laag",
-      "bron": "NOS"
+      "bron": "Al Jazeera"
     },
     {
-      "titel": "Meerderheid in zicht om verbod van AfD te onderzoeken, hoe kansrijk is dat?",
-      "beschrijving": "Moet de Duitse partij AfD verboden worden? Sinds de monsterzege van de rechts-radicale en deels extreemrechtse partij in Saksen-Anhalt is deze discussie opgelaaid. Een partijverbod is een vergaand besluit met een lange juridische aanloop, maar er lijkt een meerderheid in zicht om deze procedure te onderzoeken. Linkse partijen, inclusief regeringspartij SPD, roepen al langer op tot een verbod van d",
-      "url": "https://nos.nl/l/2642745",
-      "datum": "13 uur geleden",
-      "regio": "Wereld",
-      "urgentie": "laag",
-      "bron": "NOS"
-    },
-    {
-      "titel": "Podcast De Dag: een politieke partij verbieden?",
-      "beschrijving": "Wordt de AfD verboden? Die vraag ligt deze week op tafel in Duitsland, nu de partij voor het eerst een deelstaatpremier zou kunnen gaan leveren in Saksen-Anhalt. De binnenlandse veiligheidsdienst houdt de AfD al langer in de gaten als mogelijk extreemrechtse partij. De partij zou een bedreiging vormen voor de democratie en plannen hebben om grondrechten van etnische minderheden af te nemen. Luiste",
-      "url": "https://nos.nl/l/2642744",
-      "datum": "13 uur geleden",
-      "regio": "Wereld",
-      "urgentie": "laag",
-      "bron": "NOS"
-    },
-    {
-      "titel": "Bijna jaar na spectaculaire Duitse kluisjesroof wordt schade op 150 miljoen geschat",
-      "beschrijving": "Bijna een jaar na de spectaculaire bankroof in het Duitse Gelsenkirchen wordt door onderzoekers de schade op ongeveer 150 miljoen euro geschat. Dat heeft de Duitse politie bekendgemaakt in een persbericht over de inbraak. Dat bedrag komt tot stand door de meer dan 3000 getuigenverklaringen waarin slachtoffers van de bankroof een totale schadevergoeding van meer dan 150 miljoen euro claimen. Volgen",
-      "url": "https://nos.nl/l/2642740",
-      "datum": "13 uur geleden",
-      "regio": "Wereld",
-      "urgentie": "laag",
-      "bron": "NOS"
-    },
-    {
-      "titel": "Doorrijblij, chauffleur en verslijt-me-nietje, Vlamingen kiezen ontbreekwoord van het jaar",
-      "beschrijving": "'Doorrijblij', 'chauffleur', 'verslijt-me-nietje': woorden die niet bestaan, maar waar volgens luisteraars van het Belgische VRT-radioprogramma Nieuwe Feiten wel behoefte aan is. Het zijn ontbreekwoorden; woorden die er zouden moeten zijn. Nieuwe Feiten heeft al vier jaar een rubriek waarin de presentator en luisteraars samen op zoek gaan naar ontbreekwoorden. Sinds een paar jaar mondt dat uit in ",
-      "url": "https://nos.nl/l/2642739",
-      "datum": "14 uur geleden",
-      "regio": "Wereld",
-      "urgentie": "laag",
-      "bron": "NOS"
-    },
-    {
-      "titel": "Nigeria ebolavrij verklaard, na 42 dagen zonder nieuwe besmettingen",
-      "beschrijving": "Nigeria is ebolavrij. Dat heeft de minister van Volksgezondheid, Muhammad Pate, bekendgemaakt op een bijeenkomst in de hoofdstad Abuja. \"We hebben het virus goed onder controle gekregen en gelukkig zonder één enkel nieuw besmettingsgeval. Daarom verklaren we ons land vanaf vandaag ebolavrij.\" Volgens de Wereldgezondheidsorganisatie (WHO) mag een land zich ebolavrij verklaren als er 42 dagen achter",
-      "url": "https://nos.nl/l/2642737",
-      "datum": "14 uur geleden",
-      "regio": "Wereld",
-      "urgentie": "laag",
-      "bron": "NOS"
-    },
-    {
-      "titel": "Australian police arrest citizen accused of spying for China",
-      "beschrijving": "Police allege a Sydney man collected details on a pro-Hong Kong democracy activist for China&#039;s state security.",
-      "url": "https://www.aljazeera.com/news/2026/12/8/australian-police-arrest-citizen-accused-of-spying-for-china?traffic_source=rss",
+      "titel": "Far right takes power in German state for first time since World War Two",
+      "beschrijving": "Germany's chancellor warns of a \"profound turning-point\" after the AfD's Ulrich Siegmund becomes leader of Saxony-Anhalt.",
+      "url": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss",
       "datum": "1 uur geleden",
-      "regio": "China/Taiwan",
-      "urgentie": "laag",
-      "bron": "Al Jazeera"
-    },
-    {
-      "titel": "Iran war live: Trump says US ‘doesn’t need to deal with’ Tehran anymore",
-      "beschrijving": "Comments come as Iran urges a deal that ensures &#039;real peace&#039; and warns the country is prepared to fight back hard.",
-      "url": "https://www.aljazeera.com/news/liveblog/2026/12/8/iran-war-live-tehran-wants-real-peace-deal-missile-downed-over-riyadh?traffic_source=rss",
-      "datum": "4 uur geleden",
-      "regio": "Iran",
-      "urgentie": "laag",
-      "bron": "Al Jazeera"
-    },
-    {
-      "titel": "More than 100 states pledge to uphold rules of war at Jordan conference",
-      "beschrijving": "Myanmar and Israel are not among the 133 signatories of a declaration on upholding the rules of war.",
-      "url": "https://www.aljazeera.com/news/2026/12/7/more-than-100-states-pledge-to-uphold-rules-of-war-at-jordan-conference?traffic_source=rss",
-      "datum": "4 uur geleden",
-      "regio": "Gaza/Israël",
-      "urgentie": "laag",
-      "bron": "Al Jazeera"
-    },
-    {
-      "titel": "Eisenkot in talks to broaden coalition ahead of vote that would unseat Netanyahu as Israel PM",
-      "beschrijving": "Gadi Eisenkot has been negotiating with former coalition partners of Benjamin Netanyahu for weeks.",
-      "url": "https://www.bbc.co.uk/news/articles/cmp3e89w1k08o?at_medium=RSS&at_campaign=rss",
-      "datum": "12 uur geleden",
-      "regio": "Gaza/Israël",
+      "regio": "Wereld",
       "urgentie": "laag",
       "bron": "BBC World"
     },
     {
-      "titel": "Eisenkot's plan could make him Israel's next PM - but it's a gamble",
-      "beschrijving": "The divided parliament must approve Gadi Eisenkot's new government in a precarious confidence vote in the next seven days.",
-      "url": "https://www.bbc.co.uk/news/articles/c6n839em4570o?at_medium=RSS&at_campaign=rss",
-      "datum": "14 uur geleden",
-      "regio": "Gaza/Israël",
+      "titel": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
+      "beschrijving": "The move is intended to pressure Democrats and Republicans to come to an agreement on a budget by the 11 December deadline.",
+      "url": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss",
+      "datum": "4 uur geleden",
+      "regio": "Oekraïne",
       "urgentie": "laag",
       "bron": "BBC World"
     }
   ],
   "ticker": [
-    "Reports of up to 100 killed in southern Somalia",
-    "Trump dreigt met vertrek troepen uit Europa en stop steun Oekraïne bij shutdown",
-    "Banksy eert overleden acteur Michael Caine (93) met nieuw kunstwerk",
-    "Belgische die uit gevangenis ontsnapte op Europese opsporingslijst gezet",
-    "Gaza-docu NAZA wereldwijd gratis online te bekijken, ook in Israël",
-    "Vergadering Strafhof loopt af met een sisser, maar het ICC is nog niet gered",
-    "Meerderheid in zicht om verbod van AfD te onderzoeken, hoe kansrijk is dat?",
-    "Podcast De Dag: een politieke partij verbieden?",
-    "Bijna jaar na spectaculaire Duitse kluisjesroof wordt schade op 150 miljoen geschat",
-    "Doorrijblij, chauffleur en verslijt-me-nietje, Vlamingen kiezen ontbreekwoord van het jaar"
+    "Meerdere doden bij Pakistaanse luchtaanvallen op Afghanistan",
+    "Gunmen kill dozens in coordinated attacks in Nigeria",
+    "UN Security Council demands end to attacks on hospitals in war",
+    "Ethiopian athlete Frehiwot Gesese found killed at home",
+    "Why is the US lifting sanctions on some of Iran’s ‘shadow’ fleet?",
+    "Indonesia’s military evacuates thousands from Papua after riots",
+    "Nvidia made 'non-public' agreement with China, top lawyer tells Congress",
+    "Qatar bemiddelt steeds vaker, ook studenten worden klaargestoomd",
+    "AfD levert voor het eerst een Duitse deelstaatpremier, partij geldt in Saksen-Anhalt als extreemrechts",
+    "Twee jaar na de val van Assad weer hoop in Syrië, maar armoede is groot"
   ]
 }
