@@ -1,30 +1,21 @@
 {
-  "bijgewerkt": "08 Dec 2026 16:23 UTC",
+  "bijgewerkt": "09 Dec 2026 02:21 UTC",
   "artikelen": [
     {
-      "titel": "Meerdere doden bij Pakistaanse luchtaanvallen op Afghanistan",
-      "beschrijving": "Bij Pakistaanse luchtaanvallen op het zuidwesten van Afghanistan zijn drie militairen gedood en raakten vier anderen gewond, schrijft nieuwszender Al Jazeera op basis van een Afghaanse regeringsfunctionaris. De aanval is een vergelding op een dodelijke aanval op een koper- en goudmijn in Pakistan afgelopen zaterdag. Een gebouw van de inlichtingendienst in de provincie Nimruz was volgens de functio",
-      "url": "https://nos.nl/l/2642889",
-      "datum": "2 uur geleden",
+      "titel": "Olietankers op mijnen gevaren in Straat van Hormuz, Qatar veroordeelt eerdere aanval",
+      "beschrijving": "Iraanse staatsmedia melden dat er vanochtend een olietanker op een zeemijn is gevaren in de Straat van Hormuz, en dat daarbij brand is ontstaan. Dat zou zijn gebeurd in \"het oosten\" van de zeestraat, zonder dat daarbij een exacte locatie of scheepsnaam wordt genoemd. Gisteren zouden er ook schepen op mijnen zijn gevaren in de Straat van Hormuz, meldde de Islamitische Revolutionaire Garde via de Ir",
+      "url": "https://nos.nl/l/2642916",
+      "datum": "9 uur geleden",
       "regio": "Wereld",
       "urgentie": "hoog",
       "bron": "NOS"
     },
     {
-      "titel": "Gunmen kill dozens in coordinated attacks in Nigeria",
-      "beschrijving": "Gunmen have killed at least 80 people as they swept through villages in Nigeria’s Plateau state.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/gunmen-kill-dozens-in-coordinated-attacks-in-nigeria?traffic_source=rss",
+      "titel": "Blast rocks Riyadh as Saudi Arabia intercepts Houthi missiles",
+      "beschrijving": "Smoke rose over Riyadh as the Saudi-led coalition said it intercepted two Houthi missiles fired from Yemen.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/blast-rocks-riyadh-as-saudi-arabia-intercepts-houthi-missiles?traffic_source=rss",
       "datum": "1 uur geleden",
       "regio": "Wereld",
-      "urgentie": "hoog",
-      "bron": "Al Jazeera"
-    },
-    {
-      "titel": "UN Security Council demands end to attacks on hospitals in war",
-      "beschrijving": "The US and Russia abstain as 13 council members back a resolution condemning attacks on medical workers.",
-      "url": "https://www.aljazeera.com/news/2026/12/8/un-security-council-demands-end-to-attacks-on-hospitals-in-war?traffic_source=rss",
-      "datum": "1 uur geleden",
-      "regio": "Oekraïne",
       "urgentie": "hoog",
       "bron": "Al Jazeera"
     },
@@ -32,166 +23,175 @@
       "titel": "Ethiopian athlete Frehiwot Gesese found killed at home",
       "beschrijving": "Gesese, 20, rose to national prominence in 2024 when she won bronze in the 3,000m steeplechase at the World Athletics Under-20 Championships in Peru.",
       "url": "https://www.bbc.co.uk/news/articles/c9ly4rkzg0d8o?at_medium=RSS&at_campaign=rss",
-      "datum": "5 uur geleden",
+      "datum": "9 uur geleden",
       "regio": "Wereld",
       "urgentie": "hoog",
       "bron": "BBC World"
     },
     {
-      "titel": "Why is the US lifting sanctions on some of Iran’s ‘shadow’ fleet?",
-      "beschrijving": "Experts warn that lifting sanctions could benefit oil-exporting countries without significantly reducing energy prices.",
-      "url": "https://www.aljazeera.com/news/2026/12/8/why-is-the-us-lifting-sanctions-on-some-of-irans-shadow-fleet?traffic_source=rss",
-      "datum": "31 min geleden",
+      "titel": "Na AI-bedrijven waarschuwt ook Microsoft-topman voor gevaren van AI",
+      "beschrijving": "De ontwikkelingen wat betreft kunstmatige intelligentie gaan zo snel dat er wettelijke beperkingen moeten komen op het gebruik ervan, betoogt de president van Microsoft, Brad Smith. Hij is na bestuursvoorzitter Satya Nadella de hoogste bestuurder van het gezaghebbende Amerikaanse techbedrijf. In een online essay betoogt Smith dat artificial intelligence (AI) op dit moment aan menselijke controle a",
+      "url": "https://nos.nl/l/2642943",
+      "datum": "5 uur geleden",
+      "regio": "Wereld",
+      "urgentie": "midden",
+      "bron": "NOS"
+    },
+    {
+      "titel": "An economic ‘reckoning’? US Treasury’s Bessent announces new Iran sanctions",
+      "beschrijving": "The Treasury Department targets shipping companies, individuals and two tankers as part of Operation Economic Outcast.",
+      "url": "https://www.aljazeera.com/news/2026/12/9/an-economic-reckoning-us-treasurys-bessent-announces-new-iran-sanctions?traffic_source=rss",
+      "datum": "18 min geleden",
       "regio": "Iran",
       "urgentie": "midden",
       "bron": "Al Jazeera"
     },
     {
-      "titel": "Indonesia’s military evacuates thousands from Papua after riots",
-      "beschrijving": "Thousands were evacuated from the Papuan city of Wamena after at least 60 people died in riots last week.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/indonesias-military-evacuates-thousands-from-papua-after-riots?traffic_source=rss",
-      "datum": "1 uur geleden",
-      "regio": "VS",
-      "urgentie": "midden",
-      "bron": "Al Jazeera"
-    },
-    {
-      "titel": "Nvidia made 'non-public' agreement with China, top lawyer tells Congress",
-      "beschrijving": "Nvidia's general counsel Tim Teter was questioned about the terms to which his company agreed when acquiring an Israeli firm.",
-      "url": "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo?at_medium=RSS&at_campaign=rss",
-      "datum": "6 uur geleden",
-      "regio": "Gaza/Israël",
-      "urgentie": "midden",
-      "bron": "BBC World"
-    },
-    {
-      "titel": "Qatar bemiddelt steeds vaker, ook studenten worden klaargestoomd",
-      "beschrijving": "Ze hebben er jarenlang naartoe gewerkt: een prominente rol als bemiddelaar op het wereldtoneel. Van het Midden-Oosten tot Afrika: steeds vaker duikt Qatar op als onderhandelaar bij internationale conflicten. Die ambities staan ook centraal tijdens het Nederlandse staatsbezoek aan Qatar, dat vanavond begint. Maar hoe doe je dat, bemiddelaar worden? Op de campus van Georgetown University in Doha pro",
-      "url": "https://nos.nl/l/2642892",
-      "datum": "2 uur geleden",
-      "regio": "Europa",
+      "titel": "Anthropic verbiedt gebruik AI-modellen voor kraken van versleutelde data",
+      "beschrijving": "Het Amerikaanse AI-bedrijf Anthropic verbiedt het gebruik van hun AI-modellen voor het kraken van versleutelde data. Het besluit komt een week nadat de Amerikaanse inlichtingendienst NSA waarschuwde dat versleutelde informatie dringend beter beveiligd moet worden, omdat AI-systemen in de nabije toekomst mogelijk al versleutelingsystemen kunnen kraken. \"Vanaf vandaag verbiedt ons beleid het gebruik",
+      "url": "https://nos.nl/l/2642961",
+      "datum": "54 min geleden",
+      "regio": "Wereld",
       "urgentie": "laag",
       "bron": "NOS"
     },
     {
-      "titel": "AfD levert voor het eerst een Duitse deelstaatpremier, partij geldt in Saksen-Anhalt als extreemrechts",
-      "beschrijving": "Voor het eerst sinds de Tweede Wereldoorlog krijgt een Duitse deelstaat een premier van een partij die als extreemrechts is bestempeld. Met Ulrich Siegmund gaat de AfD in Saksen-Anhalt voor het eerst in zijn 13-jarig bestaan een regering leiden. Siegmund werd in het parlement van Saksen-Anhalt gekozen met 44 van de 83 stemmen. Zijn beëdiging liep kort daarna vertraging op doordat iemand in het par",
-      "url": "https://nos.nl/l/2642860",
+      "titel": "Celstraf voor Franse jager die dacht op wild zwijn te mikken, maar man doodschoot",
+      "beschrijving": "Een jager in Frankrijk is veroordeeld tot een jaar celstraf vanwege het doodschieten van een man tijdens de jacht op wilde zwijnen. Dat melden Franse media. De jager dacht te mikken op een wild zwijn en schoot zonder zijn doelwit daadwerkelijk te hebben gezien. Een 65-jarige man, die kastanjes aan het plukken was, kwam hierdoor om het leven. Het incident deed zich afgelopen oktober voor in het Zui",
+      "url": "https://nos.nl/l/2642960",
+      "datum": "2 uur geleden",
+      "regio": "Wereld",
+      "urgentie": "laag",
+      "bron": "NOS"
+    },
+    {
+      "titel": "Veelgeprezen stripicoon Frank Miller overleden, 'bracht karakters tot leven'",
+      "beschrijving": "Stripicoon Frank Miller is op 69-jarige leeftijd overleden, meldt zijn familie op Instagram. De veelgeprezen stripmaker en tekenaar schreef de verhalen voor Batman: The Dark Knight Returns, Sin City, 300 en Daredevil. Miller werd geboren in 1957 in het Amerikaanse dorp Olney, in Maryland, als de vijfde van zeven kinderen. Hij groeide op in Vermont, waar zijn familie zag \"hoe een angstig, kwetsbaar",
+      "url": "https://nos.nl/l/2642949",
       "datum": "4 uur geleden",
       "regio": "Wereld",
       "urgentie": "laag",
       "bron": "NOS"
     },
     {
-      "titel": "Twee jaar na de val van Assad weer hoop in Syrië, maar armoede is groot",
-      "beschrijving": "Twee jaar na de val van het bewind van president Assad is Syrië onherkenbaar veranderd. De portretten en standbeelden van Assad en zijn vader zijn uit het straatbeeld verdwenen. Voor het eerst durven Syriërs hun mening in het openbaar te delen en is er ruimte voor politieke discussie en protest. Het land is weer zichtbaar op het wereldtoneel. Na een razendsnelle opmars van de rebellen onder leidin",
-      "url": "https://nos.nl/l/2642858",
-      "datum": "5 uur geleden",
-      "regio": "Midden-Oosten",
-      "urgentie": "laag",
-      "bron": "NOS"
-    },
-    {
-      "titel": "Australiër snijdt bij burenruzie met samoeraizwaard vinger af van buurman",
-      "beschrijving": "Een burenruzie heeft een man in Australië zijn vinger gekost. Het slachtoffer werd door zijn buurman aangevallen met een samoeraizwaard. De dader is vandaag veroordeeld tot een celstraf, schrijven Australische media. De aanval vond vorig jaar januari plaats in de hoofdstad Canberra. De twee buurmannen waren voorafgaand aan de aanval de hele dag met elkaar aan het ruziën. Het slachtoffer zag dat de",
-      "url": "https://nos.nl/l/2642857",
-      "datum": "5 uur geleden",
+      "titel": "New York Times tegen AI-bedrijf: 'Auteursrecht staat op de helling'",
+      "beschrijving": "Zoeken naar informatie is nog nooit zo makkelijk geweest. Bij een simpele zoekopdracht rolt er niet alleen een bronnenlijst uit de zoekmachine, maar kun je een hapklaar artikel krijgen waar je niet eens voor hoeft te betalen. Vaak komt dat doordat techbedrijven zonder toestemming nieuwsartikelen gebruiken om AI te trainen. En daar wringt de schoen van veel media. AI-bedrijven gebruiken nu wel heel",
+      "url": "https://nos.nl/l/2642946",
+      "datum": "4 uur geleden",
       "regio": "Wereld",
       "urgentie": "laag",
       "bron": "NOS"
     },
     {
-      "titel": "Artsen zonder Grenzen: voedselcrisis in Sudan verslechtert, 'er is niets te eten'",
-      "beschrijving": "Vanaf half mei tot eind oktober zijn in een ziekenhuis in Zuid-Darfur in Sudan 149 kinderen gestorven aan ondervoeding. In augustus waren dat er alleen al 45, schrijft Artsen zonder Grenzen (AzG) in een persbericht. Kinderen die herstellen van ondervoeding, keren volgens AzG vaak alsnog ernstig ondervoed terug naar het ziekenhuis omdat er niets te eten is. De Sudanese bevolking wordt al ruim drie ",
-      "url": "https://nos.nl/l/2642856",
-      "datum": "5 uur geleden",
+      "titel": "Duitse zangeres en actrice Cornelia Froboess (Zwei Kleine Italiener) overleden",
+      "beschrijving": "De Duitse zangeres en actrice Cornelia Froboess (83) is overleden. In Nederland was ze vooral bekend door haar deelname aan het Eurovisie Songfestival in 1962. In Duitsland brak ze elf jaar eerder al door met een liedje dat haar vader schreef. Dat bleek het startsein voor carrière als zangeres, film-, tv- en theateractrice die zeventig jaar omspande. \"Froboess ging steeds haar eigen weg\", schrijft",
+      "url": "https://nos.nl/l/2642937",
+      "datum": "6 uur geleden",
       "regio": "Wereld",
       "urgentie": "laag",
       "bron": "NOS"
     },
     {
-      "titel": "Israëlische 'apartheidsapp' verwerkt data in Nederlands datacenter, zeggen ngo's",
-      "beschrijving": "Mensenrechtenorganisaties hebben bij de Autoriteit Persoonsgegevens (AP) een handhavingsverzoek ingediend tegen Microsoft. Volgens ngo's The Rights Forum en het in de VS gevestigde Eko worden data van een controversiële Israëlische app verwerkt in een in Nederland gevestigd datacenter van het techbedrijf. Het zou gaan om het enorme datacenter van Microsoft in Middenmeer in Noord-Holland, schrijven",
-      "url": "https://nos.nl/l/2642835",
+      "titel": "Dood van Chinese chef-kok in New York rijt oude wonden open",
+      "beschrijving": "De dood van de 42-jarige Chinese \"Jacky\" Jie Cai Liang in New York maakt pijnlijke herinneringen los bij de Aziatisch-Amerikaanse gemeenschap. Liang werd op de avond van Thanksgiving zwaar mishandeld. Hij overleed afgelopen vrijdag aan zijn verwondingen. Op 25 november, rond 21.30 uur, werd chef-kok Liang in de metro lastiggevallen, schrijft CNN op basis van politiedocumenten. Er ontstond ruzie, L",
+      "url": "https://nos.nl/l/2642936",
+      "datum": "6 uur geleden",
+      "regio": "Wereld",
+      "urgentie": "laag",
+      "bron": "NOS"
+    },
+    {
+      "titel": "Geschokte reacties in Duitsland met extreemrechts aan de macht in Saksen-Anhalt",
+      "beschrijving": "Na de verkiezing van Ulrich Siegmund tot ministerpresident in Saksen-Anhalt stromen de reacties uit heel Duitsland binnen. Bondskanselier Merz noemt de verkiezing een \"ingrijpend keerpunt\" voor Duitsland. \"Veel mensen hebben zorgen, veel mensen zijn bang, maar we hebben een sterke democratie. Die democratie is niet weggestemd. We hebben de middelen om de vrijheid en de rechten van alle burgers te ",
+      "url": "https://nos.nl/l/2642934",
       "datum": "7 uur geleden",
       "regio": "Wereld",
       "urgentie": "laag",
       "bron": "NOS"
     },
     {
-      "titel": "Duitse politie zorgt voor verbazing met opvallende compositietekening",
-      "beschrijving": "In Duitsland is ophef ontstaan over een compositietekening van de politie van twee inbrekers. De tekening oogt nogal kinderlijk. In Dresden braken gisteren twee vrouwen in in een appartementencomplex van een 89-jarige vrouw. De inbrekers hadden niet verwacht dat de vrouw thuis was. Toen de inbrekers dat doorhadden, sloegen ze op de vlucht. Op basis van verklaringen van de bewoonster werden er twee",
-      "url": "https://nos.nl/l/2642824",
+      "titel": "Veel ontslagen bij kledingfabrieken in Bangladesh: 'Intimidatie van arbeiders'",
+      "beschrijving": "Bijna 2500 kledingarbeiders in Bangladesh zijn gisteren ontslagen of geschorst. Volgens vakbonden zijn ze gestraft, omdat ze de afgelopen maanden hebben meegedaan aan protesten voor loonsverhoging. Kledingfabrikanten proberen zo hun medewerkers te intimideren, zeggen mensenrechtenorganisaties. Na China is Bangladesh de grootste kledingproducent ter wereld, met bijna vier miljoen werknemers. De sec",
+      "url": "https://nos.nl/l/2642921",
       "datum": "8 uur geleden",
+      "regio": "China/Taiwan",
+      "urgentie": "laag",
+      "bron": "NOS"
+    },
+    {
+      "titel": "US Supreme Court weighs Arizona’s proof-of-citizenship voter requirements",
+      "beschrijving": "Republicans have largely backed the requirements, while advocacy groups warn they could disenfranchise eligible voters.",
+      "url": "https://www.aljazeera.com/news/2026/12/9/us-supreme-court-weighs-arizonas-proof-of-citizenship-voter-requirements?traffic_source=rss",
+      "datum": "13 min geleden",
       "regio": "Wereld",
-      "urgentie": "laag",
-      "bron": "NOS"
-    },
-    {
-      "titel": "The New York Times klaagt Elon Musks SpaceXSI aan wegens auteursrechtschending Grok",
-      "beschrijving": "The New York Times heeft SpaceXSI, het bedrijf achter socialemediaplatform X en AI-chatbot Grok, voor de federale rechtbank in San Francisco aangeklaagd. De krant zegt dat het bedrijf van Elon Musk miljoenen artikelen van de krant zonder toestemming heeft gebruikt om de chatbot Grok te trainen. De krant eist een schadevergoeding van miljarden dollars, melden Amerikaanse media. Een exact bedrag is ",
-      "url": "https://nos.nl/l/2642821",
-      "datum": "8 uur geleden",
-      "regio": "Wereld",
-      "urgentie": "laag",
-      "bron": "NOS"
-    },
-    {
-      "titel": "Wekdienst 8/12: Krijgt Duitse deelstaat AfD-premier? • Hercules landt in Soesterberg",
-      "beschrijving": "Goedemorgen! In Duitsland kiest het parlement van Saksen-Anhalt een nieuwe premier, en in Soesterberg landt vandaag voor het eerst in bijna 20 jaar een militair vliegtuig. Eerst het weer: Bewolkt en grijs met lokaal motregen, vooral in het noorden en oosten van het land. In het zuiden kan de zon er soms doorpiepen. Het wordt 3 graden in Limburg tot 9 graden in het noordwesten. Vanavond en vannacht",
-      "url": "https://nos.nl/l/2642805",
-      "datum": "11 uur geleden",
-      "regio": "Europa",
-      "urgentie": "laag",
-      "bron": "NOS"
-    },
-    {
-      "titel": "US congressman backtracks on calling Israel’s war in Gaza a ‘genocide’",
-      "beschrijving": "Democratic lawmaker Jerry Nadler made the remarks in an exit interview as he prepares to leave the US Congress.",
-      "url": "https://www.aljazeera.com/news/2026/12/8/us-congressman-backtracks-on-calling-israels-war-in-gaza-a-genocide?traffic_source=rss",
-      "datum": "43 min geleden",
-      "regio": "Gaza/Israël",
       "urgentie": "laag",
       "bron": "Al Jazeera"
     },
     {
-      "titel": "Could China hold the key to ending the Russia-Ukraine war?",
-      "beschrijving": "Could China hold the key to ending the Russia-Ukraine war?",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/could-china-hold-the-key-to-ending-the-russia-ukraine-war?traffic_source=rss",
-      "datum": "58 min geleden",
-      "regio": "Oekraïne",
+      "titel": "Houthi strike on Riyadh’s Kingdom Tower injures 13, damages site",
+      "beschrijving": "The Houthis warned people to evacuate Kingdom Tower, calling it a &#039;legitimate target&#039; ahead of Riyadh strike.",
+      "url": "https://www.aljazeera.com/news/2026/12/9/houthi-strike-on-riyadhs-kingdom-tower-injures-13-damages-site?traffic_source=rss",
+      "datum": "18 min geleden",
+      "regio": "Wereld",
       "urgentie": "laag",
       "bron": "Al Jazeera"
+    },
+    {
+      "titel": "US says Iran’s economic collapse in ‘acceleration phase’",
+      "beschrijving": "US Treasury Secretary Scott Bessent says the world can live without Iranian oil.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/us-says-irans-economic-collapse-in-acceleration?traffic_source=rss",
+      "datum": "27 min geleden",
+      "regio": "Iran",
+      "urgentie": "laag",
+      "bron": "Al Jazeera"
+    },
+    {
+      "titel": "Rights groups slam US strikes on alleged drug boats as ‘mass murder’",
+      "beschrijving": "Advocates have called for accountability as the death toll from US attacks off Latin America surpasses 250 people.",
+      "url": "https://www.aljazeera.com/news/2026/12/9/rights-groups-slam-us-strikes-on-alleged-drug-boats-as-mass-murder?traffic_source=rss",
+      "datum": "57 min geleden",
+      "regio": "Wereld",
+      "urgentie": "laag",
+      "bron": "Al Jazeera"
+    },
+    {
+      "titel": "World on borrowed time with AI safety, Microsoft warns",
+      "beschrijving": "Microsoft president Brad Smith says the world should not wait for \"something truly catastrophic\" before acting.",
+      "url": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss",
+      "datum": "8 uur geleden",
+      "regio": "Wereld",
+      "urgentie": "laag",
+      "bron": "BBC World"
     },
     {
       "titel": "Far right takes power in German state for first time since World War Two",
       "beschrijving": "Germany's chancellor warns of a \"profound turning-point\" after the AfD's Ulrich Siegmund becomes leader of Saxony-Anhalt.",
       "url": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss",
-      "datum": "1 uur geleden",
+      "datum": "9 uur geleden",
       "regio": "Wereld",
       "urgentie": "laag",
       "bron": "BBC World"
     },
     {
-      "titel": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
-      "beschrijving": "The move is intended to pressure Democrats and Republicans to come to an agreement on a budget by the 11 December deadline.",
-      "url": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss",
-      "datum": "4 uur geleden",
-      "regio": "Oekraïne",
+      "titel": "Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China",
+      "beschrijving": "Megaspeed is a Singaporean firm at the heart of the ongoing scandal surrounding Nvidia.",
+      "url": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss",
+      "datum": "7 uur geleden",
+      "regio": "China/Taiwan",
       "urgentie": "laag",
       "bron": "BBC World"
     }
   ],
   "ticker": [
-    "Meerdere doden bij Pakistaanse luchtaanvallen op Afghanistan",
-    "Gunmen kill dozens in coordinated attacks in Nigeria",
-    "UN Security Council demands end to attacks on hospitals in war",
+    "Olietankers op mijnen gevaren in Straat van Hormuz, Qatar veroordeelt eerdere aanval",
+    "Blast rocks Riyadh as Saudi Arabia intercepts Houthi missiles",
     "Ethiopian athlete Frehiwot Gesese found killed at home",
-    "Why is the US lifting sanctions on some of Iran’s ‘shadow’ fleet?",
-    "Indonesia’s military evacuates thousands from Papua after riots",
-    "Nvidia made 'non-public' agreement with China, top lawyer tells Congress",
-    "Qatar bemiddelt steeds vaker, ook studenten worden klaargestoomd",
-    "AfD levert voor het eerst een Duitse deelstaatpremier, partij geldt in Saksen-Anhalt als extreemrechts",
-    "Twee jaar na de val van Assad weer hoop in Syrië, maar armoede is groot"
+    "Na AI-bedrijven waarschuwt ook Microsoft-topman voor gevaren van AI",
+    "An economic ‘reckoning’? US Treasury’s Bessent announces new Iran sanctions",
+    "Anthropic verbiedt gebruik AI-modellen voor kraken van versleutelde data",
+    "Celstraf voor Franse jager die dacht op wild zwijn te mikken, maar man doodschoot",
+    "Veelgeprezen stripicoon Frank Miller overleden, 'bracht karakters tot leven'",
+    "New York Times tegen AI-bedrijf: 'Auteursrecht staat op de helling'",
+    "Duitse zangeres en actrice Cornelia Froboess (Zwei Kleine Italiener) overleden"
   ]
 }
