@@ -1,155 +1,146 @@
 {
-  "bijgewerkt": "11 Dec 2026 14:19 UTC",
+  "bijgewerkt": "12 Dec 2026 07:29 UTC",
   "artikelen": [
     {
-      "titel": "Four killed in suspected car bombing in central Kyiv",
-      "beschrijving": "A car blast in central Kyiv has killed four people and left another injured, prompting a major police investigation",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/11/four-killed-in-suspected-car-bombing-in-central-kyiv?traffic_source=rss",
-      "datum": "24 min geleden",
-      "regio": "Oekraïne",
-      "urgentie": "hoog",
-      "bron": "Al Jazeera"
-    },
-    {
-      "titel": "Israel launches deadly attacks in Gaza, West Bank, as Eisenkot takes power",
-      "beschrijving": "The continued violence increases concern that change of Israeli leadership unlikely to improve situation on the ground.",
-      "url": "https://www.aljazeera.com/news/2026/12/11/israel-launches-deadly-attacks-in-gaza-west-bank-as-eisenkot-takes-power?traffic_source=rss",
-      "datum": "54 min geleden",
-      "regio": "Gaza/Israël",
-      "urgentie": "hoog",
-      "bron": "Al Jazeera"
-    },
-    {
-      "titel": "Car bomb kills three senior Ukrainian military figures in centre of Kyiv",
-      "beschrijving": "Sources tell the BBC that Brig Gen Serhi Sirchenko was killed and the bombing is being classed as a \"terrorist act\".",
-      "url": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss",
-      "datum": "17 min geleden",
-      "regio": "Oekraïne",
-      "urgentie": "hoog",
-      "bron": "BBC World"
-    },
-    {
-      "titel": "Time Magazine kiest topman van AI-bedrijf Anthropic als Persoon van het Jaar",
-      "beschrijving": "Het Amerikaanse Time Magazine heeft Dario Amodei uitgeroepen tot Persoon van het Jaar. Amodei is CEO van AI-bedrijf Antrophic, het bedrijf achter de bekende taalmodellen van Claude. Tevens is hij onderzoeker en ondernemer op het gebied van kunstmatige intelligentie. Het magazine prijst Amodei voor zijn rol in het huidige AI-tijdperk. Volgens het blad is Amodei \"een pionier in een nieuwe vorm van i",
-      "url": "https://nos.nl/l/2643331",
+      "titel": "Mohammed bin Salman onder druk nu Houthi's steeds dieper in Saudi-Arabië aanvallen",
+      "beschrijving": "Afgelopen zomer is Saudi-Arabië opnieuw verzeild geraakt in een gewelddadige escalatie met de door Iran-gesteunde Houthi's in Jemen. De spanningen lopen zo hoog op dat kroonprins Mohammed bin Salman gisteren zijn bezoek aan de G20-top in Miami, die maandag van start gaat, afzegde. Volgens hem omdat hij \"in het koninkrijk moet blijven ter bescherming van de veiligheid van de bevolking\". In het begi",
+      "url": "https://nos.nl/l/2643438",
       "datum": "1 uur geleden",
-      "regio": "Wereld",
-      "urgentie": "midden",
+      "regio": "Iran",
+      "urgentie": "hoog",
       "bron": "NOS"
     },
     {
-      "titel": "Eritreans flee to the mountains as military call-up intensifies",
-      "beschrijving": "The authorities are doubling down on a military call-up - targeting school dropouts and those in their 70s.",
-      "url": "https://www.bbc.co.uk/news/articles/cm894225d17zo?at_medium=RSS&at_campaign=rss",
-      "datum": "6 uur geleden",
-      "regio": "Wereld",
-      "urgentie": "midden",
-      "bron": "BBC World"
-    },
-    {
-      "titel": "Van Bill Gates tot Harry en Meghan: miljoenen paspoortgegevens gelekt door hack",
-      "beschrijving": "De persoonsgegevens van tal van politici, leden van koninklijke huizen en andere beroemdheden liggen op straat. Dat is het werk van de Amerikaanse beveiligingsonderzoeker Eaton Zveare. Hij zegt toegang te hebben gekregen tot de paspoortgegevens van miljoenen mensen door in te breken in de immigratie- en douanesystemen van zes landen. Om de ernst van de beveiligingslekken aan te tonen, publiceerde ",
-      "url": "https://nos.nl/l/2643343",
-      "datum": "3 min geleden",
-      "regio": "Wereld",
-      "urgentie": "laag",
-      "bron": "NOS"
-    },
-    {
-      "titel": "Chileens museum blijkt koper van wraakjurk prinses Diana",
-      "beschrijving": "De revenge dress of wraakjurk van de Britse prinses Diana werd gisteren in New York voor omgerekend 5,4 miljoen euro geveild, maar aan wie was tot nu toe geheim. Het blijkt het Museo de la Moda in de Chileense hoofdstad Santiago te zijn. \"Ik bevestig dat wij de jurk hebben verworven om hem te behouden voor toekomstige generaties\", zegt conservator Jessica Meza op de Amerikaanse nieuwswebsite Page ",
-      "url": "https://nos.nl/l/2643335",
-      "datum": "40 min geleden",
-      "regio": "Wereld",
-      "urgentie": "laag",
-      "bron": "NOS"
-    },
-    {
-      "titel": "Hoe Trump Oekraïne gebruikt als chantagemiddel bij onderhandelingen over begroting",
-      "beschrijving": "Opnieuw dreigt in de Verenigde Staten een shutdown van de overheid. Als er om middernacht in het Congres geen akkoord is over de begroting, wordt een groot deel van de overheidsmedewerkers niet meer betaald. Om dat te voorkomen, zette president Trump deze week een opmerkelijk breekijzer in: de kwetsbaarheid van Oekraïne. Oekraïne gaat gebukt onder zware Russische bombardementen en is afhankelijk v",
-      "url": "https://nos.nl/l/2643320",
-      "datum": "2 uur geleden",
-      "regio": "Oekraïne",
-      "urgentie": "laag",
-      "bron": "NOS"
-    },
-    {
-      "titel": "Franse premier Lecornu overleeft twee moties van wantrouwen: regeringsval afgewend",
-      "beschrijving": "De Franse premier Lecornu heeft twee moties van wantrouwen in het parlement overleefd. Die waren ingediend omdat de premier een omstreden wetsartikel had gebruikt om een deel van de begroting voor volgend jaar zonder stemming door het parlement te loodsen. De twee moties van wantrouwen kwamen uit de koker van radicaal-linkse oppositiepartij La France Insoumise (LFI) en de linkse Parti Socialiste (",
-      "url": "https://nos.nl/l/2643317",
-      "datum": "3 uur geleden",
-      "regio": "Wereld",
-      "urgentie": "laag",
-      "bron": "NOS"
-    },
-    {
-      "titel": "Weer vrienden met Trump en meer diplomatie? 'Eisenkot ziet niet hele regio als dreiging'",
-      "beschrijving": "De nieuwe Israëlische premier Gadi Eisenkot erft van zijn voorganger een reeks oorlogen en diplomatieke conflicten. Belangrijk voor Israël is het herstellen van de band met de Verenigde Staten, de militaire steunpilaar van het land. Die relatie was flink bekoeld. President Donald Trump zou Benjamin Netanyahu aan de telefoon eens \"knettergek\" hebben genoemd. \"Ik denk dat hij het uitstekend zal doen",
-      "url": "https://nos.nl/l/2643316",
-      "datum": "3 uur geleden",
-      "regio": "Gaza/Israël",
-      "urgentie": "laag",
-      "bron": "NOS"
-    },
-    {
-      "titel": "Vier doden bij auto-explosie in Kyiv, onder wie hooggeplaatste generaal",
-      "beschrijving": "Bij een autobom in Kyiv zijn zeker vier mensen omgekomen. Een van de slachtoffers is de hooggeplaatste Oekraïense brigadegeneraal Serhi Sirtsjenko, melden militaire bronnen aan diverse media. Sirtsjenko wordt gezien als een held in Oekraïne, hij leidde onder meer een operationeel commando in het noorden van het land. Ook een luitenant-kolonel en een majoor kwamen om het leven bij de aanslag. Het i",
-      "url": "https://nos.nl/l/2643303",
-      "datum": "4 uur geleden",
-      "regio": "Oekraïne",
-      "urgentie": "laag",
-      "bron": "NOS"
-    },
-    {
-      "titel": "Wereldberoemd aapje Punch, bekend van zijn orang-oetanknuffel, dood",
-      "beschrijving": "Het wereldberoemde aapje Punch is dood. Dat heeft zijn dierentuin in de Japanse stad Ichikawa, vlak bij Tokio, bekendgemaakt. Het door zijn moeder verstoten sneeuwaapje veroverde de harten van mensen wereldwijd toen hij liefde zocht bij een knuffelorang-oetan. Punch werd veelvuldig gefilmd terwijl hij de knuffel door zijn verblijf sleepte. Punch, geboren in 2025, is vermoedelijk gestorven als gevo",
-      "url": "https://nos.nl/l/2643298",
-      "datum": "4 uur geleden",
-      "regio": "Wereld",
-      "urgentie": "laag",
-      "bron": "NOS"
-    },
-    {
-      "titel": "Prijzenregen voor GTA VI bij Game Awards, ook uitgeroepen tot game van het jaar",
-      "beschrijving": "Grand Theft Auto VI heeft de Game Awards gedomineerd door acht prijzen in de wacht te slepen. Ook de belangrijkste prijs, die voor game van het jaar, werd door het spel gewonnen. Het is voor het eerst dat gamemaker Rockstar Games ook de belangrijkste gameprijs wint. In 2018 won Rockstar met Red Dead Redemption 2 vier prijzen, maar ging de prijs voor beste game naar God of War. De Game Awards, zeg ",
-      "url": "https://nos.nl/l/2643292",
+      "titel": "Aanslag op islamitisch centrum VS, doodgeschoten dader droeg hakenkruis",
+      "beschrijving": "In de Amerikaanse staat Wisconsin zijn bij een aanslag op een islamitisch centrum twee mensen omgekomen, onder wie de dader. De politie spreekt van een doelgerichte aanval op de moslimgemeenschap. De schutter was een 19-jarige man die uit een auto stapte en om zich heen begon te schieten. Op dat moment waren er veel mensen in de moskee voor het vrijdagmiddaggebed. Op sociale media circuleren beeld",
+      "url": "https://nos.nl/l/2643433",
       "datum": "5 uur geleden",
       "regio": "Wereld",
-      "urgentie": "laag",
+      "urgentie": "hoog",
       "bron": "NOS"
     },
     {
-      "titel": "Wetsvoorstel VS met grote gevolgen voor ASML onverwacht nog niet aangenomen",
-      "beschrijving": "Het Amerikaanse Congres heeft tegen de verwachtingen in nog niet ingestemd met de Match Act, die grote gevolgen heeft voor het Nederlandse ASML. De jaarlijkse defensiebegroting waar de wet onder valt werd door opstandige Republikeinen tegengehouden. De kans is echter groot dat de wet later alsnog wordt aangenomen. De wet zou een beperking betekenen voor de export van het Nederlandse ASML naar Chin",
-      "url": "https://nos.nl/l/2643277",
-      "datum": "7 uur geleden",
+      "titel": "Palestinian basketball player Musa killed in Israeli attack on Gaza",
+      "beschrijving": "Musa Khaled Musa, who had represented Palestine, was killed in an attack on the Maghazi refugee camp in central Gaza.",
+      "url": "https://www.aljazeera.com/sports/2026/12/12/palestinian-basketball-player-musa-killed-in-israeli-attack-on-gaza?traffic_source=rss",
+      "datum": "29 min geleden",
+      "regio": "Gaza/Israël",
+      "urgentie": "hoog",
+      "bron": "Al Jazeera"
+    },
+    {
+      "titel": "Zelensky condemns 'insane' Russian strike on bus as attacks kill 29 in Ukraine",
+      "beschrijving": "At least 25 are killed in strikes on buses in one city, after three senior Ukrainian military figures die in a car explosion in Kyiv",
+      "url": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss",
+      "datum": "9 uur geleden",
+      "regio": "Oekraïne",
+      "urgentie": "hoog",
+      "bron": "BBC World"
+    },
+    {
+      "titel": "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
+      "beschrijving": "The 19-year-old suspect, who was fatally shot by an armed individual, wore body armour with a swastika on it.",
+      "url": "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro?at_medium=RSS&at_campaign=rss",
+      "datum": "6 uur geleden",
+      "regio": "Wereld",
+      "urgentie": "hoog",
+      "bron": "BBC World"
+    },
+    {
+      "titel": "Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires",
+      "beschrijving": "Putin and Zelensky held separate calls with Trump to discuss a planned prisoner swap and ceasefire proposals.",
+      "url": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss",
+      "datum": "1 uur geleden",
+      "regio": "Oekraïne",
+      "urgentie": "midden",
+      "bron": "BBC World"
+    },
+    {
+      "titel": "Slachtoffers en veel schade door explosie van Servische munitiefabriek",
+      "beschrijving": "Een explosie van een munitiefabriek heeft in Servië veel schade veroorzaakt. Er wordt gesproken over tientallen slachtoffers, onder wie waarschijnlijk ook doden, en ravage op grote schaal. De ontploffing in de fabriek deed zich rond 03.15 uur voor in het plaatsje Baric, zo'n 20 kilometer ten noordoosten van de hoofdstad Belgrado. Direct daarna volgden meerdere kleinere explosies, waarschijnlijk de",
+      "url": "https://nos.nl/l/2643453",
+      "datum": "11 min geleden",
       "regio": "Wereld",
       "urgentie": "laag",
       "bron": "NOS"
     },
     {
-      "titel": "China shows armed humanoid robots: Are these the soldiers of tomorrow?",
-      "beschrijving": "China also displayed upgraded anti-submarine aircraft, new drone weapons and capabilities at this week&#039;s airshow.",
-      "url": "https://www.aljazeera.com/news/2026/12/11/china-shows-armed-humanoid-robots-are-these-the-soldiers-of-tomorrow?traffic_source=rss",
+      "titel": "Congres VS weet ternauwernood sluiting van overheid te voorkomen",
+      "beschrijving": "Het Amerikaanse Congres heeft ternauwernood voorkomen dat grote delen van de overheid op slot gaan wegens geldgebrek. Enkele uren voordat een deadline verliep stemde de Senaat in met drie maanden uitstel. Een shutdown van overheidsdiensten komt vaker voor als het Congres en de president het niet eens kunnen worden over het budget. Sinds Trump vorig jaar aan zijn tweede termijn begon, is dat al dri",
+      "url": "https://nos.nl/l/2643450",
+      "datum": "35 min geleden",
+      "regio": "VS",
+      "urgentie": "laag",
+      "bron": "NOS"
+    },
+    {
+      "titel": "Wekdienst 12/12: Puigdemont terug naar Spanje • Spoorlijn Coevorden-Bad Bentheim heropent",
+      "beschrijving": "Goedemorgen! De voormalige Catalaanse regiopremier Puigdemont keert terug naar Spanje en voor het eerst in bijna 90 jaar rijdt er weer een trein tussen Coevorden en het Duitse Bad Bentheim. Eerst het weer: Er trekken buien over het land en soms schijnt even de zon. Vanmiddag zijn er vanuit het westen minder buien en breekt op meer plaatsen de zon door. Het wordt 5 tot 8 graden en er staat een mati",
+      "url": "https://nos.nl/l/2643447",
+      "datum": "45 min geleden",
+      "regio": "Afrika",
+      "urgentie": "laag",
+      "bron": "NOS"
+    },
+    {
+      "titel": "AfD Saksen-Anhalt wil einde aan de publieke omroep, hoeveel macht heeft de partij echt?",
+      "beschrijving": "Zijn beëdiging als deelstaatpremier is nog geen week geleden, maar het eerste wetsvoorstel van de Alternative für Deutschland van Ulrich Siegmund is al een feit. Vrijdag diende de AfD-fractie van Saksen-Anhalt, die als rechtsextreem is bestempeld, een voorstel in om de contracten met de regionale omroepen in de deelstaat in te trekken. Volgende week zal daar in het parlement over worden gestemd. H",
+      "url": "https://nos.nl/l/2643439",
       "datum": "1 uur geleden",
-      "regio": "China/Taiwan",
+      "regio": "Wereld",
+      "urgentie": "laag",
+      "bron": "NOS"
+    },
+    {
+      "titel": "Trump: gevechtspauzes afgesproken rond Kerst en Nieuwjaar in Oekraïne",
+      "beschrijving": "Mogelijk zwijgen de wapens enkele dagen rond Kerstmis en Nieuwjaar in Oekraïne. President Trump zegt dat met de leiders van Rusland en Oekraïne te hebben afgesproken. De afspraak over het tijdelijke staakt-het-vuren, verspreid over drie periodes van enkele dagen, is bevestigd door een woordvoerder van Poetin en door president Zelensky. De afspraak, waarvan nog maar moet blijken of die ook wordt na",
+      "url": "https://nos.nl/l/2643434",
+      "datum": "5 uur geleden",
+      "regio": "Oekraïne",
+      "urgentie": "laag",
+      "bron": "NOS"
+    },
+    {
+      "titel": "Studentenprotesten in Iran na sluiting universiteiten om energietekort",
+      "beschrijving": "In Teheran en andere delen van Iran hebben studenten vandaag gedemonstreerd tegen de sluiting van universiteitscampussen en de overstap naar online onderwijs. Met de maatregelen zegt de regering energie te willen besparen. De protesten begonnen gisteravond nadat de Iraanse autoriteiten hadden aangekondigd dat studenten vanaf morgen tien dagen lang online onderwijs moeten volgen. Ook worden de elek",
+      "url": "https://nos.nl/l/2643429",
+      "datum": "9 uur geleden",
+      "regio": "Iran",
+      "urgentie": "laag",
+      "bron": "NOS"
+    },
+    {
+      "titel": "JK Rowling slaat première nieuwe Harry Potter-serie over",
+      "beschrijving": "De Britse schrijfster JK Rowling komt niet naar de première van de nieuwe Harry Potter-serie. Dat bevestigt een bron binnen HBO aan The Hollywood Reporter. Rowling zelf schrijft op X. \"Van harte gefeliciteerd aan iedereen die bij deze fantastische productie betrokken was. Veel plezier!\" De schrijfster, die uitvoerend producent is van de serie, zou ook de castleden nog nooit hebben ontmoet. Regisse",
+      "url": "https://nos.nl/l/2643417",
+      "datum": "11 uur geleden",
+      "regio": "Wereld",
+      "urgentie": "laag",
+      "bron": "NOS"
+    },
+    {
+      "titel": "Aantal eboladoden loopt snel op door geweld in Oost-Congo",
+      "beschrijving": "Het aantal doden als gevolg van het ebolavirus in Congo is sinds vorige maand hard gestegen. Inmiddels zijn er bijna 6500 doden. Op 15 november waren dat er nog 5500. Ook het aantal geregistreerde besmettingen is hard opgelopen, van 11.000 vorige maand tot ruim 13.000 nu, volgens cijfers van de Congolese regering. In vier provincies zijn er de laatste 42 dagen geen nieuwe gevallen gemeld, maar in ",
+      "url": "https://nos.nl/l/2643412",
+      "datum": "11 uur geleden",
+      "regio": "Afrika",
+      "urgentie": "laag",
+      "bron": "NOS"
+    },
+    {
+      "titel": "Deported from Malaysia, 1,450 Myanmar nationals arrive in Yangon",
+      "beschrijving": "UNHCR and rights groups have warned that returnees face serious risks, including persecution.",
+      "url": "https://www.aljazeera.com/news/2026/12/12/deported-from-malaysia-1450-myanmar-nationals-arrive-in-yangon?traffic_source=rss",
+      "datum": "31 min geleden",
+      "regio": "Wereld",
       "urgentie": "laag",
       "bron": "Al Jazeera"
     },
     {
-      "titel": "Israel did not commit genocide alone: Complicity demands consequences",
-      "beschrijving": "Citizen-led tribunals can help hold governments across the world to account for their complicity in Gaza.",
-      "url": "https://www.aljazeera.com/opinions/2026/12/11/israel-did-not-commit-genocide-alone-complicity-demands-consequences?traffic_source=rss",
-      "datum": "1 uur geleden",
-      "regio": "Gaza/Israël",
-      "urgentie": "laag",
-      "bron": "Al Jazeera"
-    },
-    {
-      "titel": "‘Free Palestine’: Gaming award winner calls for Xbox boycott",
-      "beschrijving": "Jake Strasser drew cheers at The Game Awards as he urged an Xbox boycott over Microsoft’s ties to the Israeli military.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/11/free-palestine-gaming-award-winner-calls-for-xbox-boycott?traffic_source=rss",
-      "datum": "1 uur geleden",
+      "titel": "Why Israel’s closure of UNRWA schools continues despite UN demands",
+      "beschrijving": "A UN resolution demands Israel lift restrictions on UNRWA, but six schools in occupied East Jerusalem remain closed.",
+      "url": "https://www.aljazeera.com/news/2026/12/12/why-israels-closure-of-unrwa-schools-continues-despite-un-demands?traffic_source=rss",
+      "datum": "2 uur geleden",
       "regio": "Gaza/Israël",
       "urgentie": "laag",
       "bron": "Al Jazeera"
@@ -158,7 +149,7 @@
       "titel": "Trump congratulates new Israeli PM Eisenkot, as Netanyahu vows to fight on",
       "beschrijving": "The US president invites Gadi Eisenkot to visit the White House as the new Israeli government takes office after ousting Benjamin Netanyahu.",
       "url": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss",
-      "datum": "2 uur geleden",
+      "datum": "19 uur geleden",
       "regio": "Gaza/Israël",
       "urgentie": "laag",
       "bron": "BBC World"
@@ -167,31 +158,22 @@
       "titel": "India-Bangladesh water treaty set to expire with no deal in sight",
       "beschrijving": "Bangladesh accuses India of stalling negotiations to renew the water-sharing treaty that expires this week.",
       "url": "https://www.bbc.co.uk/news/articles/cm62p1xjx365o?at_medium=RSS&at_campaign=rss",
-      "datum": "13 uur geleden",
+      "datum": "1 dagen geleden",
       "regio": "Wereld",
-      "urgentie": "laag",
-      "bron": "BBC World"
-    },
-    {
-      "titel": "'We don't need cowardly public figures': China celebrities urged to condemn killing of New York chef",
-      "beschrijving": "Chinese social media users want celebrities to speak up for Liang Jie Cai - or face sanction from China's lucrative market.",
-      "url": "https://www.bbc.co.uk/news/articles/c8vg2e9znv1go?at_medium=RSS&at_campaign=rss",
-      "datum": "14 uur geleden",
-      "regio": "China/Taiwan",
       "urgentie": "laag",
       "bron": "BBC World"
     }
   ],
   "ticker": [
-    "Four killed in suspected car bombing in central Kyiv",
-    "Israel launches deadly attacks in Gaza, West Bank, as Eisenkot takes power",
-    "Car bomb kills three senior Ukrainian military figures in centre of Kyiv",
-    "Time Magazine kiest topman van AI-bedrijf Anthropic als Persoon van het Jaar",
-    "Eritreans flee to the mountains as military call-up intensifies",
-    "Van Bill Gates tot Harry en Meghan: miljoenen paspoortgegevens gelekt door hack",
-    "Chileens museum blijkt koper van wraakjurk prinses Diana",
-    "Hoe Trump Oekraïne gebruikt als chantagemiddel bij onderhandelingen over begroting",
-    "Franse premier Lecornu overleeft twee moties van wantrouwen: regeringsval afgewend",
-    "Weer vrienden met Trump en meer diplomatie? 'Eisenkot ziet niet hele regio als dreiging'"
+    "Mohammed bin Salman onder druk nu Houthi's steeds dieper in Saudi-Arabië aanvallen",
+    "Aanslag op islamitisch centrum VS, doodgeschoten dader droeg hakenkruis",
+    "Palestinian basketball player Musa killed in Israeli attack on Gaza",
+    "Zelensky condemns 'insane' Russian strike on bus as attacks kill 29 in Ukraine",
+    "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
+    "Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires",
+    "Slachtoffers en veel schade door explosie van Servische munitiefabriek",
+    "Congres VS weet ternauwernood sluiting van overheid te voorkomen",
+    "Wekdienst 12/12: Puigdemont terug naar Spanje • Spoorlijn Coevorden-Bad Bentheim heropent",
+    "AfD Saksen-Anhalt wil einde aan de publieke omroep, hoeveel macht heeft de partij echt?"
   ]
 }
