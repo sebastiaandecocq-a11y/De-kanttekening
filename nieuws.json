@@ -1,39 +1,30 @@
 {
-  "bijgewerkt": "12 Dec 2026 07:29 UTC",
+  "bijgewerkt": "12 Dec 2026 23:51 UTC",
   "artikelen": [
     {
-      "titel": "Mohammed bin Salman onder druk nu Houthi's steeds dieper in Saudi-Arabië aanvallen",
-      "beschrijving": "Afgelopen zomer is Saudi-Arabië opnieuw verzeild geraakt in een gewelddadige escalatie met de door Iran-gesteunde Houthi's in Jemen. De spanningen lopen zo hoog op dat kroonprins Mohammed bin Salman gisteren zijn bezoek aan de G20-top in Miami, die maandag van start gaat, afzegde. Volgens hem omdat hij \"in het koninkrijk moet blijven ter bescherming van de veiligheid van de bevolking\". In het begi",
-      "url": "https://nos.nl/l/2643438",
+      "titel": "Baby'tje gered uit buik dode moeder na Israëlische luchtaanval in Gaza",
+      "beschrijving": "In Gaza is een baby'tje via een keizersnede uit de buik van zijn dode moeder gered. Dat vertellen dokters in Gaza aan persbureau Reuters. De ouders van het kindje werden gedood door een Israëlische luchtaanval. Afgelopen nacht kwam het jongetje ter wereld via een spoedkeizersnede in het Nasser-ziekenhuis in het zuiden van Gaza, vertelt neonatoloog Nabil Abu Gharara. De moeder was in de negende maa",
+      "url": "https://nos.nl/l/2643572",
       "datum": "1 uur geleden",
-      "regio": "Iran",
-      "urgentie": "hoog",
-      "bron": "NOS"
-    },
-    {
-      "titel": "Aanslag op islamitisch centrum VS, doodgeschoten dader droeg hakenkruis",
-      "beschrijving": "In de Amerikaanse staat Wisconsin zijn bij een aanslag op een islamitisch centrum twee mensen omgekomen, onder wie de dader. De politie spreekt van een doelgerichte aanval op de moslimgemeenschap. De schutter was een 19-jarige man die uit een auto stapte en om zich heen begon te schieten. Op dat moment waren er veel mensen in de moskee voor het vrijdagmiddaggebed. Op sociale media circuleren beeld",
-      "url": "https://nos.nl/l/2643433",
-      "datum": "5 uur geleden",
-      "regio": "Wereld",
-      "urgentie": "hoog",
-      "bron": "NOS"
-    },
-    {
-      "titel": "Palestinian basketball player Musa killed in Israeli attack on Gaza",
-      "beschrijving": "Musa Khaled Musa, who had represented Palestine, was killed in an attack on the Maghazi refugee camp in central Gaza.",
-      "url": "https://www.aljazeera.com/sports/2026/12/12/palestinian-basketball-player-musa-killed-in-israeli-attack-on-gaza?traffic_source=rss",
-      "datum": "29 min geleden",
       "regio": "Gaza/Israël",
       "urgentie": "hoog",
-      "bron": "Al Jazeera"
+      "bron": "NOS"
     },
     {
-      "titel": "Zelensky condemns 'insane' Russian strike on bus as attacks kill 29 in Ukraine",
-      "beschrijving": "At least 25 are killed in strikes on buses in one city, after three senior Ukrainian military figures die in a car explosion in Kyiv",
-      "url": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss",
-      "datum": "9 uur geleden",
-      "regio": "Oekraïne",
+      "titel": "Zeker 55 doden bij Saudische luchtaanval op gevangenis in Jemen",
+      "beschrijving": "In Jemen zijn zeker 55 mensen om het leven gekomen en minstens 27 gewond geraakt door Saudische luchtaanvallen op een gevangenis. Dat meldt een woordvoerder van het ministerie van Volksgezondheid dat door de Houthi's wordt geleid. De gevangenis lag bij Saada, in het noorden van Jemen. Op beelden van persbureau Reuters is te zien dat gewonden onder het puin vandaan worden gehaald en op brancards na",
+      "url": "https://nos.nl/l/2643550",
+      "datum": "3 uur geleden",
+      "regio": "Midden-Oosten",
+      "urgentie": "hoog",
+      "bron": "NOS"
+    },
+    {
+      "titel": "Gaza doctors save baby delivered from mother killed in Israeli air strike",
+      "beschrijving": "The latest attacks have shattered a sense of cautious optimism at the arrival of Israel's new prime minister Gadi Eisenkot.",
+      "url": "https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo?at_medium=RSS&at_campaign=rss",
+      "datum": "11 uur geleden",
+      "regio": "Gaza/Israël",
       "urgentie": "hoog",
       "bron": "BBC World"
     },
@@ -41,139 +32,148 @@
       "titel": "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
       "beschrijving": "The 19-year-old suspect, who was fatally shot by an armed individual, wore body armour with a swastika on it.",
       "url": "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro?at_medium=RSS&at_campaign=rss",
-      "datum": "6 uur geleden",
+      "datum": "9 uur geleden",
       "regio": "Wereld",
       "urgentie": "hoog",
       "bron": "BBC World"
     },
     {
-      "titel": "Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires",
-      "beschrijving": "Putin and Zelensky held separate calls with Trump to discuss a planned prisoner swap and ceasefire proposals.",
-      "url": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss",
-      "datum": "1 uur geleden",
-      "regio": "Oekraïne",
+      "titel": "Belgisch kabinet gevallen over begroting, waarschijnlijk nieuwe verkiezingen",
+      "beschrijving": "Het kabinet in België is gevallen. Koning Filip heeft vanmiddag het ontslag aanvaard van premier Bart De Wever, van de Vlaams-nationalistische N-VA. Hij bood zijn ontslag aan, omdat zijn coalitie het na maanden steggelen niet eens kon worden over de begroting. De regering mag de komende tijd alleen lopende zaken afhandelen, staat in een verklaring van het paleis. Volgens politiek verslaggever Ivan",
+      "url": "https://nos.nl/l/2643492",
+      "datum": "9 uur geleden",
+      "regio": "Wereld",
+      "urgentie": "midden",
+      "bron": "NOS"
+    },
+    {
+      "titel": "500 applications and no luck: A top student's battle to find a job in China",
+      "beschrijving": "For Chinese graduates, the belief that degrees will lead to a better life is crumbling in a slowing economy.",
+      "url": "https://www.bbc.co.uk/news/articles/crwy4kgk9q32o?at_medium=RSS&at_campaign=rss",
+      "datum": "51 min geleden",
+      "regio": "China/Taiwan",
       "urgentie": "midden",
       "bron": "BBC World"
     },
     {
-      "titel": "Slachtoffers en veel schade door explosie van Servische munitiefabriek",
-      "beschrijving": "Een explosie van een munitiefabriek heeft in Servië veel schade veroorzaakt. Er wordt gesproken over tientallen slachtoffers, onder wie waarschijnlijk ook doden, en ravage op grote schaal. De ontploffing in de fabriek deed zich rond 03.15 uur voor in het plaatsje Baric, zo'n 20 kilometer ten noordoosten van de hoofdstad Belgrado. Direct daarna volgden meerdere kleinere explosies, waarschijnlijk de",
-      "url": "https://nos.nl/l/2643453",
-      "datum": "11 min geleden",
+      "titel": "Canadees tankstation krijgt boete voor tienduizenden liters gelekte brandstof",
+      "beschrijving": "Een tankstation in het binnenland van de Canadese provincie British Columbia heeft een boete gekregen van 800.000 Canadese dollar (ongeveer 515.000 euro) voor het laten weglekken van duizenden liters brandstof. Bij Lhtako Gas and Convenience Store, in de buurt van de kleine stad Quesnel, lekte gedurende ongeveer twintig maanden 105.000 liter brandstof het milieu in. Als gevolg daarvan raakte in he",
+      "url": "https://nos.nl/l/2643553",
+      "datum": "3 uur geleden",
       "regio": "Wereld",
       "urgentie": "laag",
       "bron": "NOS"
     },
     {
-      "titel": "Congres VS weet ternauwernood sluiting van overheid te voorkomen",
-      "beschrijving": "Het Amerikaanse Congres heeft ternauwernood voorkomen dat grote delen van de overheid op slot gaan wegens geldgebrek. Enkele uren voordat een deadline verliep stemde de Senaat in met drie maanden uitstel. Een shutdown van overheidsdiensten komt vaker voor als het Congres en de president het niet eens kunnen worden over het budget. Sinds Trump vorig jaar aan zijn tweede termijn begon, is dat al dri",
-      "url": "https://nos.nl/l/2643450",
-      "datum": "35 min geleden",
+      "titel": "Inwoners weggeslingerd door enorme explosie in Servië: 'Ben nog steeds in shock'",
+      "beschrijving": "In de Servische plaats Baric wordt steeds meer duidelijk over de omvang van de schade na de explosies van afgelopen nacht. Door de ontploffingen en brand in munitiefabriek Prva Iskra kwamen zeker elf mensen om het leven, onder wie een brandweerman. Meer dan 1770 mensen raakten gewond. De munitiefabriek zelf werd vrijwel met de grond gelijk gemaakt en huizen in de wijde omgeving liepen grote schade",
+      "url": "https://nos.nl/l/2643531",
+      "datum": "5 uur geleden",
+      "regio": "Wereld",
+      "urgentie": "laag",
+      "bron": "NOS"
+    },
+    {
+      "titel": "Man valt voorbijgangers aan in Wenen, politie schiet hem dood",
+      "beschrijving": "In Wenen heeft de politie een man doodgeschoten die voorbijgangers had aangevallen. De 22-jarige Oostenrijker zou rond het middaguur met een houten lat mensen op straat in de Oostenrijkse hoofdstad hebben verwond. Over een motief meldt de politie nog niets. Bij de aanval raakten drie mensen gewond, van wie er een naar het ziekenhuis is gebracht. De verdachte sloeg op de vlucht, maar werd na een ko",
+      "url": "https://nos.nl/l/2643528",
+      "datum": "6 uur geleden",
+      "regio": "Wereld",
+      "urgentie": "laag",
+      "bron": "NOS"
+    },
+    {
+      "titel": "Wil Catalonië zich nog afscheiden? En meer vragen bij de terugkeer van Puigdemont",
+      "beschrijving": "Voor sommigen is hij een held, voor anderen een geest uit een ver verleden; na negen jaar zelfverkozen ballingschap is de Catalaanse separatistenleider Carles Puigdemont teruggekeerd naar zijn geboortegrond. Hij wil de onafhankelijkheidsstrijd in Spanje weer op de politieke agenda krijgen. Heeft dat kans van slagen of zijn de prioriteiten van kiezers verschoven? Wie is Carles Puigdemont ook alweer",
+      "url": "https://nos.nl/l/2643521",
+      "datum": "6 uur geleden",
+      "regio": "Wereld",
+      "urgentie": "laag",
+      "bron": "NOS"
+    },
+    {
+      "titel": "Beveiliging bij Amerikaanse moskeeën opgeschroefd na schietpartij Milwaukee",
+      "beschrijving": "In verschillende steden en districten in de Verenigde Staten is de beveiliging bij gebouwen van moslimgemeenschappen opgevoerd, na de aanval op een gebedshuis in Milwaukee, in de Amerikaanse staat Wisconsin. Zo heeft de politie in New York en Los Angeles de opdracht gekregen om vaker op patrouilles langs moskeeën en islamitische centra te gaan. Afgelopen nacht viel de 19-jarige Kaiden Fitterer het",
+      "url": "https://nos.nl/l/2643517",
+      "datum": "7 uur geleden",
       "regio": "VS",
       "urgentie": "laag",
       "bron": "NOS"
     },
     {
-      "titel": "Wekdienst 12/12: Puigdemont terug naar Spanje • Spoorlijn Coevorden-Bad Bentheim heropent",
-      "beschrijving": "Goedemorgen! De voormalige Catalaanse regiopremier Puigdemont keert terug naar Spanje en voor het eerst in bijna 90 jaar rijdt er weer een trein tussen Coevorden en het Duitse Bad Bentheim. Eerst het weer: Er trekken buien over het land en soms schijnt even de zon. Vanmiddag zijn er vanuit het westen minder buien en breekt op meer plaatsen de zon door. Het wordt 5 tot 8 graden en er staat een mati",
-      "url": "https://nos.nl/l/2643447",
-      "datum": "45 min geleden",
-      "regio": "Afrika",
-      "urgentie": "laag",
-      "bron": "NOS"
-    },
-    {
-      "titel": "AfD Saksen-Anhalt wil einde aan de publieke omroep, hoeveel macht heeft de partij echt?",
-      "beschrijving": "Zijn beëdiging als deelstaatpremier is nog geen week geleden, maar het eerste wetsvoorstel van de Alternative für Deutschland van Ulrich Siegmund is al een feit. Vrijdag diende de AfD-fractie van Saksen-Anhalt, die als rechtsextreem is bestempeld, een voorstel in om de contracten met de regionale omroepen in de deelstaat in te trekken. Volgende week zal daar in het parlement over worden gestemd. H",
-      "url": "https://nos.nl/l/2643439",
-      "datum": "1 uur geleden",
+      "titel": "Ravage in wijde omtrek na explosie Servische munitiefabriek, 11 doden en 1700 gewonden",
+      "beschrijving": "Bij de explosie van een munitiefabriek in Servië zijn elf doden gevallen. Dat meldt een hoge functionaris van het ministerie van Binnenlandse Zaken. Onder de doden is een brandweerman. Zeker 1770 mensen raakten gewond. Zij zijn behandeld door medische teams of in ziekenhuizen in de Servische hoofdstad Belgrado. Mogelijk loopt het dodental nog op; reddingsteams zijn vanmiddag begonnen met het doorz",
+      "url": "https://nos.nl/l/2643483",
+      "datum": "10 uur geleden",
       "regio": "Wereld",
       "urgentie": "laag",
       "bron": "NOS"
     },
     {
-      "titel": "Trump: gevechtspauzes afgesproken rond Kerst en Nieuwjaar in Oekraïne",
-      "beschrijving": "Mogelijk zwijgen de wapens enkele dagen rond Kerstmis en Nieuwjaar in Oekraïne. President Trump zegt dat met de leiders van Rusland en Oekraïne te hebben afgesproken. De afspraak over het tijdelijke staakt-het-vuren, verspreid over drie periodes van enkele dagen, is bevestigd door een woordvoerder van Poetin en door president Zelensky. De afspraak, waarvan nog maar moet blijken of die ook wordt na",
-      "url": "https://nos.nl/l/2643434",
-      "datum": "5 uur geleden",
+      "titel": "Separatistenleider Puigdemont na negen jaar ballingschap terug in Spanje",
+      "beschrijving": "Negen jaar na Spanje te zijn ontvlucht is de Catalaanse separatistenleider Puigdemont als vrij man teruggekeerd naar Barcelona. Bij aankomst op het vliegveld zei hij dat hij \"met precies dezelfde overtuiging terugkeert en er zin in heeft door te gaan\". Puigdemont vertrok vanmorgen onder grote, deels zelf georkestreerde mediabelangstelling met een chartervlucht vanuit Brussel. Aan boord van het vli",
+      "url": "https://nos.nl/l/2643478",
+      "datum": "11 uur geleden",
+      "regio": "Europa",
+      "urgentie": "laag",
+      "bron": "NOS"
+    },
+    {
+      "titel": "Ben-Gvir sprayed with sewage water during anti-Eisenkot protest",
+      "beschrijving": "Israel’s ex-National Security Minister Ben-Gvir was sprayed by a water cannon at protests against Eisenkot’s government.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/ben-gvir-sprayed-with-sewage-water-during-anti-eisenkot-protest?traffic_source=rss",
+      "datum": "44 min geleden",
+      "regio": "Gaza/Israël",
+      "urgentie": "laag",
+      "bron": "Al Jazeera"
+    },
+    {
+      "titel": "Milwaukee Muslim leaders speak out after shooting: ‘Faiths are in danger’",
+      "beschrijving": "Local Muslim leaders say anti-Muslim rhetoric helped fuel the attack and call for elected officials to act.",
+      "url": "https://www.aljazeera.com/news/2026/12/12/milwaukee-muslim-leaders-speak-out-after-shooting-faiths-are-in-danger?traffic_source=rss",
+      "datum": "2 uur geleden",
+      "regio": "Wereld",
+      "urgentie": "laag",
+      "bron": "Al Jazeera"
+    },
+    {
+      "titel": "Trump urges Zelenskyy to make deal to end Ukraine war",
+      "beschrijving": "US President Donald Trump urged Ukrainian President Volodymyr Zelenskyy to reach a peace deal with Russia.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/12-12-clip-trump-zelenskyy-ukraine-war-peace-deal?traffic_source=rss",
+      "datum": "2 uur geleden",
       "regio": "Oekraïne",
       "urgentie": "laag",
-      "bron": "NOS"
-    },
-    {
-      "titel": "Studentenprotesten in Iran na sluiting universiteiten om energietekort",
-      "beschrijving": "In Teheran en andere delen van Iran hebben studenten vandaag gedemonstreerd tegen de sluiting van universiteitscampussen en de overstap naar online onderwijs. Met de maatregelen zegt de regering energie te willen besparen. De protesten begonnen gisteravond nadat de Iraanse autoriteiten hadden aangekondigd dat studenten vanaf morgen tien dagen lang online onderwijs moeten volgen. Ook worden de elek",
-      "url": "https://nos.nl/l/2643429",
-      "datum": "9 uur geleden",
-      "regio": "Iran",
-      "urgentie": "laag",
-      "bron": "NOS"
-    },
-    {
-      "titel": "JK Rowling slaat première nieuwe Harry Potter-serie over",
-      "beschrijving": "De Britse schrijfster JK Rowling komt niet naar de première van de nieuwe Harry Potter-serie. Dat bevestigt een bron binnen HBO aan The Hollywood Reporter. Rowling zelf schrijft op X. \"Van harte gefeliciteerd aan iedereen die bij deze fantastische productie betrokken was. Veel plezier!\" De schrijfster, die uitvoerend producent is van de serie, zou ook de castleden nog nooit hebben ontmoet. Regisse",
-      "url": "https://nos.nl/l/2643417",
-      "datum": "11 uur geleden",
-      "regio": "Wereld",
-      "urgentie": "laag",
-      "bron": "NOS"
-    },
-    {
-      "titel": "Aantal eboladoden loopt snel op door geweld in Oost-Congo",
-      "beschrijving": "Het aantal doden als gevolg van het ebolavirus in Congo is sinds vorige maand hard gestegen. Inmiddels zijn er bijna 6500 doden. Op 15 november waren dat er nog 5500. Ook het aantal geregistreerde besmettingen is hard opgelopen, van 11.000 vorige maand tot ruim 13.000 nu, volgens cijfers van de Congolese regering. In vier provincies zijn er de laatste 42 dagen geen nieuwe gevallen gemeld, maar in ",
-      "url": "https://nos.nl/l/2643412",
-      "datum": "11 uur geleden",
-      "regio": "Afrika",
-      "urgentie": "laag",
-      "bron": "NOS"
-    },
-    {
-      "titel": "Deported from Malaysia, 1,450 Myanmar nationals arrive in Yangon",
-      "beschrijving": "UNHCR and rights groups have warned that returnees face serious risks, including persecution.",
-      "url": "https://www.aljazeera.com/news/2026/12/12/deported-from-malaysia-1450-myanmar-nationals-arrive-in-yangon?traffic_source=rss",
-      "datum": "31 min geleden",
-      "regio": "Wereld",
-      "urgentie": "laag",
       "bron": "Al Jazeera"
     },
     {
-      "titel": "Why Israel’s closure of UNRWA schools continues despite UN demands",
-      "beschrijving": "A UN resolution demands Israel lift restrictions on UNRWA, but six schools in occupied East Jerusalem remain closed.",
-      "url": "https://www.aljazeera.com/news/2026/12/12/why-israels-closure-of-unrwa-schools-continues-despite-un-demands?traffic_source=rss",
+      "titel": "‘It is not getting better’: Poverty rises again in Milei’s Argentina",
+      "beschrijving": "Inflation has fallen, but poverty is increasing with less than a year until Argentine elections.",
+      "url": "https://www.aljazeera.com/economy/2026/12/12/it-is-not-getting-better-poverty-rises-again-in-mileis-argentina?traffic_source=rss",
       "datum": "2 uur geleden",
-      "regio": "Gaza/Israël",
+      "regio": "Wereld",
       "urgentie": "laag",
       "bron": "Al Jazeera"
     },
     {
-      "titel": "Trump congratulates new Israeli PM Eisenkot, as Netanyahu vows to fight on",
-      "beschrijving": "The US president invites Gadi Eisenkot to visit the White House as the new Israeli government takes office after ousting Benjamin Netanyahu.",
-      "url": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss",
-      "datum": "19 uur geleden",
-      "regio": "Gaza/Israël",
-      "urgentie": "laag",
-      "bron": "BBC World"
-    },
-    {
-      "titel": "India-Bangladesh water treaty set to expire with no deal in sight",
-      "beschrijving": "Bangladesh accuses India of stalling negotiations to renew the water-sharing treaty that expires this week.",
-      "url": "https://www.bbc.co.uk/news/articles/cm62p1xjx365o?at_medium=RSS&at_campaign=rss",
-      "datum": "1 dagen geleden",
+      "titel": "Mourning Jacky Liang, Asian New Yorkers grapple with what justice means",
+      "beschrijving": "Community leaders warn that Liang Jie Cai&#039;s death should not be used to fuel anti-Black sentiment.",
+      "url": "https://www.aljazeera.com/news/2026/12/12/mourning-jacky-liang-asian-new-yorkers-grapple-with-what-justice-means?traffic_source=rss",
+      "datum": "3 uur geleden",
       "regio": "Wereld",
       "urgentie": "laag",
-      "bron": "BBC World"
+      "bron": "Al Jazeera"
     }
   ],
   "ticker": [
-    "Mohammed bin Salman onder druk nu Houthi's steeds dieper in Saudi-Arabië aanvallen",
-    "Aanslag op islamitisch centrum VS, doodgeschoten dader droeg hakenkruis",
-    "Palestinian basketball player Musa killed in Israeli attack on Gaza",
-    "Zelensky condemns 'insane' Russian strike on bus as attacks kill 29 in Ukraine",
+    "Baby'tje gered uit buik dode moeder na Israëlische luchtaanval in Gaza",
+    "Zeker 55 doden bij Saudische luchtaanval op gevangenis in Jemen",
+    "Gaza doctors save baby delivered from mother killed in Israeli air strike",
     "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
-    "Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires",
-    "Slachtoffers en veel schade door explosie van Servische munitiefabriek",
-    "Congres VS weet ternauwernood sluiting van overheid te voorkomen",
-    "Wekdienst 12/12: Puigdemont terug naar Spanje • Spoorlijn Coevorden-Bad Bentheim heropent",
-    "AfD Saksen-Anhalt wil einde aan de publieke omroep, hoeveel macht heeft de partij echt?"
+    "Belgisch kabinet gevallen over begroting, waarschijnlijk nieuwe verkiezingen",
+    "500 applications and no luck: A top student's battle to find a job in China",
+    "Canadees tankstation krijgt boete voor tienduizenden liters gelekte brandstof",
+    "Inwoners weggeslingerd door enorme explosie in Servië: 'Ben nog steeds in shock'",
+    "Man valt voorbijgangers aan in Wenen, politie schiet hem dood",
+    "Wil Catalonië zich nog afscheiden? En meer vragen bij de terugkeer van Puigdemont"
   ]
 }
