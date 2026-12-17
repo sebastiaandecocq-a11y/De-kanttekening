@@ -1,38 +1,83 @@
 {
-  "bijgewerkt": "17 Dec 2026 19:36 UTC",
+  "bijgewerkt": "17 Dec 2026 23:26 UTC",
   "artikelen": [
     {
-      "titel": "Belgische Defensie doet onderzoek na striptease op militaire school op sintfeest",
+      "titel": "UN envoys demand Israeli withdrawal from Syria after peacekeepers killed",
+      "beschrijving": "UN Security Council extends UNDOF mandate amid calls for Israeli troops to leave southern Syria.",
+      "url": "https://www.aljazeera.com/news/2026/12/17/un-envoys-demand-israeli-withdrawal-from-syria-after-peacekeepers-killed?traffic_source=rss",
+      "datum": "2 uur geleden",
+      "regio": "Gaza/Israël",
+      "urgentie": "hoog",
+      "bron": "Al Jazeera"
+    },
+    {
+      "titel": "At least 13 killed by mudslide in Peruvian Andes",
+      "beschrijving": "Excessive rain exacerbated by El Niño caused the landslip that buried houses in a three-storey torrent of mud and rocks.",
+      "url": "https://www.bbc.co.uk/news/articles/cmz6qq8qlj59o?at_medium=RSS&at_campaign=rss",
+      "datum": "2 uur geleden",
+      "regio": "Wereld",
+      "urgentie": "hoog",
+      "bron": "BBC World"
+    },
+    {
+      "titel": "Belgische Defensie doet onderzoek na striptease op militaire school op verrassingsfeest",
       "beschrijving": "Het Belgische ministerie van Defensie doet onderzoek omdat beelden zijn opgedoken van een striptease die werd opgevoerd op een militaire school tijdens een sinterklaasfeest. Dat schrijft het Franstalig Belgische dagblad Le Soir, dat beelden in handen heeft waarop het optreden van de twee stripteasedanseressen te zien is. Ook andere Belgische media hebben de beelden gedeeld. De leiding van de schoo",
       "url": "https://nos.nl/l/2644401",
-      "datum": "1 uur geleden",
-      "regio": "Wereld",
-      "urgentie": "midden",
-      "bron": "NOS"
-    },
-    {
-      "titel": "Oekraïne: Rusland ronselt meisjes om militairen te vergiftigen tijdens nepdates",
-      "beschrijving": "Rusland zet vrouwen en minderjarige meisjes in om Oekraïense militairen te vergiftigen, meldt de Oekraïense politie. Dit jaar zouden zeker 60 militairen zijn omgekomen door vergiftiging tijdens zogenoemde nepdates. Zeven andere militairen overleefden een vergiftigingspoging. Russische agenten zouden de vrouwen met geld en cadeautjes overhalen en soms via videogesprekken instructies geven. Gisteren",
-      "url": "https://nos.nl/l/2644376",
-      "datum": "3 uur geleden",
-      "regio": "Oekraïne",
-      "urgentie": "midden",
-      "bron": "NOS"
-    },
-    {
-      "titel": "Uitspraak Frans Hof van Cassatie over Le Pen vlak voor presidentsverkiezingen",
-      "beschrijving": "Het Franse Hof van Cassatie, de hoogste Franse rechter, heeft het verzoek om uitstel in de zaak van Marine Le Pen afgewezen. Dat betekent dat Frankrijk in april te horen krijgt of haar veroordeling voor het wegsluizen van Europees geld overeind blijft. Dat is twee tot drie weken voor de eerste ronde van de presidentsverkiezingen. De radicaal-rechtse politica is in juli in hoger beroep tot drie jaa",
-      "url": "https://nos.nl/l/2644366",
       "datum": "4 uur geleden",
       "regio": "Wereld",
       "urgentie": "midden",
       "bron": "NOS"
     },
     {
+      "titel": "Miljoenen Nigerianen zonder stroom door landelijke stroomuitval",
+      "beschrijving": "Een groot deel van Nigeria heeft voor de tweede dag op rij te maken met een landelijke stroomuitval. Daardoor zitten miljoenen Nigerianen zonder elektriciteit. Ook ziekenhuizen in onder meer de hoofdstad Abuja en Lagos kampen met wisselvallige stroomvoorziening, vertellen medewerkers aan de BBC. De stroomstoring begon gistermiddag. Volgens de Nigeriaanse netbeheerder Nigerian Independent System Op",
+      "url": "https://nos.nl/l/2644425",
+      "datum": "1 uur geleden",
+      "regio": "Wereld",
+      "urgentie": "laag",
+      "bron": "NOS"
+    },
+    {
+      "titel": "Sicilië geeft jongeren 500 euro per maand om te voorkomen dat ze het eiland verlaten",
+      "beschrijving": "Jongeren op het Italiaanse eiland Sicilië krijgen 500 euro als ze ervoor kiezen te blijven. Die maatregel hebben lokale autoriteiten genomen om een leegloop van het eiland tegen te gaan. Sicilianen van 18 tot 25 jaar kunnen nu beroep doen op dit zogenoemde \"resterend inkomen\". Voorwaarde is dat het huishouden waartoe ze behoren een jaarinkomen heeft van maximaal 35.000 euro. Ze krijgen maximaal 6.",
+      "url": "https://nos.nl/l/2644423",
+      "datum": "2 uur geleden",
+      "regio": "Wereld",
+      "urgentie": "laag",
+      "bron": "NOS"
+    },
+    {
+      "titel": "Elf gewonden door ongeluk met paardenkoets in Oostenrijk",
+      "beschrijving": "Bij een ongeluk met een paardenkoets in de Oostenrijkse provincie Tirol zijn elf mensen gewond geraakt. Onder de gewonden zijn een baby van 10 maanden en een 5-jarig kind. De baby is met een helikopter naar het ziekenhuis in Innsbruck gebracht. Het ongeluk gebeurde in de buurt van het dorp Pertisau, niet ver van de Duitse grens. Om nog onbekende reden sloegen de twee paarden op hol, op een moment ",
+      "url": "https://nos.nl/l/2644420",
+      "datum": "2 uur geleden",
+      "regio": "Wereld",
+      "urgentie": "laag",
+      "bron": "NOS"
+    },
+    {
+      "titel": "Indonesië versoepelt regels rondom doodstraf, maar kritiek blijft",
+      "beschrijving": "In Indonesië zijn de regels rondom de doodstraf versoepeld. Wie daar ter dood veroordeeld is, kan die straf mogelijk toch ontlopen. Dat staat in een nieuwe wet die is aangenomen door het parlement. Sinds 2016 zijn er geen executies meer uitgevoerd in Indonesië, maar het land blijft wel doodvonnissen uitspreken. In de eerste helft van 2026 werden er nog veertien mensen ter dood veroordeeld, met nam",
+      "url": "https://nos.nl/l/2644414",
+      "datum": "3 uur geleden",
+      "regio": "Wereld",
+      "urgentie": "laag",
+      "bron": "NOS"
+    },
+    {
+      "titel": "Nieuwe Israëlische regering zet uitbreiding nederzettingen Westoever door",
+      "beschrijving": "De nieuwe Israëlische regering heeft plannen voor ruim 3000 woningen in Joodse nederzettingen op de bezette Westelijke Jordaanoever goedgekeurd of een stap verder gebracht. Het is voor het eerst dat de regering van premier Gadi Eisenkot dergelijke plannen behandelt. Israëlische vredesgroepen veroordelen de plannen. Het gaat om 3028 woningen, waarvan er 938 definitief groen licht hebben gekregen. P",
+      "url": "https://nos.nl/l/2644408",
+      "datum": "3 uur geleden",
+      "regio": "Wereld",
+      "urgentie": "laag",
+      "bron": "NOS"
+    },
+    {
       "titel": "Britse premier wil grote veranderingen, inclusief afschaffing 'ouderwetse' Hogerhuis",
       "beschrijving": "Een tienjarenplan, dat hebben we nog niet vaak gehoord in het Verenigd Koninkrijk. Het klinkt wat communistisch, wordt hier gegrapt onder journalisten. Maar het is duidelijk bedoeld als medicijn tegen het kortetermijndenken in de politiek. En als houvast na de vele premierswisselingen van de afgelopen jaren. In tweehonderd pagina's zet de Britse premier Andy Burnham zijn prioriteiten voor het land",
       "url": "https://nos.nl/l/2644403",
-      "datum": "32 min geleden",
+      "datum": "4 uur geleden",
       "regio": "Wereld",
       "urgentie": "laag",
       "bron": "NOS"
@@ -41,16 +86,16 @@
       "titel": "Duitse kinderarts krijgt 12 jaar cel voor seksueel misbruik van 70 kinderen",
       "beschrijving": "Een Duitse kinderarts heeft twaalf jaar gevangenisstraf gekregen voor de verkrachting en ander seksueel misbruik van zeventig kinderen. Daarover schrijven Duitse media. Hij is ook veroordeeld voor het maken en het bezitten van beelden van seksueel misbruik van kinderen. Het Duitse Openbaar Ministerie had een gevangenisstraf van 14 jaar en 8 maanden geëist. De misdaden van de 46-jarige man vonden p",
       "url": "https://nos.nl/l/2644402",
-      "datum": "40 min geleden",
+      "datum": "4 uur geleden",
       "regio": "Wereld",
       "urgentie": "laag",
       "bron": "NOS"
     },
     {
       "titel": "Politieke nederlaag voor Trump: Congres draait zijn veto over Epstein-files terug",
-      "beschrijving": "In de VS heeft zowel Huis van Afgevaardigden als de Senaat met een tweederdemeerderheid een veto van president Trump ongedaan gemaakt. Trump wil een wetsvoorstel tegenhouden dat het ministerie van Justitie verplicht om meer documenten over de kindermisbruiker Jeffrey Epstein openbaar te maken. Trump hield de wet gisteravond op het allerlaatste moment tegen. Volgens hem is het vrijgeven van meer do",
+      "beschrijving": "In de VS heeft zowel het Huis van Afgevaardigden als de Senaat met een tweederdemeerderheid een veto van president Trump ongedaan gemaakt. Trump wil een wetsvoorstel tegenhouden dat het ministerie van Justitie verplicht om meer documenten over de kindermisbruiker Jeffrey Epstein openbaar te maken. Trump hield de wet gisteravond op het allerlaatste moment tegen. Volgens hem is het vrijgeven van mee",
       "url": "https://nos.nl/l/2644399",
-      "datum": "1 uur geleden",
+      "datum": "5 uur geleden",
       "regio": "VS",
       "urgentie": "laag",
       "bron": "NOS"
@@ -59,98 +104,62 @@
       "titel": "Burgemeester Auckland bedreigt journalist, belooft cursus conflictbeheersing te doen",
       "beschrijving": "De burgemeester van Auckland, de grootste stad van Nieuw-Zeeland, heeft zijn excuses aangeboden aan een journalist die hij met de dood heeft bedreigd. Wayne Brown zegde ook toe dat hij zich aanmeldt voor een cursus conflictbeheersing. De journalist, Anna Fifield, had Brown benaderd bij een evenement en wilde hem vragen stellen over een bezoek dat hij had gebracht aan China. Na dat bezoek had Brown",
       "url": "https://nos.nl/l/2644391",
-      "datum": "1 uur geleden",
+      "datum": "5 uur geleden",
       "regio": "China/Taiwan",
       "urgentie": "laag",
       "bron": "NOS"
     },
     {
-      "titel": "Platenlabel: zangeres Doechii had toestemming om hit van Gotye te gebruiken",
-      "beschrijving": "Rapper en zangeres Doechii had wel degelijk toestemming om een sample te gebruiken uit Gotye's megahit Somebody That I Used to Know. Dat zegt de artiest in een gezamenlijke verklaring met haar platenlabel tegen de BBC. Zanger Gotye maakte vorige week bekend Doechii aan te klagen voor het gebruik van zijn muziek in haar nummer Anxiety. Doechii heeft daar nu voor het eerst op gereageerd. In de verkl",
-      "url": "https://nos.nl/l/2644380",
-      "datum": "2 uur geleden",
-      "regio": "Wereld",
-      "urgentie": "laag",
-      "bron": "NOS"
-    },
-    {
-      "titel": "Britse oud-premier Blair ontkent dat hij 'oogje toekneep' bij geweld in Noord-Ierland",
-      "beschrijving": "De Britse oud-premier Blair speekt tegen dat hij geweld van de Noord-Ierse terreurbeweging IRA vanwege de lieve vrede jarenlang heeft genegeerd. In vrijgegeven documenten uit zijn tijd in Downing Street 10 werd gesuggereerd dat hij in gesprekken over het vredesproces moest zeggen dat hij van 1998 tot 2004 niets tegen het IRA-geweld had ondernomen. In een memo voor een gesprek dat Blair in 2004 zou",
-      "url": "https://nos.nl/l/2644372",
-      "datum": "3 uur geleden",
-      "regio": "Wereld",
-      "urgentie": "laag",
-      "bron": "NOS"
-    },
-    {
-      "titel": "EU-boete van 1,9 miljard euro voor TikTok vanwege verslavende app, grootste bedrag ooit",
-      "beschrijving": "De Europese Unie legt TikTok een boete op van 1,9 miljard euro omdat de app te verslavend is. Het is de hoogste boete die de EU daar ooit voor heeft uitgegeven. Het socialemediabedrijf was begin dit jaar al gewaarschuwd, maar voerde daarna te weinig verbeteringen door. \"We accepteren het niet dat socialemediaplatforms winst verkiezen boven de gezondheid van hun gebruikers\", zegt Eurocommissaris He",
-      "url": "https://nos.nl/l/2644330",
-      "datum": "8 uur geleden",
-      "regio": "Wereld",
-      "urgentie": "laag",
-      "bron": "NOS"
-    },
-    {
-      "titel": "Qatar grant aims to ease Gaza’s fuel crisis",
-      "beschrijving": "Doha will fund 2.7 million litres of fuel for Gaza, which faces severe energy shortages impacting medical care.",
-      "url": "https://www.aljazeera.com/news/2026/12/17/qatar-grant-aims-to-ease-gazas-fuel-crisis?traffic_source=rss",
-      "datum": "1 uur geleden",
+      "titel": "Al Jazeera film on Hind Rajab’s killing makes Oscars shortlist",
+      "beschrijving": "A short film about Hind Rajab, a five-year-old girl Palestinian girl killed by Israeli forces in 2024.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/al-jazeera-film-on-hind-rajabs-killing-makes-oscars-shortlist?traffic_source=rss",
+      "datum": "55 min geleden",
       "regio": "Gaza/Israël",
       "urgentie": "laag",
       "bron": "Al Jazeera"
     },
     {
-      "titel": "Dozens of Kataib Hezbollah fighters leave Iraq stronghold",
-      "beschrijving": "Iraq’s prime minister ordered disbandment of Iran-aligned brigades as government tries to centralise control.",
-      "url": "https://www.aljazeera.com/news/2026/12/17/dozens-of-kataib-hezbollah-fighters-leave-iraq-stronghold?traffic_source=rss",
-      "datum": "1 uur geleden",
-      "regio": "Gaza/Israël",
-      "urgentie": "laag",
-      "bron": "Al Jazeera"
-    },
-    {
-      "titel": "Strike on UN peacekeepers: Why are Israeli troops in Syria?",
-      "beschrijving": "An Israeli strike that killed four Nepalese UN peacekeepers in Syria is raising questions.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/17-12-reported-hito-israel-kills-four-un-peacekeepers-in-syria?traffic_source=rss",
-      "datum": "1 uur geleden",
-      "regio": "Gaza/Israël",
-      "urgentie": "laag",
-      "bron": "Al Jazeera"
-    },
-    {
-      "titel": "ICC issues arrest warrants for two Venezuelan officials over alleged crimes",
-      "beschrijving": "Officials are accused of torture and sexual violence against former President Nicolas Maduro’s political opponents.",
-      "url": "https://www.aljazeera.com/news/2026/12/17/icc-issues-arrest-warrants-for-two-venezuelan-officials-over-alleged-crimes?traffic_source=rss",
+      "titel": "US Census shows lowest migration rate in 72 years amid deportation blitz",
+      "beschrijving": "Analysts warn of long-term risks to US labour force and diversity amid historic dips in migration and sluggish growth.",
+      "url": "https://www.aljazeera.com/news/2026/12/17/us-census-shows-lowest-migration-rate-in-72-years-amid-deportation-blitz?traffic_source=rss",
       "datum": "2 uur geleden",
       "regio": "Wereld",
       "urgentie": "laag",
       "bron": "Al Jazeera"
     },
     {
-      "titel": "Jerusalem Daily: Floodwaters reach Gaza field hospital",
-      "beschrijving": "Heavy rain floods a Gaza field hospital and submerges patients’ beds.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/jerusalem-daily-floodwaters-reach-gaza-field-hospital?traffic_source=rss",
+      "titel": "US ‘most likely’ broke war laws hiding troops in Gulf hotels: Report",
+      "beschrijving": "Amnesty International&#039;s report examines how US military personnel were relocated from bases to hotels across the Gulf.",
+      "url": "https://www.aljazeera.com/news/2026/12/17/us-most-likely-broke-war-laws-hiding-troops-in-gulf-hotels-report?traffic_source=rss",
       "datum": "2 uur geleden",
-      "regio": "Gaza/Israël",
+      "regio": "Wereld",
       "urgentie": "laag",
       "bron": "Al Jazeera"
+    },
+    {
+      "titel": "New Epstein files bill becomes law after US Congress overrides Trump veto",
+      "beschrijving": "The rare rebuke of Trump came hours after he vetoed the bill, arguing it put victims' privacy at risk and opened officials to legal \"attack\".",
+      "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
+      "datum": "1 uur geleden",
+      "regio": "VS",
+      "urgentie": "laag",
+      "bron": "BBC World"
     },
     {
       "titel": "Israel's new government condemned for advancing plans for 3,000 settler homes",
       "beschrijving": "Palestinians and Israeli peace groups criticise Israel's new defence minister, who says the government is \"committed to strengthening settlements”.",
       "url": "https://www.bbc.co.uk/news/articles/c5gm3327y983o?at_medium=RSS&at_campaign=rss",
-      "datum": "3 uur geleden",
+      "datum": "7 uur geleden",
       "regio": "Gaza/Israël",
       "urgentie": "laag",
       "bron": "BBC World"
     },
     {
-      "titel": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
-      "beschrijving": "Lutnick often appeared agitated during the committee hearing, accusing senators of quoting \"fake news\".",
+      "titel": "US commerce secretary rejects blame for Nvidia chips going to China in fiery hearing",
+      "beschrijving": "The US commerce secretary said senators were citing \"fake news\" while one Republican told him: \"You're hurting your country.\"",
       "url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
-      "datum": "7 min geleden",
-      "regio": "Europa",
+      "datum": "4 min geleden",
+      "regio": "China/Taiwan",
       "urgentie": "laag",
       "bron": "BBC World"
     },
@@ -158,40 +167,22 @@
       "titel": "Trump saying Ukraine doesn't want peace deal is 'nonsense', Zelensky says",
       "beschrijving": "The Ukrainian president said Trump's remarks at the G20 summit in Miami showed he was \"taking Russia's side\".",
       "url": "https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss",
-      "datum": "4 uur geleden",
+      "datum": "8 uur geleden",
       "regio": "Oekraïne",
-      "urgentie": "laag",
-      "bron": "BBC World"
-    },
-    {
-      "titel": "Pilots were warned of bad weather before fatal Florida jet crash",
-      "beschrijving": "A new report also reveals the Learjet was plummeting at more than 50,000 feet per minute seconds before the crash.",
-      "url": "https://www.bbc.co.uk/news/articles/c51k99vy4dgjo?at_medium=RSS&at_campaign=rss",
-      "datum": "5 uur geleden",
-      "regio": "Wereld",
-      "urgentie": "laag",
-      "bron": "BBC World"
-    },
-    {
-      "titel": "Mitch McConnell portrait unveiled as veteran US senator leaves politics",
-      "beschrijving": "The 84-year-old has wielded power in the US Senate since 1985, but has battled health issues in recent years.",
-      "url": "https://www.bbc.co.uk/news/articles/cwvg229jekv9o?at_medium=RSS&at_campaign=rss",
-      "datum": "9 uur geleden",
-      "regio": "Europa",
       "urgentie": "laag",
       "bron": "BBC World"
     }
   ],
   "ticker": [
-    "Belgische Defensie doet onderzoek na striptease op militaire school op sintfeest",
-    "Oekraïne: Rusland ronselt meisjes om militairen te vergiftigen tijdens nepdates",
-    "Uitspraak Frans Hof van Cassatie over Le Pen vlak voor presidentsverkiezingen",
+    "UN envoys demand Israeli withdrawal from Syria after peacekeepers killed",
+    "At least 13 killed by mudslide in Peruvian Andes",
+    "Belgische Defensie doet onderzoek na striptease op militaire school op verrassingsfeest",
+    "Miljoenen Nigerianen zonder stroom door landelijke stroomuitval",
+    "Sicilië geeft jongeren 500 euro per maand om te voorkomen dat ze het eiland verlaten",
+    "Elf gewonden door ongeluk met paardenkoets in Oostenrijk",
+    "Indonesië versoepelt regels rondom doodstraf, maar kritiek blijft",
+    "Nieuwe Israëlische regering zet uitbreiding nederzettingen Westoever door",
     "Britse premier wil grote veranderingen, inclusief afschaffing 'ouderwetse' Hogerhuis",
-    "Duitse kinderarts krijgt 12 jaar cel voor seksueel misbruik van 70 kinderen",
-    "Politieke nederlaag voor Trump: Congres draait zijn veto over Epstein-files terug",
-    "Burgemeester Auckland bedreigt journalist, belooft cursus conflictbeheersing te doen",
-    "Platenlabel: zangeres Doechii had toestemming om hit van Gotye te gebruiken",
-    "Britse oud-premier Blair ontkent dat hij 'oogje toekneep' bij geweld in Noord-Ierland",
-    "EU-boete van 1,9 miljard euro voor TikTok vanwege verslavende app, grootste bedrag ooit"
+    "Duitse kinderarts krijgt 12 jaar cel voor seksueel misbruik van 70 kinderen"
   ]
 }
