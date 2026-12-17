@@ -1,38 +1,11 @@
 {
-  "bijgewerkt": "17 Dec 2026 00:47 UTC",
+  "bijgewerkt": "17 Dec 2026 06:57 UTC",
   "artikelen": [
-    {
-      "titel": "Israeli attack on UN troops raises questions over Syria mission",
-      "beschrijving": "A deadly Israeli attack on UN peacekeepers in southern Syria has raised questions about the future of their mission.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/israeli-attack-on-un-troops-raises-questions-over-syria-mission?traffic_source=rss",
-      "datum": "22 min geleden",
-      "regio": "Gaza/Israël",
-      "urgentie": "hoog",
-      "bron": "Al Jazeera"
-    },
-    {
-      "titel": "Iran war live: Houthi attack on Saudi power plant causes limited outage",
-      "beschrijving": "A Houthi attack on a power plant in southern Saudi Arabia sparks a limited outage with no casualties reported.",
-      "url": "https://www.aljazeera.com/news/liveblog/2026/12/17/iran-war-live-houthi-attack-on-saudi-power-plant-causes-limited-outage?traffic_source=rss",
-      "datum": "47 min geleden",
-      "regio": "Iran",
-      "urgentie": "hoog",
-      "bron": "Al Jazeera"
-    },
-    {
-      "titel": "Oil tanker sunk, four crew missing after attack off Djibouti",
-      "beschrijving": "UK maritime agency reports &#039;multiple casualties&#039; but does not say who was behind the attack in the key waterway.",
-      "url": "https://www.aljazeera.com/news/2026/12/16/oil-tanker-sunk-four-crew-missing-after-attack-off-djibouti?traffic_source=rss",
-      "datum": "49 min geleden",
-      "regio": "Wereld",
-      "urgentie": "hoog",
-      "bron": "Al Jazeera"
-    },
     {
       "titel": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
       "beschrijving": "The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently” hit a UN position in the Golan Heights.",
       "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
-      "datum": "4 uur geleden",
+      "datum": "2 uur geleden",
       "regio": "Gaza/Israël",
       "urgentie": "hoog",
       "bron": "BBC World"
@@ -41,16 +14,34 @@
       "titel": "Florida couple charged after pet raccoon kills baby at nursery",
       "beschrijving": "Police allege the raccoon, which will be euthanised, was left \"free to roam\" at the home-operated nursery.",
       "url": "https://www.bbc.co.uk/news/articles/cxlyl4ey63lqo?at_medium=RSS&at_campaign=rss",
-      "datum": "7 uur geleden",
+      "datum": "13 uur geleden",
       "regio": "Wereld",
       "urgentie": "hoog",
       "bron": "BBC World"
     },
     {
+      "titel": "Trump blokkeert wet die openbaarmaking Epstein-documenten verplicht",
+      "beschrijving": "De Amerikaanse president Trump heeft zijn veto uitgesproken over een wet die hem dwingt meer informatie naar buiten te brengen over kindermisbruiker Jeffrey Epstein. Trump noemt de wet ongrondwettelijk, maar de kans is groot dat het Congres die alsnog erdoorheen drukt. Er was brede steun voor de wet in het Congres, die justitie verplicht nog meer documenten over de zaak-Epstein naar buiten te bren",
+      "url": "https://nos.nl/l/2644293",
+      "datum": "1 uur geleden",
+      "regio": "VS",
+      "urgentie": "laag",
+      "bron": "NOS"
+    },
+    {
+      "titel": "Wekdienst 17/12: Schoonmakers staken in Utrecht • ECB neemt rentebesluit",
+      "beschrijving": "Goedemorgen! In Utrecht is een landelijke actiedag van schoonmakers waar gestaakt wordt voor een betere cao en de Europese Centrale Bank neemt een nieuw besluit over de rente in de Eurozone. Eerst het weer: Het is bewolkt en op veel plaatsen valt wat regen. Later wordt het op steeds meer plaatsen droog en in het westen en noordwesten schijnt af en toe de zon. Het wordt 8 of 9 graden bij een matige",
+      "url": "https://nos.nl/l/2644289",
+      "datum": "1 uur geleden",
+      "regio": "Wereld",
+      "urgentie": "laag",
+      "bron": "NOS"
+    },
+    {
       "titel": "Zweedse juf beboet voor het dichtplakken van monden van 6-jarige leerlingen",
-      "beschrijving": "Een lerares in het basisonderwijs in de Zweedse stad Göteborg zat het duidelijk erg hoog toen zij overging tot een opmerkelijke stap: de 54-jarige vrouw plakte de monden dicht van vijf van haar 6-jarige leerlingen met tape. Twee andere kinderen kregen een post-it briefjes op het voorhoofd geplakt met daarop het cijfer nul. De vrouw deed dat naar eigen zeggen om de orde in de klas te herstellen en ",
+      "beschrijving": "Een lerares in het basisonderwijs in de Zweedse stad Göteborg zat het duidelijk erg hoog toen zij overging tot een opmerkelijke stap: de 54-jarige vrouw plakte de monden dicht van vijf van haar 6-jarige leerlingen met tape. Twee andere kinderen kregen post-it-briefjes op het voorhoofd geplakt met daarop het cijfer nul. De vrouw deed dat naar eigen zeggen om de orde in de klas te herstellen en rust",
       "url": "https://nos.nl/l/2644286",
-      "datum": "10 min geleden",
+      "datum": "6 uur geleden",
       "regio": "Wereld",
       "urgentie": "laag",
       "bron": "NOS"
@@ -59,7 +50,7 @@
       "titel": "Ontslag voor luchtverkeersleiders die uitklokten voor fatale crash New York",
       "beschrijving": "Het Amerikaanse ministerie van Transport heeft twee luchtverkeersleiders ontslagen voor hun rol in een dodelijke crash op het LaGuardia-vliegveld van New York. De twee klokten al voor het eind van hun dienst uit, waardoor ze niet meer aan het werk waren ten tijde van het ongeluk. In maart botste een vliegtuig van Air Canada Express na de landing op een brandweervoertuig. De gezagvoerder en de copi",
       "url": "https://nos.nl/l/2644260",
-      "datum": "3 uur geleden",
+      "datum": "10 uur geleden",
       "regio": "Wereld",
       "urgentie": "laag",
       "bron": "NOS"
@@ -68,7 +59,7 @@
       "titel": "Hooggerechtshof neemt beroep Trump in smaadzaak columniste in behandeling",
       "beschrijving": "Het Amerikaanse Hooggerechtshof stemt ermee in een hoger beroep door president Trump in behandeling te nemen. De zaak draait om een schadevergoeding van ruim 77 miljoen euro die columniste E. Jean Carroll toegekend had gekregen in een smaadzaak. Trump vecht dat aan. Carroll schreef in 2019 in haar memoires dat ze door Trump in de jaren 90 was aangerand in een pashokje van een luxe warenhuis in New",
       "url": "https://nos.nl/l/2644240",
-      "datum": "5 uur geleden",
+      "datum": "11 uur geleden",
       "regio": "VS",
       "urgentie": "laag",
       "bron": "NOS"
@@ -77,7 +68,7 @@
       "titel": "Banksy maakt schildering op telefoonwinkel in Wales, winkeleigenaar 'dolblij'",
       "beschrijving": "Banksy is de maker van een muurschildering in Wales. Dat heeft de mysterieuze straatartiest bevestigd. In de nacht van 19 op 20 november verscheen het kunstwerk op de muur van een telefoonwinkel in Newport, in Zuid-Wales. Er staat een knalgele luchtballon op die verstrikt is geraakt in telefoonkabels boven de straat. Mensen rennen weg van de plek waar de ballon neerkomt. Het lijkt een plein waar g",
       "url": "https://nos.nl/l/2644237",
-      "datum": "5 uur geleden",
+      "datum": "11 uur geleden",
       "regio": "Wereld",
       "urgentie": "laag",
       "bron": "NOS"
@@ -86,7 +77,7 @@
       "titel": "Yesilgöz over Russische verwijten: wij zijn geen makke lammetjes",
       "beschrijving": "\"We laten ons niet intimideren.\" Dat zegt defensieminister en vicepremier Yesilgöz in reactie op de uitspraak van de Russische ambassade in Den Haag dat de rol die Nederland speelt bij het delen van inlichtingen met Oekraïne en sabotageacties tegen Rusland \"gevaarlijke gevolgen\" kan hebben. De ambassade verwijst naar de Volkskrant, die gisteren schreef dat Nederlandse militairen met bondgenoten sa",
       "url": "https://nos.nl/l/2644232",
-      "datum": "5 uur geleden",
+      "datum": "11 uur geleden",
       "regio": "Oekraïne",
       "urgentie": "laag",
       "bron": "NOS"
@@ -95,7 +86,7 @@
       "titel": "Meer dan honderd schildpadden en hagedissen onderschept op vliegveld Brussel",
       "beschrijving": "Op het vliegveld van Brussel heeft de douane 85 schildpadden en 30 hagedissen in beslag genomen. De zeldzame reptielen zaten in de koffers van twee passagiers afkomstig uit Johannesburg in Zuid-Afrika. Het gaat om verschillende soorten landschildpadden uit zuidelijk Afrika en pantsergordelstaarthagedissen die uitsluitend in Zuid-Afrika voorkomen. Sommige van de dieren waren er slecht aan toe. Zo w",
       "url": "https://nos.nl/l/2644229",
-      "datum": "6 uur geleden",
+      "datum": "12 uur geleden",
       "regio": "Europa",
       "urgentie": "laag",
       "bron": "NOS"
@@ -104,7 +95,7 @@
       "titel": "16/12 in Nieuwsuur: De jacht op Bolle Jos • Verzekering dekt vuurwerkschade niet",
       "beschrijving": "De jacht op Bolle Jos Hij is bij elkaar opgeteld veroordeeld tot 103 jaar cel, maar loopt nog altijd vrij rond: Jos Leijdekkers. Er zijn sterke aanwijzingen dat de Nederlandse drugscrimineel in Sierra Leone verblijft, waar hij een relatie zou hebben met de dochter van de president. Justitieminister David van Weel wil alles op alles zetten om Leijdekkers alias 'Bolle Jos' te pakken. Hij zou dan moe",
       "url": "https://nos.nl/l/2644224",
-      "datum": "6 uur geleden",
+      "datum": "12 uur geleden",
       "regio": "Wereld",
       "urgentie": "laag",
       "bron": "NOS"
@@ -113,43 +104,25 @@
       "titel": "Gestolen chips Nvidia teruggevonden na achtervolging gestolen vrachtwagen",
       "beschrijving": "De politie van Californië heeft in de buurt van Los Angeles gestolen chips van Nvidia gevonden. De chips hebben een waarde van meer dan 200 miljoen dollar. Ze werden gevonden in twee gestolen vrachtwagencombinaties. Een van de vrachtwagens werd na een achtervolging aan de kant gezet op een snelweg in de buurt van Fontana. Later vond een gespecialiseerd politieteam een andere gestolen truck terug, ",
       "url": "https://nos.nl/l/2644212",
-      "datum": "7 uur geleden",
+      "datum": "13 uur geleden",
       "regio": "Wereld",
       "urgentie": "laag",
       "bron": "NOS"
     },
     {
-      "titel": "Oekraïense krijgsgevangenen keren terug: 'Het was onmenselijk'",
-      "beschrijving": "\"Onze families wachten op ons\", vertelt de Oekraïense ex-krijgsgevangene Vasyl Dymtsjr. \"Nu zijn we terug. Sommigen heel, sommigen missen een ledemaat of een voet, maar we zijn terug.\" Dymtsjr is een van de zeker 500 krijgsgevangenen die gisteren terugkeerden naar Oekraïne. Andersom keerde hetzelfde aantal Russische krijgsgevangenen terug. In totaal mogen deze week bijna 3500 militairen terug naar",
-      "url": "https://nos.nl/l/2644210",
-      "datum": "7 uur geleden",
-      "regio": "Oekraïne",
-      "urgentie": "laag",
-      "bron": "NOS"
-    },
-    {
-      "titel": "Jaar voorwaardelijk voor Britse extreemrechtse activist na intimidatie journalisten",
-      "beschrijving": "De Britse extreemrechtse activist Tommy Robinson (44) is veroordeeld tot een voorwaardelijke celstraf van een jaar. Hij kreeg de straf voor intimidatie van twee journalisten van de Britse tabloidkrant de Daily Mail. Robinson, wiens echte naam Stephen Yaxley-Lennon is, viel de journalisten lastig nadat de Daily Mail in augustus 2024 een artikel over hem had gepubliceerd. Daarin werd Robinson ervan ",
-      "url": "https://nos.nl/l/2644202",
-      "datum": "7 uur geleden",
-      "regio": "Wereld",
-      "urgentie": "laag",
-      "bron": "NOS"
-    },
-    {
-      "titel": "Outrage after Israeli strike on UN facility in Syria kills four",
-      "beschrijving": "An Israeli artillery strike on a UN facility in southern Syria has killed four Nepalese peacekeepers.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/outrage-after-israeli-strike-on-un-facility-in-syria-kills-four?traffic_source=rss",
-      "datum": "26 min geleden",
-      "regio": "Gaza/Israël",
+      "titel": "Former marine extradited to US over China pilot training allegations",
+      "beschrijving": "Daniel Duggan has been held in custody in Australia for four years while fighting his extradition.",
+      "url": "https://www.aljazeera.com/news/2026/12/17/former-marine-extradited-to-us-over-china-pilot-training-allegations?traffic_source=rss",
+      "datum": "2 uur geleden",
+      "regio": "China/Taiwan",
       "urgentie": "laag",
       "bron": "Al Jazeera"
     },
     {
-      "titel": "Another miserable night in Gaza",
-      "beschrijving": "Thunder, lightning and heavy rain has swept through Gaza, making a miserable winter’s night even worse.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/another-miserable-night-in-gaza?traffic_source=rss",
-      "datum": "39 min geleden",
+      "titel": "Arabs bear the brunt of anti-govt protests in Israel",
+      "beschrijving": "Arab citizens in Israel are facing attacks and racist abuse amid ongoing right-wing demonstrations against Gadi Eisenkot",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/arabs-bear-the-brunt-of-anti-govt-protests-in-israel?traffic_source=rss",
+      "datum": "2 uur geleden",
       "regio": "Gaza/Israël",
       "urgentie": "laag",
       "bron": "Al Jazeera"
@@ -158,7 +131,7 @@
       "titel": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
       "beschrijving": "Over 2,000 prisoners-of-war were swapped between Tuesday and Wednesday in Belarus - the largest exchange of its kind since the start of Russia's war.",
       "url": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss",
-      "datum": "10 uur geleden",
+      "datum": "16 uur geleden",
       "regio": "Oekraïne",
       "urgentie": "laag",
       "bron": "BBC World"
@@ -167,31 +140,22 @@
       "titel": "US immigration agent charged in Alex Pretti's death continues to avoid arrest",
       "beschrijving": "A nationwide arrest warrant has been issued for Jesus Ochoa, who has been charged with murder over the killing of the US citizen.",
       "url": "https://www.bbc.co.uk/news/articles/c8wy599yl94no?at_medium=RSS&at_campaign=rss",
-      "datum": "5 uur geleden",
+      "datum": "11 uur geleden",
       "regio": "Wereld",
-      "urgentie": "laag",
-      "bron": "BBC World"
-    },
-    {
-      "titel": "Latvian security guard jailed for spying for Russia",
-      "beschrijving": "Igors Andrejevs is jailed for eight years for gathering information on Ukraine supporters and border defences.",
-      "url": "https://www.bbc.co.uk/news/articles/cmg46747990qo?at_medium=RSS&at_campaign=rss",
-      "datum": "2 uur geleden",
-      "regio": "Oekraïne",
       "urgentie": "laag",
       "bron": "BBC World"
     }
   ],
   "ticker": [
-    "Israeli attack on UN troops raises questions over Syria mission",
-    "Iran war live: Houthi attack on Saudi power plant causes limited outage",
-    "Oil tanker sunk, four crew missing after attack off Djibouti",
     "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
     "Florida couple charged after pet raccoon kills baby at nursery",
+    "Trump blokkeert wet die openbaarmaking Epstein-documenten verplicht",
+    "Wekdienst 17/12: Schoonmakers staken in Utrecht • ECB neemt rentebesluit",
     "Zweedse juf beboet voor het dichtplakken van monden van 6-jarige leerlingen",
     "Ontslag voor luchtverkeersleiders die uitklokten voor fatale crash New York",
     "Hooggerechtshof neemt beroep Trump in smaadzaak columniste in behandeling",
     "Banksy maakt schildering op telefoonwinkel in Wales, winkeleigenaar 'dolblij'",
-    "Yesilgöz over Russische verwijten: wij zijn geen makke lammetjes"
+    "Yesilgöz over Russische verwijten: wij zijn geen makke lammetjes",
+    "Meer dan honderd schildpadden en hagedissen onderschept op vliegveld Brussel"
   ]
 }
