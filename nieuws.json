@@ -1,11 +1,20 @@
 {
-  "bijgewerkt": "19 Dec 2026 16:45 UTC",
+  "bijgewerkt": "19 Dec 2026 20:07 UTC",
   "artikelen": [
+    {
+      "titel": "Gaza family mourns mother and daughter killed in Israeli strike",
+      "beschrijving": "A 15-year-old Palestinian girl and her mother were killed in an Israeli strike on their home in Gaza.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/gaza-family-mourns-mother-and-daughter-killed-in-israeli-strike?traffic_source=rss",
+      "datum": "2 uur geleden",
+      "regio": "Gaza/Israël",
+      "urgentie": "hoog",
+      "bron": "Al Jazeera"
+    },
     {
       "titel": "Two killed by Israeli strike on southern Lebanon as UN peacekeepers to exit",
       "beschrijving": "The attack comes as UN peacekeepers prepare to leave southern Lebanon, where Israel continues to occupy territory.",
       "url": "https://www.aljazeera.com/news/2026/12/19/two-killed-by-israeli-strike-on-southern-lebanon-as-un-peacekeepers-to-exit?traffic_source=rss",
-      "datum": "1 uur geleden",
+      "datum": "4 uur geleden",
       "regio": "Gaza/Israël",
       "urgentie": "hoog",
       "bron": "Al Jazeera"
@@ -14,7 +23,7 @@
       "titel": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
       "beschrijving": "Concern has been growing across Europe over Russian moves against countries backing Ukraine.",
       "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
-      "datum": "25 min geleden",
+      "datum": "2 uur geleden",
       "regio": "Oekraïne",
       "urgentie": "hoog",
       "bron": "BBC World"
@@ -23,25 +32,61 @@
       "titel": "Ukraine says it has identified suspect in Kyiv car bomb that killed senior general",
       "beschrijving": "Ukrainian officials have not released the name of the man they want to charge in absentia with terrorism offences.",
       "url": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&at_campaign=rss",
-      "datum": "45 min geleden",
+      "datum": "4 uur geleden",
       "regio": "Oekraïne",
       "urgentie": "hoog",
       "bron": "BBC World"
     },
     {
-      "titel": "Chinese chef Liang Jie Cai, who was killed in subway attack, remembered at NYC memorial",
-      "beschrijving": "\"We are standing here, not because of hatred but because of love,\" his cousin told the crowd, which included immigrants and people who'd never met \"Jacky\".",
-      "url": "https://www.bbc.co.uk/news/articles/c6greryl1xlvo?at_medium=RSS&at_campaign=rss",
-      "datum": "20 uur geleden",
+      "titel": "Why Nigeria’s battleground state is split ahead of January elections",
+      "beschrijving": "Kano State tends to swing one way in presidential elections, but a split has put voters on opposing sides.",
+      "url": "https://www.aljazeera.com/news/2026/12/19/why-nigerias-battleground-state-is-split-ahead-of-january-elections?traffic_source=rss",
+      "datum": "33 min geleden",
       "regio": "Wereld",
-      "urgentie": "hoog",
+      "urgentie": "midden",
+      "bron": "Al Jazeera"
+    },
+    {
+      "titel": "Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel",
+      "beschrijving": "The US Department of State says it will sell $7.8bn (£6.1bn) in weapons to four allies.",
+      "url": "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o?at_medium=RSS&at_campaign=rss",
+      "datum": "54 min geleden",
+      "regio": "Gaza/Israël",
+      "urgentie": "midden",
       "bron": "BBC World"
+    },
+    {
+      "titel": "Ontsnapte Duitse tbs'er voor wie in Nederland gewaarschuwd werd, opgepakt in Bonn",
+      "beschrijving": "De 53-jarige Duitse gedetineerde die gisteren ontsnapte tijdens een begeleid verlof in Keulen, is vanmiddag weer gearresteerd. De man werd rond 15.30 uur aangehouden in de wijk Tannenbusch in Bonn, meldt de Duitse politie. Na tips van getuigen troffen agenten de man aan in een park in Bonn, zo'n 28 kilometer ten zuiden van Keulen. Hij verzette zich niet tegen zijn aanhouding en is teruggebracht na",
+      "url": "https://nos.nl/l/2644696",
+      "datum": "49 min geleden",
+      "regio": "Wereld",
+      "urgentie": "laag",
+      "bron": "NOS"
+    },
+    {
+      "titel": "Brein achter muntenroof stuurt vanuit Moskou chocolademunten naar Franse justitie",
+      "beschrijving": "Een Fransman die in oktober bij verstek tot vijf jaar celstraf werd veroordeeld voor zijn rol bij de diefstal van historische munten, heeft vanuit Rusland het Franse Openbaar Ministerie geprovoceerd. Hij stuurde vanuit Moskou een pakket met 103 chocolademunten naar de Franse justitie. Het gaat om de 39-jarige Pierre Malinowski, die sinds 2017 in Moskou woont. Tegen hem is een internationaal arrest",
+      "url": "https://nos.nl/l/2644694",
+      "datum": "1 uur geleden",
+      "regio": "Oekraïne",
+      "urgentie": "laag",
+      "bron": "NOS"
+    },
+    {
+      "titel": "Nieuwe Franse protestdag verloopt grotendeels vreedzaam, enkele honderden arrestaties",
+      "beschrijving": "In Frankrijk zijn vandaag opnieuw tienduizenden mensen de straat op gegaan om te demonstreren tegen bezuinigingen en de hoge kosten van het levensonderhoud. Volgens het ministerie van Binnenlandse zaken waren er in heel Frankrijk 73.000 mensen op de been. Er waren zeker 70.000 agenten gemobiliseerd. In totaal werden 370 mensen gearresteerd. De Parijse politie laat weten dat zij ruim 7000 controles",
+      "url": "https://nos.nl/l/2644690",
+      "datum": "1 uur geleden",
+      "regio": "Wereld",
+      "urgentie": "laag",
+      "bron": "NOS"
     },
     {
       "titel": "19 lichamen gevonden na zinken migrantenboot bij Lampedusa",
       "beschrijving": "Het dodental na het zinken van een rubberboot voor de kust van Lampedusa is opgelopen tot negentien. De brandweer heeft onder andere de lichamen gevonden van twee kinderen en een tiener aan zuidkust van het Italiaanse eiland. Gisteren werd bekendgemaakt dat de boot met migranten op de rotsen was gevaren. Aanvankelijk werd gesproken over zeker veertien doden. Nog eens drie migranten uit Afrika word",
       "url": "https://nos.nl/l/2644665",
-      "datum": "27 min geleden",
+      "datum": "3 uur geleden",
       "regio": "VS",
       "urgentie": "laag",
       "bron": "NOS"
@@ -50,7 +95,7 @@
       "titel": "Vermoedelijk dronken man rijdt honderden meters met auto door tramtunnel Stuttgart",
       "beschrijving": "Een vermoedelijk dronken automobilist is vannacht in de Duitse stad Stuttgart een ondergrondse tramtunnel in gereden. Na het passeren van meerdere haltes, kwam hij met lekke banden tot stilstand. De 39-jarige man reed volgens getuigen iets voor 02.00 uur bij de halte Olgaeck de tunnel in, in de richting van Charlottenplatz. Hij zou langs meerdere ondergrondse haltes zijn gereden, waaronder die bij",
       "url": "https://nos.nl/l/2644660",
-      "datum": "49 min geleden",
+      "datum": "4 uur geleden",
       "regio": "Wereld",
       "urgentie": "laag",
       "bron": "NOS"
@@ -59,7 +104,7 @@
       "titel": "Belgisch postplatform Bpost gehackt, PostNL neemt deel service over",
       "beschrijving": "Het Belgische postbedrijf Bpost is gehackt. Daardoor kunnen veel webshops in België op dit moment geen verzendlabels maken. Dat zegt een woordvoerder van Bpost tegen persbureau ANP. De webshop van het postbedrijf en het platform om postkaartjes te maken zijn ook niet beschikbaar. 'Onbevoegden toegang gekregen' De woordvoerder zegt tegen ANP dat onbevoegden toegang hebben gekregen tot de platforms ",
       "url": "https://nos.nl/l/2644654",
-      "datum": "1 uur geleden",
+      "datum": "4 uur geleden",
       "regio": "Wereld",
       "urgentie": "laag",
       "bron": "NOS"
@@ -68,7 +113,7 @@
       "titel": "Smokkelballonnen met sigaretten raken geparkeerd Ryanair-vliegtuig in Litouwen",
       "beschrijving": "Smokkelballonnen met meer dan 3000 pakjes sigaretten hebben een geparkeerd vliegtuig van Ryanair geraakt in Litouwen. Het toestel stond op het vliegveld van Kaunas. Een ander vliegtuig moest de landing uitstellen door de verstoring. Smokkelaars gebruiken de ballonnen om sigaretten het land in te krijgen. De met helium of waterstof gevulde ballonnen kunnen een hoogte van 3 tot 4 kilometer bereiken,",
       "url": "https://nos.nl/l/2644652",
-      "datum": "1 uur geleden",
+      "datum": "4 uur geleden",
       "regio": "Wereld",
       "urgentie": "laag",
       "bron": "NOS"
@@ -77,7 +122,7 @@
       "titel": "Duitse tbs'er (53) ontsnapt tijdens verlof, mogelijk naar Nederland gevlucht",
       "beschrijving": "Een 53-jarige Duitse gedetineerde die in een psychiatrische kliniek in Keulen verbleef, is tijdens een begeleid verlof ontsnapt. De politie houdt er rekening mee dat de man naar Nederland is gevlucht. Hij kreeg in de kliniek een behandeling die vergelijkbaar is met tbs in Nederland. De ontsnapping gebeurde gisterochtend in het centrum van Keulen. De man werd voor het laatst gezien rond 11.20 uur. ",
       "url": "https://nos.nl/l/2644646",
-      "datum": "2 uur geleden",
+      "datum": "5 uur geleden",
       "regio": "Wereld",
       "urgentie": "laag",
       "bron": "NOS"
@@ -86,7 +131,7 @@
       "titel": "Chimpansee met hartaandoening krijgt pacemaker",
       "beschrijving": "Voor het eerst in de geschiedenis heeft een chimpansee een pacemaker gekregen. Bij de 35-jarige Roger uit de Amerikaanse staat Florida werd eerder dit jaar een ernstige hartaandoening geconstateerd. Daardoor liep het alfamannetje hoog risico op plotseling overlijden. Alleen het plaatsen van een pacemaker kon hem redden. De mensaap werd in augustus onder narcose gebracht en zo'n 130 kilometer verde",
       "url": "https://nos.nl/l/2644637",
-      "datum": "2 uur geleden",
+      "datum": "6 uur geleden",
       "regio": "Wereld",
       "urgentie": "laag",
       "bron": "NOS"
@@ -95,103 +140,58 @@
       "titel": "Twijfels over Iraanse claims dat schepen op mijnen varen in Straat van Hormuz",
       "beschrijving": "Beweringen van Iran dat schepen in de Straat van Hormuz op zeemijnen varen, lijken niet te kloppen. Dat schrijft het Franse persbureau AFP op basis van verklaringen van experts. Ook heeft het persbureau verslagen van zo'n 200 aanvallen ingezien. Daaruit zou blijken dat geen enkele melding is gemaakt van schepen die op een zeemijn zijn gevaren. De schade zou volgens deskundigen uit de scheepvaartse",
       "url": "https://nos.nl/l/2644632",
-      "datum": "3 uur geleden",
+      "datum": "6 uur geleden",
       "regio": "Iran",
       "urgentie": "laag",
       "bron": "NOS"
     },
     {
-      "titel": "China annuleert plots voorvertoning Dune, vermoedelijk na uitspraken over dalai lama",
-      "beschrijving": "China heeft plots voorvertoningen geschrapt van de Amerikaanse film Dune: Part Three die dit weekend gepland stonden. Ook de première-evenementen op maandag en dinsdag zijn afgezegd, schrijven Chinese media. Een medewerker van het China National Film Museum in Peking, waar de voorvertoningen gepland stonden, liet aan het staatsmedium Global Times weten dat een Chinese distributeur de opdracht had ",
-      "url": "https://nos.nl/l/2644626",
-      "datum": "4 uur geleden",
+      "titel": "Jerusalem’s Latin Patriarch visits Gaza City",
+      "beschrijving": "Jerusalem’s Latin Patriarch Cardinal Pierbattista Pizzaballa visited Al-Azhar University in Gaza City.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/jerusalems-latin-patriarch-visits-gaza-city?traffic_source=rss",
+      "datum": "38 min geleden",
+      "regio": "Gaza/Israël",
+      "urgentie": "laag",
+      "bron": "Al Jazeera"
+    },
+    {
+      "titel": "China scraps ‘Dune’ premiere amid Dalai Lama-inspired costume controversy",
+      "beschrijving": "Tickets remain on sale for the film’s nationwide release despite the cancellation of advance screenings.",
+      "url": "https://www.aljazeera.com/news/2026/12/19/china-scraps-dune-premiere-amid-dalai-lama-inspired-costume-controversy?traffic_source=rss",
+      "datum": "2 uur geleden",
       "regio": "China/Taiwan",
       "urgentie": "laag",
-      "bron": "NOS"
+      "bron": "Al Jazeera"
     },
     {
-      "titel": "Oekraïne: Rus zat achter autobom in Kyiv waarbij officier omkwam",
-      "beschrijving": "Oekraïne heeft een man aangeklaagd voor het organiseren van een bomaanslag in het centrum van Kyiv. Daarbij kwamen op 11 december een hoge officier en drie andere militairen om het leven. Volgens de Veiligheidsdienst van Oekraïne (SBU) werd de bom geplaatst in opdracht van de Russische inlichtingendiensten. De dader is volgens de SBU een 66-jarige Rus die in de door Rusland bezette stad Myrnohrad ",
-      "url": "https://nos.nl/l/2644623",
-      "datum": "4 uur geleden",
-      "regio": "Oekraïne",
-      "urgentie": "laag",
-      "bron": "NOS"
-    },
-    {
-      "titel": "Oud-deelnemers Britse Married at First Sight eisen onderzoek naar verkrachtingen",
-      "beschrijving": "Twaalf oud-deelnemers van het populaire Britse programma Married at First Sight UK vragen om een onafhankelijk onderzoek. Ze hebben een gezamenlijke open brief aan de mediawaakhond geschreven, die is ondertekend door nog 30 vrienden en familieleden. Vorige maand kondigde zender Channel 4 aan definitief te stoppen met het programma, na meerdere verkrachtingsmeldingen van vrouwelijke deelnemers. In ",
-      "url": "https://nos.nl/l/2644619",
-      "datum": "5 uur geleden",
+      "titel": "Saudi-led strikes hit Sanaa as Houthis target Saudi power stations",
+      "beschrijving": "Saudi-led airstrikes hit sites in Yemen’s capital, Sanaa, including gas facilities, according to Houthi media.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/saudi-led-strikes-hit-sanaa-as-houthis-target-saudi-power-stations?traffic_source=rss",
+      "datum": "2 uur geleden",
       "regio": "Wereld",
       "urgentie": "laag",
-      "bron": "NOS"
-    },
-    {
-      "titel": "Jerusalem Daily: Israel tightens grip on occupied West Bank",
-      "beschrijving": "Israeli forces launch a large-scale operation across the occupied West Bank, raiding towns and arresting Palestinians.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/jerusalem-daily-israel-tightens-grip-on-occupied-west-bank?traffic_source=rss",
-      "datum": "1 uur geleden",
-      "regio": "Gaza/Israël",
-      "urgentie": "laag",
       "bron": "Al Jazeera"
     },
     {
-      "titel": "Russian strike kills a child in Ukraine’s Zaporizhzhia",
-      "beschrijving": "Russian strike kills a child in Ukraine’s Zaporizhzhia",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/russian-strike-kills-a-child-in-ukraines-zaporizhzhia?traffic_source=rss",
-      "datum": "2 uur geleden",
-      "regio": "Oekraïne",
-      "urgentie": "laag",
-      "bron": "Al Jazeera"
-    },
-    {
-      "titel": "Nepal, Syria press Israel for accountability over peacekeepers’ deaths",
-      "beschrijving": "Nepal and Syria are demanding accountability from Israel over the killing of four Nepali peacekeepers this week.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/nepal-syria-press-israel-for-accountability-over-peacekeepers-deaths?traffic_source=rss",
+      "titel": "‘Palestinian prisoners’ protest Israel’s death penalty law outside embassy",
+      "beschrijving": "Protesters gathered at Israel’s London embassy to protest Israel&#039;s amended death penalty law.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/palestinian-prisoners-protest-israels-death-penalty-law-outside-embassy?traffic_source=rss",
       "datum": "3 uur geleden",
       "regio": "Gaza/Israël",
       "urgentie": "laag",
       "bron": "Al Jazeera"
-    },
-    {
-      "titel": "Is Israel funding five Palestinian armed groups accused of Gaza war crimes?",
-      "beschrijving": "Israel alleged to provide the groups combatting Hamas with financing, intelligence, tactical equipment and drones.",
-      "url": "https://www.aljazeera.com/news/2026/12/19/is-israel-funding-five-palestinian-armed-groups-accused-of-gaza-war-crimes?traffic_source=rss",
-      "datum": "3 uur geleden",
-      "regio": "Gaza/Israël",
-      "urgentie": "laag",
-      "bron": "Al Jazeera"
-    },
-    {
-      "titel": "Iran targets ship-to-ship transfers – can it drive down Hormuz shipping?",
-      "beschrijving": "The IRGC says tankers swapping cargo at sea will be watched &#039;with greater sensitivity and seriousness&#039;.",
-      "url": "https://www.aljazeera.com/news/2026/12/19/iran-targets-ship-to-ship-transfers-can-it-drive-down-hormuz-shipping?traffic_source=rss",
-      "datum": "3 uur geleden",
-      "regio": "Iran",
-      "urgentie": "laag",
-      "bron": "Al Jazeera"
-    },
-    {
-      "titel": "Ukraine strikes Russian bridge to Crimea, Russia says",
-      "beschrijving": "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear.",
-      "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
-      "datum": "11 uur geleden",
-      "regio": "Oekraïne",
-      "urgentie": "laag",
-      "bron": "BBC World"
     }
   ],
   "ticker": [
+    "Gaza family mourns mother and daughter killed in Israeli strike",
     "Two killed by Israeli strike on southern Lebanon as UN peacekeepers to exit",
     "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
     "Ukraine says it has identified suspect in Kyiv car bomb that killed senior general",
-    "Chinese chef Liang Jie Cai, who was killed in subway attack, remembered at NYC memorial",
-    "19 lichamen gevonden na zinken migrantenboot bij Lampedusa",
-    "Vermoedelijk dronken man rijdt honderden meters met auto door tramtunnel Stuttgart",
-    "Belgisch postplatform Bpost gehackt, PostNL neemt deel service over",
-    "Smokkelballonnen met sigaretten raken geparkeerd Ryanair-vliegtuig in Litouwen",
-    "Duitse tbs'er (53) ontsnapt tijdens verlof, mogelijk naar Nederland gevlucht",
-    "Chimpansee met hartaandoening krijgt pacemaker"
+    "Why Nigeria’s battleground state is split ahead of January elections",
+    "Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel",
+    "Ontsnapte Duitse tbs'er voor wie in Nederland gewaarschuwd werd, opgepakt in Bonn",
+    "Brein achter muntenroof stuurt vanuit Moskou chocolademunten naar Franse justitie",
+    "Nieuwe Franse protestdag verloopt grotendeels vreedzaam, enkele honderden arrestaties",
+    "19 lichamen gevonden na zinken migrantenboot bij Lampedusa"
   ]
 }
