@@ -1,56 +1,101 @@
 {
-  "bijgewerkt": "22 Dec 2026 18:57 UTC",
+  "bijgewerkt": "22 Dec 2026 23:45 UTC",
   "artikelen": [
+    {
+      "titel": "Bijna 300.000 ID-kaartgegevens gestolen bij cyberaanval op Belgisch postbedrijf",
+      "beschrijving": "In België zijn de identiteitskaartgegevens van 292.000 burgers gestolen bij een grote cyberaanval op Bpost. Dat zegt het Belgische postbedrijf, nadat het vorige week werd gehackt. De gegevens zijn van mensen die gebruikmaken van de dienst Sign4Me, waarmee ze aangetekende brieven thuis kunnen laten bezorgen zonder voor ontvangst te hoeven tekenen. Er zijn ook zo'n 100.000 zakelijke contactgegevens ",
+      "url": "https://nos.nl/l/2645068",
+      "datum": "1 uur geleden",
+      "regio": "Wereld",
+      "urgentie": "hoog",
+      "bron": "NOS"
+    },
+    {
+      "titel": "Mijlpaal voor ruimtevaart: voor het eerst volledige raket opgevangen",
+      "beschrijving": "Op de valreep van 2026 heeft SpaceX ruimtevaartgeschiedenis geschreven. Na de lancering van een Starship-raket zijn voor het eerst beide raketdelen teruggekeerd en 'opgevangen' op de lanceerbasis in Texas. Daarmee is het bedrijf van Elon Musk een grote stap dichter bij het doel om volledig herbruikbare raketten te produceren. Dat zou de ruimtevaart aanzienlijk minder geld kosten. Het onderste deel",
+      "url": "https://nos.nl/l/2645063",
+      "datum": "2 uur geleden",
+      "regio": "Wereld",
+      "urgentie": "hoog",
+      "bron": "NOS"
+    },
     {
       "titel": "Zelensky: 'Nieuwe Oekraïense gronddoelraket treft Russisch doelwit'",
       "beschrijving": "President Zelensky zegt dat Oekraïne voor het eerst een Russisch militair doelwit heeft geraakt met een zelf ontwikkelde ballistische raket: de FP-7. Het bericht op X over de \"100 procent effectieve aanval\" gaat gepaard met een video waarop een inslag is te zien. Zelensky meldt niet wat het doelwit was. Militaire bloggers en The Kyiv Independent zeggen dat het om een vakantieoord in het door Rusla",
       "url": "https://nos.nl/l/2645001",
-      "datum": "5 uur geleden",
+      "datum": "10 uur geleden",
       "regio": "Oekraïne",
       "urgentie": "hoog",
       "bron": "NOS"
     },
     {
-      "titel": "Israeli attacks kill five Palestinians across Gaza",
-      "beschrijving": "Israeli fire and air strikes have killed five Palestinians, including two women, and wounded 18 others in Gaza.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/israeli-attacks-kill-five-palestinians-across-gaza?traffic_source=rss",
-      "datum": "1 uur geleden",
+      "titel": "Father tries to build a life in Spain after Israel killed his wife and son",
+      "beschrijving": "Mohamed al-Kurdi is a father who lost his wife and son to Israel’s genocidal war. He is now in Spain with his daughter.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/father-tries-to-build-a-life-in-spain-after-israel-killed-his-wife-and-son?traffic_source=rss",
+      "datum": "2 uur geleden",
       "regio": "Gaza/Israël",
       "urgentie": "hoog",
       "bron": "Al Jazeera"
     },
     {
-      "titel": "Mystery drone attack kills one Iraqi and three Iranians: What do we know?",
-      "beschrijving": "Iraq has been caught between the competing ambitions of Tehran and Washington as it aims to strengthen its sovereignty.",
-      "url": "https://www.aljazeera.com/news/2026/12/22/mystery-drone-attack-kills-one-iraqi-and-three-iranians-what-do-we-know?traffic_source=rss",
-      "datum": "2 uur geleden",
-      "regio": "Iran",
-      "urgentie": "hoog",
-      "bron": "Al Jazeera"
-    },
-    {
-      "titel": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
-      "beschrijving": "The strikes on bridges come as Ukraine says it has successfully launched a new domestically produced ballistic missile.",
-      "url": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss",
+      "titel": "What we know about Ukraine's new ballistic missile",
+      "beschrijving": "President Zelensky claims a ballistic missile developed in the country hit a Russian target successfully for the first time.",
+      "url": "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&at_campaign=rss",
       "datum": "3 uur geleden",
       "regio": "Oekraïne",
       "urgentie": "hoog",
       "bron": "BBC World"
     },
     {
-      "titel": "VN-topfunctie nog niet ingevuld, Catherine Pollard voorgedragen als interim",
-      "beschrijving": "Catherine Pollard is voorgedragen als interim secretaris-generaal van de Verenigde Naties. Het lukt de Veiligheidsraad al maanden niet om een opvolger te vinden voor de Portugees António Guterres en daarom wordt gekeken naar de ongebruikelijke oplossing om iemand tijdelijk aan te stellen. Pollard (66) is een ervaren diplomaat en bestuurder en komt uit Guyana, een buurland van Suriname. Ze werkt al",
-      "url": "https://nos.nl/l/2644972",
-      "datum": "10 uur geleden",
+      "titel": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
+      "beschrijving": "The strikes on bridges come as Ukraine says it has successfully launched a new domestically produced ballistic missile.",
+      "url": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss",
+      "datum": "2 uur geleden",
+      "regio": "Oekraïne",
+      "urgentie": "hoog",
+      "bron": "BBC World"
+    },
+    {
+      "titel": "Islamofobie wijdverspreid en genormaliseerd in Europa, concluderen onderzoekers",
+      "beschrijving": "Islamofobie is niet langer een randverschijnsel, maar is genormaliseerd in de politiek, de media en de wetgeving in Europa. Dat staat in The European Islamophobia Report 2025, de elfde editie van het rapport. De onderzoekers zien de moslimhaat groeien en noemen die ontwikkeling zorgwekkend. Meer dan dertig onderzoekers onderzochten islamofobie in 28 Europese landen in 2025. Het meer dan 800 pagina",
+      "url": "https://nos.nl/l/2645067",
+      "datum": "2 uur geleden",
+      "regio": "Europa",
+      "urgentie": "laag",
+      "bron": "NOS"
+    },
+    {
+      "titel": "Oekraïense publieke omroep zendt Nieuwjaarsconcert niet uit vanwege Russische dirigent",
+      "beschrijving": "Het Nieuwjaarsconcert van de Wiener Philharmoniker zal dit jaar niet te horen zijn op de radiokanalen van de Oekraïense publieke omroep, Suspilne. Het orkest wordt deze editie geleid door de Russische dirigent Tugan Sokhiev. Het Nieuwjaarsconcert uit Wenen is een vaste traditie op nieuwsjaarsdag. Het concert wordt wereldwijd uitgezonden. Volgens Suspilne heeft de dirigent banden met de Russische s",
+      "url": "https://nos.nl/l/2645060",
+      "datum": "2 uur geleden",
       "regio": "Wereld",
-      "urgentie": "midden",
+      "urgentie": "laag",
+      "bron": "NOS"
+    },
+    {
+      "titel": "Trump koopt Rode Kruis-hoofdkantoor op steenworp afstand van Witte Huis",
+      "beschrijving": "De Amerikaanse president heeft bevestigd dat zijn stichting het hoofdkantoor van het Amerikaanse Rode Kruis koopt. Dat gebouw staat naast het terrein van het Witte Huis en gaat daar volgens Trump deel van uitmaken, omdat er dringend behoefte is aan extra ruimte. Eerder berichtte The Washington Post al over de overeenkomst. Deze werd gesloten tussen de bibliotheekstichting van de president, onder l",
+      "url": "https://nos.nl/l/2645055",
+      "datum": "4 uur geleden",
+      "regio": "VS",
+      "urgentie": "laag",
+      "bron": "NOS"
+    },
+    {
+      "titel": "Geëvacueerde Gazanen in Qatar: over dromen en doorzettingsvermorgen",
+      "beschrijving": "In een wooncomplex aan de rand van de Qatarese hoofdstad Doha proberen ruim 1500 Palestijnen uit Gaza hun leven opnieuw vorm te geven. Ze overleefden bombardementen, verloren familieleden, ledematen en huizen. Veel van de bijna 700 kinderen hier zijn wees, anderen wachten al drie jaar op hereniging met dierbaren in Gaza. Twee meisjes rolschaatsen over het asfalt. Behendig klimmen ze een trapje op,",
+      "url": "https://nos.nl/l/2645052",
+      "datum": "4 uur geleden",
+      "regio": "Gaza/Israël",
+      "urgentie": "laag",
       "bron": "NOS"
     },
     {
       "titel": "150 euro boete of 2 dagen cel voor Oostenrijker die vroege wekker te hard liet afgaan",
       "beschrijving": "Een man in Oostenrijk moet 150 euro boete betalen of twee dagen de gevangenis in. Dat is de straf die het districtsbestuur hem oplegt wegens geluidsoverlast. Christoph Bacher (37) is bewoner van een appartementencomplex in Saalfelden, niet ver van Zell am See. Hij is bouwvakker en moet er daarom vroeg uit. In oktober liet hij zijn wekker dagenlang om 05.00 uur 's morgens afgaan, en wel zo hard dat",
       "url": "https://nos.nl/l/2645027",
-      "datum": "2 uur geleden",
+      "datum": "7 uur geleden",
       "regio": "Wereld",
       "urgentie": "laag",
       "bron": "NOS"
@@ -59,7 +104,7 @@
       "titel": "Nederlander van 21 gepakt voor reeks plofkraken in Duitsland",
       "beschrijving": "Een man van 21 uit Amsterdam is opgepakt voor een serie plofkraken in Duitsland. Die zou hij door het hele land hebben gepleegd tussen 2023 en 2025. De arrestatie was eind november en is nu bekendgemaakt door de recherche in München. Bij plofkraken worden geldautomaten opgeblazen met explosieven. Criminelen hopen dan bij het geld in de automaten te kunnen. De reeks plofkraken waarbij de Nederlande",
       "url": "https://nos.nl/l/2645023",
-      "datum": "2 uur geleden",
+      "datum": "7 uur geleden",
       "regio": "Wereld",
       "urgentie": "laag",
       "bron": "NOS"
@@ -68,106 +113,52 @@
       "titel": "Nieuw Spaans parlement morgen van start, onderhandelingen over regering duren voort",
       "beschrijving": "In Spanje zijn de voorbereidingen voor de machtsoverdracht in volle gang. De verkiezingen van eind november zijn gewonnen door de rechts-conservatieve Partido Popular (PP) van Alberto Núñez Feijóo. De partij heeft met 132 van de 350 zetels geen meerderheid in het parlement en onderhandelt met de radicaal-rechtse partij Vox over een coalitie. Vox was de grote winnaar van de verkiezingen; de partij ",
       "url": "https://nos.nl/l/2645016",
-      "datum": "3 uur geleden",
+      "datum": "8 uur geleden",
       "regio": "Wereld",
       "urgentie": "laag",
       "bron": "NOS"
     },
     {
-      "titel": "Sarcofagen en amuletten van zoon Egyptische farao Ramses II opgegraven",
-      "beschrijving": "Archeologen hebben in Egypte een grafschacht en diverse kamers met spullen ontdekt die in verband worden gebracht met de zoon van farao Ramses II. De ontdekkingen werden al twee maanden geleden gedaan ten zuiden van Caïro, bij Sakkara, een grafveld bij de vroegere hoofdstad van Egypte, Memphis. Volgens de onderzoekers dateren ze van 3200 jaar geleden, ten tijde van de 19de Egyptische dynastie. Arc",
-      "url": "https://nos.nl/l/2644990",
-      "datum": "7 uur geleden",
-      "regio": "Wereld",
-      "urgentie": "laag",
-      "bron": "NOS"
-    },
-    {
-      "titel": "Nieuwe regering in Israël wil imago herstellen, voor Palestijnen verandert er weinig",
-      "beschrijving": "De nieuwe Israëlische premier Gadi Eisenkot gaat vandaag voor het eerst op bezoek bij de Amerikaanse president Donald Trump. De twee leiders ontmoeten elkaar op Trumps golfresort Mar-a-Lago in Florida. De verwachting is dat het flitsbezoek voor beide partijen een succes zal zijn. Israël en de Verenigde Staten zijn elkaars belangrijkste bondgenoten in het Midden-Oosten. Trump sprak zich eerder al l",
-      "url": "https://nos.nl/l/2644987",
-      "datum": "7 uur geleden",
-      "regio": "VS",
-      "urgentie": "laag",
-      "bron": "NOS"
-    },
-    {
-      "titel": "Merz blokkeert onderzoek naar AfD-verbod, 'geeft verkeerde boodschap af'",
-      "beschrijving": "De Duitse bondskanselier Merz houdt een onderzoek naar het verbieden van de AfD tegen. Zo'n stap zou een tegenovergesteld effect hebben en AfD-kiezers juist laten radicaliseren; er komt daarom geen werkgroep, zei de CDU'er stellig in de politieke podcast Machtwechsel. Daarmee gaat Merz lijnrecht in tegen de Bondsraad, waarin de deelstaten bijeenkomen. Zij stemden vrijdag in grote meerderheid voor ",
-      "url": "https://nos.nl/l/2644977",
-      "datum": "9 uur geleden",
-      "regio": "Wereld",
-      "urgentie": "laag",
-      "bron": "NOS"
-    },
-    {
-      "titel": "Japanse hamstermoordenaar moet 18 maanden de cel in",
-      "beschrijving": "In Japan moet een man anderhalf jaar naar de gevangenis voor het laten doden van hamsters. De man van 36 liet in totaal 55 hamsters vertrappen. De zaak speelde zich af in het noordoosten van Japan. De medewerker van een middelbare school produceerde volgens de aanklagers jarenlang crush videos, zoals filmpjes van extreme dierenmishandeling ook wel worden genoemd. Daarin liet hij mensen die hij had",
-      "url": "https://nos.nl/l/2644968",
-      "datum": "11 uur geleden",
-      "regio": "Wereld",
-      "urgentie": "laag",
-      "bron": "NOS"
-    },
-    {
-      "titel": "Wekdienst 22/12: Trump ontvangt Israëlische premier Eisenkot • Uitspraak in zaak over dood Maradona",
-      "beschrijving": "Goedemorgen! De Amerikaanse president Trump ontvangt voor het eerst de nieuwe Israëlische premier Eisenkot, in Florida. En in Argentinië doet de rechtbank uitspraak in een zaak over de dood van voetballegende Maradona. Eerst het weer: Er is veel bewolking met zo nu en dan wat regen of motregen. Op een enkele plek kan de zon even doorbreken. Er staat een matige zuiden- tot westenwind en het wordt 7",
-      "url": "https://nos.nl/l/2644962",
-      "datum": "13 uur geleden",
-      "regio": "VS",
-      "urgentie": "laag",
-      "bron": "NOS"
-    },
-    {
-      "titel": "France’s Macron proposes new multinational force in Lebanon",
-      "beschrijving": "Macron calls for Israeli withdrawal from southern Lebanon, pledges support for Beirut as end of UN peacekeeping mission lo",
-      "url": "https://www.aljazeera.com/news/2026/12/22/frances-macron-proposes-new-multinational-force-in-lebanon?traffic_source=rss",
-      "datum": "27 min geleden",
+      "titel": "Eisenkot arrives at Mar-a-Lago for first meeting with Trump",
+      "beschrijving": "Israeli Prime Minister Gadi Eisenkot has arrived to meet US President Donald Trump at his Mar-a-Lago estate.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/eisenkot-arrives-at-mar-a-lago-for-first-meeting-with-trump?traffic_source=rss",
+      "datum": "50 min geleden",
       "regio": "Gaza/Israël",
       "urgentie": "laag",
       "bron": "Al Jazeera"
     },
     {
-      "titel": "‘I’m a Nazi’: Israeli students call Palestinian prisoners ‘animals’",
-      "beschrijving": "Students shout down a teacher who argued Palestinian detainees have basic rights and should be protected from abuse.",
-      "url": "https://www.aljazeera.com/news/2026/12/22/im-a-nazi-israeli-students-call-palestinian-prisoners-animals?traffic_source=rss",
+      "titel": "US approves $12bn ballistic warning system for Saudi Arabia: What we know",
+      "beschrijving": "The State Department said the proposed sale would advance US foreign policy and national security goals.",
+      "url": "https://www.aljazeera.com/news/2026/12/22/us-approves-12bn-ballistic-warning-system-for-saudi-arabia-what-we-know?traffic_source=rss",
       "datum": "1 uur geleden",
-      "regio": "Gaza/Israël",
+      "regio": "Wereld",
       "urgentie": "laag",
       "bron": "Al Jazeera"
-    },
-    {
-      "titel": "Fifth baby dies from cold as Israel restricts aid to Gaza",
-      "beschrijving": "Five babies have died from hypothermia in Gaza in just six weeks, as Israel continues restrictions on aid.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/fifth-baby-dies-from-cold-as-israel-restricts-aid-to-gaza?traffic_source=rss",
-      "datum": "3 uur geleden",
-      "regio": "Gaza/Israël",
-      "urgentie": "laag",
-      "bron": "Al Jazeera"
-    },
-    {
-      "titel": "Serbia blast death toll rises to 20 as Russia continues to deny involvement",
-      "beschrijving": "Serbian authorities have not ruled out sabotage, and the Kremlin says accusations of Russian involvement are \"baseless\".",
-      "url": "https://www.bbc.co.uk/news/articles/cm5yy961lk41o?at_medium=RSS&at_campaign=rss",
-      "datum": "5 uur geleden",
-      "regio": "Oekraïne",
-      "urgentie": "laag",
-      "bron": "BBC World"
     },
     {
       "titel": "China and EU criticise US move to restrict AI chip exports",
       "beschrijving": "Beijing's Commerce Ministry has warned it will take countermeasures if the US presses ahead after passing new laws.",
       "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
-      "datum": "4 uur geleden",
+      "datum": "9 uur geleden",
       "regio": "China/Taiwan",
       "urgentie": "laag",
       "bron": "BBC World"
     },
     {
-      "titel": "New Israeli PM Eisenkot to meet Trump for first time, with Iran high on agenda",
+      "titel": "Serbia blast death toll rises to 20 as Russia continues to deny involvement",
+      "beschrijving": "Serbian authorities have not ruled out sabotage, and the Kremlin says accusations of Russian involvement are \"baseless\".",
+      "url": "https://www.bbc.co.uk/news/articles/cm5yy961lk41o?at_medium=RSS&at_campaign=rss",
+      "datum": "10 uur geleden",
+      "regio": "Oekraïne",
+      "urgentie": "laag",
+      "bron": "BBC World"
+    },
+    {
+      "titel": "New Israeli PM Eisenkot meets Trump for first time, with Iran high on agenda",
       "beschrijving": "Israel's new prime minister flies to Florida on a trip which will set the tone of his relationship with Donald Trump.",
       "url": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss",
-      "datum": "4 uur geleden",
+      "datum": "1 uur geleden",
       "regio": "Gaza/Israël",
       "urgentie": "laag",
       "bron": "BBC World"
@@ -176,22 +167,22 @@
       "titel": "Houthis and Yemen government trade blame after strike kills 17",
       "beschrijving": "The Houthis say Saudi aircraft bombed a camp of civilians, but the government says a Houthi ballistic missile hit the area.",
       "url": "https://www.bbc.co.uk/news/articles/crz99pyd2xn3o?at_medium=RSS&at_campaign=rss",
-      "datum": "1 uur geleden",
+      "datum": "6 uur geleden",
       "regio": "Wereld",
       "urgentie": "laag",
       "bron": "BBC World"
     }
   ],
   "ticker": [
+    "Bijna 300.000 ID-kaartgegevens gestolen bij cyberaanval op Belgisch postbedrijf",
+    "Mijlpaal voor ruimtevaart: voor het eerst volledige raket opgevangen",
     "Zelensky: 'Nieuwe Oekraïense gronddoelraket treft Russisch doelwit'",
-    "Israeli attacks kill five Palestinians across Gaza",
-    "Mystery drone attack kills one Iraqi and three Iranians: What do we know?",
+    "Father tries to build a life in Spain after Israel killed his wife and son",
+    "What we know about Ukraine's new ballistic missile",
     "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
-    "VN-topfunctie nog niet ingevuld, Catherine Pollard voorgedragen als interim",
-    "150 euro boete of 2 dagen cel voor Oostenrijker die vroege wekker te hard liet afgaan",
-    "Nederlander van 21 gepakt voor reeks plofkraken in Duitsland",
-    "Nieuw Spaans parlement morgen van start, onderhandelingen over regering duren voort",
-    "Sarcofagen en amuletten van zoon Egyptische farao Ramses II opgegraven",
-    "Nieuwe regering in Israël wil imago herstellen, voor Palestijnen verandert er weinig"
+    "Islamofobie wijdverspreid en genormaliseerd in Europa, concluderen onderzoekers",
+    "Oekraïense publieke omroep zendt Nieuwjaarsconcert niet uit vanwege Russische dirigent",
+    "Trump koopt Rode Kruis-hoofdkantoor op steenworp afstand van Witte Huis",
+    "Geëvacueerde Gazanen in Qatar: over dromen en doorzettingsvermorgen"
   ]
 }
