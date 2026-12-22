@@ -1,21 +1,39 @@
 {
-  "bijgewerkt": "21 Dec 2026 21:32 UTC",
+  "bijgewerkt": "22 Dec 2026 03:08 UTC",
   "artikelen": [
     {
-      "titel": "Four people killed in drone attack on Iraq highway",
-      "beschrijving": "At least four people were killed in a car explosion on a highway in Al-Batha, southern Iraq.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/four-people-killed-in-drone-attack-on-iraq-highway?traffic_source=rss",
-      "datum": "27 min geleden",
-      "regio": "Wereld",
+      "titel": "Vier doden bij droneaanval op auto in Irak, Iran raakt luchtbasis in Koeweit",
+      "beschrijving": "Bij een droneaanval op een auto in het zuiden van Irak zijn vier mensen om het leven gekomen. Dat bevestigt de Iraakse premier Ali al-Zaidi. Hij spreekt van een \"grove schending van het internationaal recht\". Een Amerikaanse functionaris heeft aan een journalist van de nieuwssite Axios bevestigd dat de VS achter de aanval zit. Het voertuig was onderweg van Karbala naar Basra toen het geraakt werd ",
+      "url": "https://nos.nl/l/2644956",
+      "datum": "22 min geleden",
+      "regio": "Iran",
+      "urgentie": "hoog",
+      "bron": "NOS"
+    },
+    {
+      "titel": "Sirens sound as Kuwait comes under Iranian attack",
+      "beschrijving": "Sirens sounded across Kuwait City as the military responded to missile and drone threats.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/sirens-sound-as-kuwait-comes-under-iranian-attack?traffic_source=rss",
+      "datum": "2 uur geleden",
+      "regio": "Iran",
       "urgentie": "hoog",
       "bron": "Al Jazeera"
     },
     {
-      "titel": "Spain’s traffic authority hit by cyberattack, services disrupted",
-      "beschrijving": "Authority says citizens&#039; information was protected, just days after a cyberattack on Spain&#039;s rail operator.",
-      "url": "https://www.aljazeera.com/news/2026/12/21/spains-traffic-authority-hit-by-cyberattack-services-disrupted?traffic_source=rss",
-      "datum": "1 uur geleden",
-      "regio": "Wereld",
+      "titel": "Iran war live: IRGC claims Kuwait attack; 3 Iranians killed in Iraq strike",
+      "beschrijving": "IRGC says it targeted Patriot missiles at Kuwait air base as Iraq condemns deadly drone strike south of Baghdad.",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/22/iran-war-live-irgc-claims-kuwait-attack-3-iranians-killed-in-iraq-strike?traffic_source=rss",
+      "datum": "3 uur geleden",
+      "regio": "Iran",
+      "urgentie": "hoog",
+      "bron": "Al Jazeera"
+    },
+    {
+      "titel": "North Korea adopts new measures to strengthen nuclear arsenal",
+      "beschrijving": "Leader Kim Jong Un reaffirms stance that North&#039;s nuclear status is irreversible.",
+      "url": "https://www.aljazeera.com/news/2026/12/21/north-korea-adopts-new-measures-to-strengthen-nuclear-arsenal?traffic_source=rss",
+      "datum": "3 uur geleden",
+      "regio": "Noord-Korea",
       "urgentie": "hoog",
       "bron": "Al Jazeera"
     },
@@ -23,16 +41,43 @@
       "titel": "Two polar bears killed in Iceland after rare sighting in country",
       "beschrijving": "The animals, thought to be mother and cub, were shot as they were \"unpredictable predators\", police said.",
       "url": "https://www.bbc.co.uk/news/articles/c5evvjwm0l7no?at_medium=RSS&at_campaign=rss",
-      "datum": "2 uur geleden",
+      "datum": "8 uur geleden",
       "regio": "Wereld",
       "urgentie": "hoog",
       "bron": "BBC World"
     },
     {
+      "titel": "Who is Saddam Haftar, eastern Libya’s new military commander?",
+      "beschrijving": "Son of powerful commander of Libya&#039;s eastern military forces eyes presidency amid efforts to reunify country.",
+      "url": "https://www.aljazeera.com/news/2026/12/21/who-is-saddam-haftar-the-new-military-commander-of-east-libya?traffic_source=rss",
+      "datum": "3 uur geleden",
+      "regio": "Wereld",
+      "urgentie": "midden",
+      "bron": "Al Jazeera"
+    },
+    {
+      "titel": "Amerikaanse 'momfluencer' die haar kinderen mishandelde, komt voorlopig niet vrij",
+      "beschrijving": "Ruby Franke, een Amerikaanse 'momfluencer' die bekend was van haar YouTube-video's over het opvoeden van kinderen, blijft nog zeker tot 2032 in de gevangenis vastzitten. In 2024 kreeg ze een gevangenisstraf van vier tot 30 jaar opgelegd wegens kindermishandeling. De reclassering van de staat Utah heeft bepaald dat ze voorlopig blijft vastzitten. In 2032 kan ze opnieuw verzoeken om eerder vrij te k",
+      "url": "https://nos.nl/l/2644955",
+      "datum": "1 uur geleden",
+      "regio": "Wereld",
+      "urgentie": "laag",
+      "bron": "NOS"
+    },
+    {
+      "titel": "Drie vastgestelde besmettingen met MERS-virus in China 'vragen om alertheid'",
+      "beschrijving": "In China is het MERS-virus opgedoken, oftewel het Middle East Respiratory Syndrome. Bij drie mensen is het virus vastgesteld en één van hen is overleden. De 367 mensen die recent in contact zijn geweest met de patiënten zijn onder medische observatie geplaatst. Dat meldt de Wereldgezondheidsorganisatie (WHO) op basis van informatie van de Chinese autoriteiten. Zo'n uitbraak is zeldzaam buiten het ",
+      "url": "https://nos.nl/l/2644954",
+      "datum": "3 uur geleden",
+      "regio": "China/Taiwan",
+      "urgentie": "laag",
+      "bron": "NOS"
+    },
+    {
       "titel": "'Koning' van de Egyptische muziek Mohamed Mounir (72) overleden",
       "beschrijving": "De Egyptische zanger Mohamed Mounir is op 72-jarige leeftijd overleden. De zanger werd decennialang gezien als een van de invloedrijkste artiesten in de Arabische wereld. Mounir stond erom bekend dat hij Nubische melodieën bij een breed publiek introduceerde en die combineerde met andere muziekstromen. Hij werd door zijn fans liefkozend Al King, de koning, genoemd. Het Egyptische ministerie van Cu",
       "url": "https://nos.nl/l/2644946",
-      "datum": "36 min geleden",
+      "datum": "6 uur geleden",
       "regio": "Wereld",
       "urgentie": "laag",
       "bron": "NOS"
@@ -41,7 +86,7 @@
       "titel": "Premier Groenland vreesde net als Maduro door VS te worden ontvoerd",
       "beschrijving": "De premier van Groenland hield dit jaar rekening met het scenario dat hij door de Verenigde Staten ontvoerd zou worden, zoals de VS ook had gedaan met de Venezolaanse leider Maduro. Premier Jens-Frederik Nielsen noemt in een interview met de Deense publieke omroep DR de gesprekken die begin dit jaar binnen het Groenlandse kabinet gevoerd werden \"ronduit huiveringwekkend\". Minister van Buitenlandse",
       "url": "https://nos.nl/l/2644940",
-      "datum": "2 uur geleden",
+      "datum": "8 uur geleden",
       "regio": "VS",
       "urgentie": "laag",
       "bron": "NOS"
@@ -50,7 +95,7 @@
       "titel": "Jongetje geboren op vlucht van Guadeloupe naar Parijs, baby krijgt vliegreizen cadeau",
       "beschrijving": "Een zwangere vrouw die vorige week woensdag op Guadeloupe het vliegtuig pakte naar Parijs is tijdens deze vlucht bevallen. Volgens Franse media werd het vliegtuigpersoneel van Air Caraïbes gewaarschuwd door andere passagiers toen de vrouw ineens snel achter elkaar weeën kreeg. Een stewardess zegt tegen het Franse medium TF1 dat er gelukkig een arts aan boord was die snel hulp kon verlenen. Na ruim",
       "url": "https://nos.nl/l/2644932",
-      "datum": "3 uur geleden",
+      "datum": "9 uur geleden",
       "regio": "Wereld",
       "urgentie": "laag",
       "bron": "NOS"
@@ -59,7 +104,7 @@
       "titel": "Brit krijgt levenslang voor jarenlang drogeren en laten verkrachten van echtgenote",
       "beschrijving": "De Brit Philip Young (50) is veroordeeld tot een levenslange gevangenisstraf. De rechter in Winchester legde hem die straf op, omdat hij zijn inmiddels ex-vrouw dertien jaar lang drogeerde, verkrachtte en door andere mannen liet misbruiken. Young filmde het seksueel misbruik en verspreidde de beelden op internet. De politie ontdekte zeker 487 foto's en video's die hij van zijn vrouw had gemaakt. D",
       "url": "https://nos.nl/l/2644929",
-      "datum": "4 uur geleden",
+      "datum": "9 uur geleden",
       "regio": "Wereld",
       "urgentie": "laag",
       "bron": "NOS"
@@ -68,7 +113,7 @@
       "titel": "Slachthuis in China verkocht varkensvlees van zieke dieren",
       "beschrijving": "Een slachthuis in China heeft vlees van zieke varkens geleverd voor consumptie. Tegen 60 verdachten zijn strafrechtelijke maatregelen genomen, van wie er vijftien zijn aangehouden. Het schandaal kwam aan het licht na onderzoek van de lokale Chinese nieuwssite The Paper. De handelaren gaven de zieke en stervende varkens oormerken met vervalste serienummers. Zo moest het lijken dat de dieren geschik",
       "url": "https://nos.nl/l/2644928",
-      "datum": "4 uur geleden",
+      "datum": "9 uur geleden",
       "regio": "China/Taiwan",
       "urgentie": "laag",
       "bron": "NOS"
@@ -77,7 +122,7 @@
       "titel": "Moeder en dochter (4) uit Syrië verblijven al weken in luchthaven van München",
       "beschrijving": "Een vrouw en haar kind uit Syrië verblijven al meer dan een maand in een opvangcentrum op de luchthaven van München omdat ze Duitsland niet in mogen. Zaterdag mislukte een poging om hen terug te sturen naar Syrië omdat de piloot weigerde hen aan boord te nemen. Het is niet bekend waarom de piloot weigerde. De Koerdisch-Syrische vrouw en haar 4-jarige dochter kwamen op 14 november zonder geldige re",
       "url": "https://nos.nl/l/2644920",
-      "datum": "5 uur geleden",
+      "datum": "10 uur geleden",
       "regio": "Midden-Oosten",
       "urgentie": "laag",
       "bron": "NOS"
@@ -86,112 +131,67 @@
       "titel": "Zestien nieuwe slachtoffers van fatbike-aanranding in Amsterdam melden zich bij politie",
       "beschrijving": "Nog eens zestien slachtoffers en een getuige hebben zich bij de politie in Amsterdam gemeld nadat eind vorige week een jongen van 17 en een man 18 jaar werden aangehouden op verdenking van een serie aanrandingen in Amsterdam-Oost. Eerder hadden al elf slachtoffers aangifte gedaan van aanranding in de Watergraafsmeer en omgeving. Van de nieuwe slachtoffers hebben er acht al aangifte gedaan, de ande",
       "url": "https://nos.nl/l/2644919",
-      "datum": "5 uur geleden",
+      "datum": "10 uur geleden",
       "regio": "Wereld",
       "urgentie": "laag",
       "bron": "NOS"
     },
     {
-      "titel": "Oud-premier van Servië opgepakt in corruptieonderzoek",
-      "beschrijving": "In Servië is oud-premier Milos Vucevic opgepakt op verdenking van corruptie. Ook acht anderen, onder wie ambtenaren, zijn gearresteerd. Vucevic was een van de grootste vertrouwelingen van oud-president Aleksandar Vucic. Vucevic was premier van mei 2024 tot en met januari 2025. Daarvoor was hij tien jaar burgemeester van Novi Sad, de tweede stad van het land. Hij wordt ervan verdacht gerommeld te h",
-      "url": "https://nos.nl/l/2644910",
-      "datum": "6 uur geleden",
-      "regio": "Wereld",
-      "urgentie": "laag",
-      "bron": "NOS"
-    },
-    {
-      "titel": "In Mali overstemt het gekletter van Russische en Turkse wapens het geluid van Europa",
-      "beschrijving": "Het reisadvies voor de Malinese hoofdstad Bamako ging van rood naar oranje. Toch is buiten Bamako een militair konvooi nodig om veilig het terrein te bereiken waar wapens worden getest en verkocht. Mali ligt in de Sahel, een regio die al jarenlang geteisterd wordt door jihadistisch geweld. De militaire machtshebbers, die na staatsgrepen in 2020 en 2021 aan de macht kwamen, beloofden korte metten t",
-      "url": "https://nos.nl/l/2644908",
-      "datum": "6 uur geleden",
-      "regio": "Europa",
-      "urgentie": "laag",
-      "bron": "NOS"
-    },
-    {
-      "titel": "Nederlandse drugsverdachte die 6 jaar op de vlucht was uitgeleverd door Emiraten",
-      "beschrijving": "De Verenigde Arabische Emiraten hebben afgelopen donderdag een Nederlandse man uitgeleverd die wordt verdacht van internationale drugssmokkel en witwassen. De man werd al lange tijd gezocht. De 43-jarige Amsterdammer wordt verdacht van de invoer van 545 kilo cocaïne uit Ecuador naar Nederland. Welke rol hij precies zou hebben gehad, is niet bekendgemaakt. De kustwacht onderschepte die partij drugs",
-      "url": "https://nos.nl/l/2644906",
-      "datum": "6 uur geleden",
-      "regio": "Wereld",
-      "urgentie": "laag",
-      "bron": "NOS"
-    },
-    {
-      "titel": "British court sentences man to life for raping ex-wife in Pelicot-like case",
-      "beschrijving": "Joanne Young chose to waive her anonymity, saying she hoped case would encourage other victims to come forward.",
-      "url": "https://www.aljazeera.com/news/2026/12/21/british-court-sentences-man-to-life-for-raping-ex-wife-in-pelicot-like-case?traffic_source=rss",
-      "datum": "33 min geleden",
-      "regio": "Wereld",
-      "urgentie": "laag",
-      "bron": "Al Jazeera"
-    },
-    {
-      "titel": "Will Benjamin Netanyahu be able to make a comeback?",
-      "beschrijving": "Israel’s former prime minister calls on supporters to demonstrate.",
-      "url": "https://www.aljazeera.com/video/inside-story/2026/12/21/will-benjamin-netanyahu-be-able-to-make-a-comeback?traffic_source=rss",
-      "datum": "2 uur geleden",
+      "titel": "Eisenkot leaves for first meeting with President Trump",
+      "beschrijving": "Israeli Prime Minister Gadi Eisenkot praised US President Donald Trump before departing for their first meeting.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/eisenkot-leaves-for-first-meeting-with-president-trump?traffic_source=rss",
+      "datum": "42 min geleden",
       "regio": "Gaza/Israël",
       "urgentie": "laag",
       "bron": "Al Jazeera"
     },
     {
-      "titel": "Trump says Iran given ‘hope certificate’ after Pentagon funding bill fails",
-      "beschrijving": "US president condemns Democrats for opposing $1.1tn annual Pentagon budget in push for limits on war with Iran.",
-      "url": "https://www.aljazeera.com/news/2026/12/21/trump-says-iran-given-hope-certificate-after-pentagon-funding-bill-fails?traffic_source=rss",
-      "datum": "3 uur geleden",
-      "regio": "Iran",
+      "titel": "Kabila-led rebels reportedly seize key DR Congo town near Uvira",
+      "beschrijving": "South Kivu authorities dispute the reported capture as renewed fighting sends civilians fleeing towards Burundi.",
+      "url": "https://www.aljazeera.com/news/2026/12/22/kabila-led-rebels-reportedly-seize-key-dr-congo-town-near-uvira?traffic_source=rss",
+      "datum": "50 min geleden",
+      "regio": "Afrika",
       "urgentie": "laag",
       "bron": "Al Jazeera"
     },
     {
-      "titel": "Russia accused of involvement in deadly Serbia factory blasts",
-      "beschrijving": "US intelligence reportedly links Russia’s military intelligence agency to deadly blasts in Serbia.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/russia-accused-of-involvement-in-deadly-serbia-factory-blasts?traffic_source=rss",
-      "datum": "4 uur geleden",
+      "titel": "Six-storey building collapses in Konya, Turkiye",
+      "beschrijving": "One person has been killed and six rescued alive after a six-storey apartment building collapsed in the central Turkye.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/six-storey-building-collapses-in-konya-turkiye?traffic_source=rss",
+      "datum": "1 uur geleden",
+      "regio": "Wereld",
+      "urgentie": "laag",
+      "bron": "Al Jazeera"
+    },
+    {
+      "titel": "Poland detains four suspected of Russia-linked arson plots",
+      "beschrijving": "Poland thwarts arson plot on a warehouse for Ukraine aid, catching suspects in a &#039;prepared ambush&#039;.",
+      "url": "https://www.aljazeera.com/news/2026/12/22/poland-detains-four-suspected-of-russia-linked-arson-plots?traffic_source=rss",
+      "datum": "1 uur geleden",
       "regio": "Oekraïne",
       "urgentie": "laag",
       "bron": "Al Jazeera"
     },
     {
-      "titel": "Ukrainians in 'tormented city' see life upended by Russian strikes",
-      "beschrijving": "Zaporizhzhia is closer to the front line than any other major Ukrainian city, and has recently seen a sharp increase in deadly attacks.",
-      "url": "https://www.bbc.co.uk/news/articles/cqrkkm5v2038o?at_medium=RSS&at_campaign=rss",
-      "datum": "2 uur geleden",
-      "regio": "Oekraïne",
-      "urgentie": "laag",
-      "bron": "BBC World"
-    },
-    {
-      "titel": "China vows measures against US laws to restrict AI chip exports",
-      "beschrijving": "It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China.",
-      "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
-      "datum": "5 uur geleden",
+      "titel": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+      "beschrijving": "Lawmakers have been increasingly concerned in recent weeks about the US maintaining its edge over China in the battle for chip technology.",
+      "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+      "datum": "1 uur geleden",
       "regio": "China/Taiwan",
-      "urgentie": "laag",
-      "bron": "BBC World"
-    },
-    {
-      "titel": "European investigators to help Serbia establish cause of deadly explosion",
-      "beschrijving": "A team from Eurojust will help local prosecutors compare suspected sabotage and drone attacks from elsewhere in Europe.",
-      "url": "https://www.bbc.co.uk/news/articles/cvrllr2w18n0o?at_medium=RSS&at_campaign=rss",
-      "datum": "8 uur geleden",
-      "regio": "Europa",
       "urgentie": "laag",
       "bron": "BBC World"
     }
   ],
   "ticker": [
-    "Four people killed in drone attack on Iraq highway",
-    "Spain’s traffic authority hit by cyberattack, services disrupted",
+    "Vier doden bij droneaanval op auto in Irak, Iran raakt luchtbasis in Koeweit",
+    "Sirens sound as Kuwait comes under Iranian attack",
+    "Iran war live: IRGC claims Kuwait attack; 3 Iranians killed in Iraq strike",
+    "North Korea adopts new measures to strengthen nuclear arsenal",
     "Two polar bears killed in Iceland after rare sighting in country",
+    "Who is Saddam Haftar, eastern Libya’s new military commander?",
+    "Amerikaanse 'momfluencer' die haar kinderen mishandelde, komt voorlopig niet vrij",
+    "Drie vastgestelde besmettingen met MERS-virus in China 'vragen om alertheid'",
     "'Koning' van de Egyptische muziek Mohamed Mounir (72) overleden",
-    "Premier Groenland vreesde net als Maduro door VS te worden ontvoerd",
-    "Jongetje geboren op vlucht van Guadeloupe naar Parijs, baby krijgt vliegreizen cadeau",
-    "Brit krijgt levenslang voor jarenlang drogeren en laten verkrachten van echtgenote",
-    "Slachthuis in China verkocht varkensvlees van zieke dieren",
-    "Moeder en dochter (4) uit Syrië verblijven al weken in luchthaven van München",
-    "Zestien nieuwe slachtoffers van fatbike-aanranding in Amsterdam melden zich bij politie"
+    "Premier Groenland vreesde net als Maduro door VS te worden ontvoerd"
   ]
 }
