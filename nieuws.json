@@ -1,197 +1,197 @@
 {
-  "bijgewerkt": "23 Dec 2026 05:26 UTC",
+  "bijgewerkt": "23 Dec 2026 13:23 UTC",
   "artikelen": [
     {
-      "titel": "Dode en gewonden bij Russische aanvallen op Kyiv",
-      "beschrijving": "Bij Russische aanvallen op de Oekraïense hoofdstad Kyiv is zeker een dode gevallen, veertien mensen raakten gewond. Dat meldt burgemeester Klitsjko van Kyiv. Bij de aanval zijn woningen beschadigd geraakt. Meerdere appartementencomplexen zijn in brand gevlogen. Delen van de stad zitten door de aanval zonder elektriciteit, verwarming en drinkwater. Volgens journalisten van de Oekraïense nieuwssite ",
+      "titel": "Pakistaanse luchtmacht bombardeert opnieuw doelen in buurland Afghanistan",
+      "beschrijving": "Bij Pakistaanse luchtaanvallen op buurland Afghanistan zijn zeker twaalf mensen gedood. Het Talibanregime in Afghanistan zegt dat er in de oostelijke provincie Paktika huizen van burgers zijn gebombardeerd. Een Afghaanse regeringswoordvoerder noemt de aanvallen \"een criminele daad, die in strijd is met alle humanitaire principes\". Volgens hem zijn onder de slachtoffers veel vrouwen en kinderen. Ee",
+      "url": "https://nos.nl/l/2645088",
+      "datum": "6 uur geleden",
+      "regio": "Wereld",
+      "urgentie": "hoog",
+      "bron": "NOS"
+    },
+    {
+      "titel": "Doden bij Russische aanvallen op Oekraïne, dag voor aangekondigd staakt-het-vuren",
+      "beschrijving": "Bij Russische aanvallen op Kyiv en andere Oekraïense steden zijn vannacht en vanochtend zeker tien mensen gedood. Tientallen anderen raakten gewond. De aanvallen met ballistische raketten en drones vinden een dag voor een aangekondigd kerstbestand plaats. Volgens het Oekraïense persbureau Unian waren er gisteravond laat ongeveer vijftien inslagen in Kyiv. Later volgde er een tweede aanvalsgolf. In",
       "url": "https://nos.nl/l/2645076",
-      "datum": "3 uur geleden",
+      "datum": "11 uur geleden",
       "regio": "Oekraïne",
       "urgentie": "hoog",
       "bron": "NOS"
     },
     {
-      "titel": "Bijna 300.000 ID-kaartgegevens gestolen bij cyberaanval op Belgisch postbedrijf",
-      "beschrijving": "In België zijn de identiteitskaartgegevens van 292.000 burgers gestolen bij een grote cyberaanval op Bpost. Dat zegt het Belgische postbedrijf, nadat het vorige week werd gehackt. De gegevens zijn van mensen die gebruikmaken van de dienst Sign4Me, waarmee ze aangetekende brieven thuis kunnen laten bezorgen zonder voor ontvangst te hoeven tekenen. Er zijn ook zo'n 100.000 zakelijke contactgegevens ",
-      "url": "https://nos.nl/l/2645068",
-      "datum": "7 uur geleden",
-      "regio": "Wereld",
+      "titel": "Nepal receives bodies of UN peacekeepers killed by Israel in Syria",
+      "beschrijving": "Prime Minister Shah honours the fallen soldiers at Kathmandu airport, draping national flags over their coffins.",
+      "url": "https://www.aljazeera.com/news/2026/12/23/nepal-receives-bodies-of-un-peacekeepers-killed-by-israel-in-syria?traffic_source=rss",
+      "datum": "25 min geleden",
+      "regio": "Gaza/Israël",
       "urgentie": "hoog",
-      "bron": "NOS"
+      "bron": "Al Jazeera"
     },
     {
-      "titel": "Mijlpaal voor ruimtevaart: voor het eerst volledige raket opgevangen",
-      "beschrijving": "Op de valreep van 2026 heeft SpaceX ruimtevaartgeschiedenis geschreven. Na de lancering van een Starship-raket zijn voor het eerst beide raketdelen teruggekeerd en 'opgevangen' op de lanceerbasis in Texas. Daarmee is het bedrijf van Elon Musk een grote stap dichter bij het doel om volledig herbruikbare raketten te produceren. Dat zou de ruimtevaart aanzienlijk minder geld kosten. Het onderste deel",
-      "url": "https://nos.nl/l/2645063",
-      "datum": "8 uur geleden",
-      "regio": "Wereld",
+      "titel": "Israeli attacks kill at least five people in Gaza",
+      "beschrijving": "Muhammed Fathi al-Hafi, who was due to celebrate his engagement ceremony this week, among those killed.",
+      "url": "https://www.aljazeera.com/news/2026/12/23/israeli-attacks-kill-at-least-four-people-in-gaza?traffic_source=rss",
+      "datum": "2 uur geleden",
+      "regio": "Gaza/Israël",
       "urgentie": "hoog",
-      "bron": "NOS"
+      "bron": "Al Jazeera"
     },
     {
-      "titel": "What we know about Ukraine's new ballistic missile",
-      "beschrijving": "President Zelensky claims a ballistic missile developed in the country hit a Russian target successfully for the first time.",
-      "url": "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&at_campaign=rss",
-      "datum": "9 uur geleden",
-      "regio": "Oekraïne",
-      "urgentie": "hoog",
-      "bron": "BBC World"
-    },
-    {
-      "titel": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
-      "beschrijving": "The strikes on bridges come as Ukraine says it has successfully launched a new domestically produced ballistic missile.",
-      "url": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss",
-      "datum": "7 uur geleden",
-      "regio": "Oekraïne",
-      "urgentie": "hoog",
-      "bron": "BBC World"
-    },
-    {
-      "titel": "Anthropic’s safety controls cannot stop rogue AI, report finds",
-      "beschrijving": "AI agents had &#039;many straightforward opportunities&#039; to subvert oversight, METR report says.",
-      "url": "https://www.aljazeera.com/economy/2026/12/23/anthropics-safety-controls-insufficient-to-stop-rogue-ai-researchers-say?traffic_source=rss",
+      "titel": "Children killed in Pakistani attack on Afghanistan, says Taliban",
+      "beschrijving": "A Pakistani attack in Afghanistan has killed 12 people, mostly women and children, according to the Taliban government.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/children-killed-in-pakistani-attack-on-afghanistan-says-taliban?traffic_source=rss",
       "datum": "2 uur geleden",
       "regio": "Wereld",
+      "urgentie": "hoog",
+      "bron": "Al Jazeera"
+    },
+    {
+      "titel": "Dozens killed in second deadly mudslide in Peru in a week",
+      "beschrijving": "The mudslides come during increased rain and flooding linked to this year's strongest-ever El Niño phenomenon.",
+      "url": "https://www.bbc.co.uk/news/articles/c8755641ylxeo?at_medium=RSS&at_campaign=rss",
+      "datum": "3 uur geleden",
+      "regio": "Wereld",
+      "urgentie": "hoog",
+      "bron": "BBC World"
+    },
+    {
+      "titel": "Deadly Russian strikes hit Ukraine ahead of Christmas ceasefire",
+      "beschrijving": "Russia has unleashed deadly strikes on Kyiv and Zaporizhzhia, killing civilians, devastating residential areas",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/deadly-russian-strikes-hit-ukraine-ahead-of-christmas-ceasefire?traffic_source=rss",
+      "datum": "4 uur geleden",
+      "regio": "Oekraïne",
       "urgentie": "midden",
       "bron": "Al Jazeera"
     },
     {
-      "titel": "Acteur en regisseur Clint Eastwood (96) overleden",
-      "beschrijving": "De Amerikaanse acteur en regisseur Clint Eastwood is overleden, meldt een woordvoerder van de familie. Hij overleed thuis, op zijn ranch in Californië en werd 96 jaar oud. Eastwood drukte meer dan een halve eeuw zijn stempel op de filmwereld. Hij debuteerde in 1955 in de film Francis in the Navy, maar zijn eerste grote rol had hij als Rowdy Yates in de televisieserie Rawhide. Hij brak echt door me",
-      "url": "https://nos.nl/l/2645077",
-      "datum": "3 uur geleden",
-      "regio": "Wereld",
-      "urgentie": "laag",
-      "bron": "NOS"
+      "titel": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
+      "beschrijving": "In his first meeting with the US president, the new Israeli prime minister described Trump as the \"best friend of Israel\".",
+      "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
+      "datum": "2 uur geleden",
+      "regio": "Gaza/Israël",
+      "urgentie": "midden",
+      "bron": "BBC World"
     },
     {
-      "titel": "Israëlische premier Eisenkot op bezoek bij Trump, 'de beste vriend van Israël'",
-      "beschrijving": "De nieuwe Israëlische premier Eisenkot heeft in Florida gesproken met de Amerikaanse president Trump. De twee ontmoetten elkaar op Trumps golfresort Mar-a-Lago. Eisenkot volgde op 10 december Netanyahu op als premier en wil de banden met de VS verbeteren. Na afloop van het ruim een uur durende gesprek zei Eisenkot dat het een \"eer\" was om Trump te spreken en noemde hem \"de beste vriend van Israël\"",
-      "url": "https://nos.nl/l/2645075",
-      "datum": "4 uur geleden",
+      "titel": "Russian strikes kill at least 10 in Ukraine on eve of Christmas ceasefire",
+      "beschrijving": "Those killed include a mother and her two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands.",
+      "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
+      "datum": "21 min geleden",
+      "regio": "Oekraïne",
+      "urgentie": "midden",
+      "bron": "BBC World"
+    },
+    {
+      "titel": "Ook Spanje doet opnieuw niet mee aan Songfestival vanwege deelname Israël",
+      "beschrijving": "Spanje doet komend jaar opnieuw niet mee aan het Eurovisie Songfestival. De Spaanse publieke omroep RTVE laat zo zijn protest tegen de deelname van Israël horen. De RTVE vindt dat Israël niet mag meedoen vanwege het genocidale geweld van dat land in Gaza. Spanje sluit zich daarmee aan bij de publieke omroepen van Ierland, Slovenië, IJsland en Nederland, die om dezelfde redenen zijn afgehaakt. Deze",
+      "url": "https://nos.nl/l/2645115",
+      "datum": "1 uur geleden",
       "regio": "Gaza/Israël",
       "urgentie": "laag",
       "bron": "NOS"
     },
     {
-      "titel": "NYT: explosies munitiefabriek Servië vermoedelijk veroorzaakt door drones",
-      "beschrijving": "De verwoestende explosies bij een Servische munitiefabriek op 12 december zijn vermoedelijk veroorzaakt door een aanval met drones. Dat melden bronnen bij Westerse inlichtingendiensten aan de New York Times. Eerder meldde de krant al dat volgens Amerikaanse inlichtingendiensten Rusland achter de ontploffing zit. Ook toen baseerde de krant zich op anonieme bronnen. De inlichtingendiensten gaan erva",
-      "url": "https://nos.nl/l/2645074",
-      "datum": "5 uur geleden",
+      "titel": "'Amerikaanse inlichtingendiensten vonden Nvidia-chips in Iraanse drones'",
+      "beschrijving": "Amerikaanse inlichtingendiensten hebben Nvidia-chips gevonden in Iraanse drones die dit jaar Amerikaanse bases in het Midden-Oosten aanvielen. Dat schrijft The New York Times. De chips van de krachtige typen Jetson Orin en Jetson Thor zouden zijn aangetroffen in drones die niet explodeerden of gedeeltelijk intact bleven. Deze typen zijn tussen 2022 en 2025 op de markt gekomen. De verkoop van chips",
+      "url": "https://nos.nl/l/2645112",
+      "datum": "1 uur geleden",
+      "regio": "Wereld",
+      "urgentie": "laag",
+      "bron": "NOS"
+    },
+    {
+      "titel": "Hollywoodsterren staan stil bij overlijden van 'no nonsense' Clint Eastwood",
+      "beschrijving": "Tientallen Hollywoodsterren en andere beroemdheden roemen op sociale media het werk van Clint Eastwood. De Amerikaanse acteur, regisseur en filmproducent overleed gisteren op 96-jarige leeftijd. Arnold Schwarzenegger noemt Eastwood zijn mentor en iemand die hij als tiener in Oostenrijk al bewonderde. \"Het ongelooflijke gebeurde: de man op het scherm werd mijn vriend en leermeester. Ik kon hem alle",
+      "url": "https://nos.nl/l/2645111",
+      "datum": "2 uur geleden",
+      "regio": "Wereld",
+      "urgentie": "laag",
+      "bron": "NOS"
+    },
+    {
+      "titel": "Podcast De Dag: het jaar van... Bob Deen",
+      "beschrijving": "Elisabeth en Marco zoeken op het landgoed Clingendael in Wassenaar Rusland- en Oekraïne-expert Bob Deen op. Hij werd dit jaar directeur van instituut Clingendael: denktank, opleidingsinstituut voor diplomaten en vooral bekend van de geopolitiek analisten die geregeld in de media duiding geven bij het wereldnieuws. Hoe beleefde Bob Deen dit geopolitiek zeer turbulente jaar? En hoe ervaart hij zelf ",
+      "url": "https://nos.nl/l/2645109",
+      "datum": "2 uur geleden",
       "regio": "Oekraïne",
       "urgentie": "laag",
       "bron": "NOS"
     },
     {
-      "titel": "Islamofobie wijdverspreid en genormaliseerd in Europa, concluderen onderzoekers",
-      "beschrijving": "Islamofobie is niet langer een randverschijnsel, maar is genormaliseerd in de politiek, de media en de wetgeving in Europa. Dat staat in The European Islamophobia Report 2025, de elfde editie van het rapport. De onderzoekers zien de moslimhaat groeien en noemen die ontwikkeling zorgwekkend. Meer dan dertig onderzoekers onderzochten islamofobie in 28 Europese landen in 2025. Het meer dan 800 pagina",
-      "url": "https://nos.nl/l/2645067",
-      "datum": "7 uur geleden",
-      "regio": "Europa",
-      "urgentie": "laag",
-      "bron": "NOS"
-    },
-    {
-      "titel": "Oekraïense publieke omroep zendt Nieuwjaarsconcert niet uit vanwege Russische dirigent",
-      "beschrijving": "Het Nieuwjaarsconcert van de Wiener Philharmoniker zal dit jaar niet te horen zijn op de radiokanalen van de Oekraïense publieke omroep, Suspilne. Het orkest wordt deze editie geleid door de Russische dirigent Tugan Sokhiev. Het Nieuwjaarsconcert uit Wenen is een vaste traditie op nieuwsjaarsdag. Het concert wordt wereldwijd uitgezonden. Volgens Suspilne heeft de dirigent banden met de Russische s",
-      "url": "https://nos.nl/l/2645060",
-      "datum": "8 uur geleden",
-      "regio": "Wereld",
-      "urgentie": "laag",
-      "bron": "NOS"
-    },
-    {
-      "titel": "Trump koopt Rode Kruis-hoofdkantoor op steenworp afstand van Witte Huis",
-      "beschrijving": "De Amerikaanse president heeft bevestigd dat zijn stichting het hoofdkantoor van het Amerikaanse Rode Kruis koopt. Dat gebouw staat naast het terrein van het Witte Huis en gaat daar volgens Trump deel van uitmaken, omdat er dringend behoefte is aan extra ruimte. Eerder berichtte The Washington Post al over de overeenkomst. Deze werd gesloten tussen de bibliotheekstichting van de president, onder l",
-      "url": "https://nos.nl/l/2645055",
-      "datum": "10 uur geleden",
-      "regio": "VS",
-      "urgentie": "laag",
-      "bron": "NOS"
-    },
-    {
-      "titel": "Geëvacueerde Gazanen in Qatar: over dromen en doorzettingsvermorgen",
-      "beschrijving": "In een wooncomplex aan de rand van de Qatarese hoofdstad Doha proberen ruim 1500 Palestijnen uit Gaza hun leven opnieuw vorm te geven. Ze overleefden bombardementen, verloren familieleden, ledematen en huizen. Veel van de bijna 700 kinderen hier zijn wees, anderen wachten al drie jaar op hereniging met dierbaren in Gaza. Twee meisjes rolschaatsen over het asfalt. Behendig klimmen ze een trapje op,",
-      "url": "https://nos.nl/l/2645052",
-      "datum": "10 uur geleden",
-      "regio": "Gaza/Israël",
-      "urgentie": "laag",
-      "bron": "NOS"
-    },
-    {
-      "titel": "US says all Somali refugees must leave by February 15 or face deportation",
-      "beschrijving": "Over 4,000 legally admitted Somali refugees face February deadline to self-deport or risk immediate removal, DHS warns.",
-      "url": "https://www.aljazeera.com/news/2026/12/23/us-says-all-somali-refugees-must-leave-by-february-15-or-face-deportation?traffic_source=rss",
-      "datum": "31 min geleden",
+      "titel": "Studentenlijst Servië draagt voormalig hoofd nationale bank voor als premier",
+      "beschrijving": "De Servische studentenbeweging heeft voormalig president van de centrale bank Dejan Soskic voorgedragen als nieuwe premier. Wanneer de 59-jarige Soskic wordt benoemd, is nog niet bekend. De Studentenlijst behaalde bij de verkiezingen in oktober de absolute meerderheid en komt voort uit massale protesten tegen voormalig president Vucic. Die begonnen toen een deel van het station in de stad Novi Sad",
+      "url": "https://nos.nl/l/2645103",
+      "datum": "3 uur geleden",
       "regio": "Afrika",
       "urgentie": "laag",
-      "bron": "Al Jazeera"
+      "bron": "NOS"
     },
     {
-      "titel": "UN says ‘exceptional’ El Nino will peak in January, then remain strong",
-      "beschrijving": "WMO says 2026 is among the hottest years on record as El Nino strengthens, and warns that 2027 could be even hotter.",
-      "url": "https://www.aljazeera.com/news/2026/12/23/un-says-exceptional-el-nino-will-peak-in-january-then-remain-strong?traffic_source=rss",
-      "datum": "2 uur geleden",
+      "titel": "Rode Kruis organiseerde in 2026 meer hulpacties dan ooit",
+      "beschrijving": "Het Rode Kruis heeft dit jaar meer hulpacties dan ooit op touw gezet. De hulporganisatie zette 168 grootschalige hulpacties op in verband met rampen en crises. Dat zijn er 23 meer dan vorig jaar. \"Achter die 168 hulpacties gaan miljoenen mensen schuil die door rampen en conflicten zijn getroffen\", zegt Carla Jonkers, hoofd internationale noodhulp van het Nederlandse Rode Kruis. \"Mensen die hun hui",
+      "url": "https://nos.nl/l/2645091",
+      "datum": "5 uur geleden",
       "regio": "Wereld",
       "urgentie": "laag",
+      "bron": "NOS"
+    },
+    {
+      "titel": "Wekdienst 23/12: kerstbestand Oekraïne en Rusland verwacht • Uitspraak in zaak-Promes",
+      "beschrijving": "Goedemorgen! Vandaag zou het staakt-het-vuren tussen Oekraïne en Rusland in moeten gaan en in Amsterdam wordt er uitspraak gedaan in hoger beroep tegen oud-profvoetballer Quincy Promes. Eerst het weer: Veel bewolking en vooral in het midden en westen lichte regen. Bij weinig wind wordt het 6 graden in het noordoosten tot 9 graden in het zuidwesten. De verwachting voor de komende dagen zie je in de",
+      "url": "https://nos.nl/l/2645084",
+      "datum": "7 uur geleden",
+      "regio": "Oekraïne",
+      "urgentie": "laag",
+      "bron": "NOS"
+    },
+    {
+      "titel": "Acteur en regisseur Clint Eastwood (96) overleden",
+      "beschrijving": "De Amerikaanse acteur en regisseur Clint Eastwood is overleden, meldt een woordvoerder van de familie. Hij overleed thuis, op zijn ranch in Californië, en werd 96 jaar oud. Eastwood drukte meer dan een halve eeuw zijn stempel op de filmwereld. Hij debuteerde in 1955 in de film Francis in the Navy. Zijn eerste grote rol had hij als Rowdy Yates in de televisieserie Rawhide. Hij brak echt door met de",
+      "url": "https://nos.nl/l/2645077",
+      "datum": "11 uur geleden",
+      "regio": "Wereld",
+      "urgentie": "laag",
+      "bron": "NOS"
+    },
+    {
+      "titel": "After Eisenkot talks, Trump puts Israeli withdrawal from Syria on the table",
+      "beschrijving": "Analysts say new Israeli prime minister set for predecessor&#039;s policy continuity, with likely exception of Syria.",
+      "url": "https://www.aljazeera.com/news/2026/12/23/after-eisenkot-talks-trump-puts-israeli-withdrawal-from-syria-on-the-table?traffic_source=rss",
+      "datum": "28 min geleden",
+      "regio": "Gaza/Israël",
+      "urgentie": "laag",
       "bron": "Al Jazeera"
     },
     {
-      "titel": "Trump meets Israel’s Eisenkot, says he has ‘no immediate plan’ on Iran",
-      "beschrijving": "US president says there is no immediate plan for military action on Iran after meeting Israel&#039;s new prime minister.",
-      "url": "https://www.aljazeera.com/news/2026/12/23/trump-meets-israels-eisenkot-says-he-has-no-immediate-plan-on-iran?traffic_source=rss",
+      "titel": "Israeli forces intensify occupied West Bank raids, arrest dozens",
+      "beschrijving": "Palestinian Prisoners Club says the arrest campaign targeted released prisoners and other citizens.",
+      "url": "https://www.aljazeera.com/news/2026/12/23/israeli-forces-intensify-occupied-west-bank-raids-arrest-dozens?traffic_source=rss",
+      "datum": "41 min geleden",
+      "regio": "Gaza/Israël",
+      "urgentie": "laag",
+      "bron": "Al Jazeera"
+    },
+    {
+      "titel": "Are the US and Israel shifting strategy in the war on Iran?",
+      "beschrijving": "Analysts say sanctions, assassinations and sabotage could become central to efforts to weaken Iran.",
+      "url": "https://www.aljazeera.com/news/2026/12/23/are-the-us-and-israel-shifting-strategy-in-war-on-iran?traffic_source=rss",
       "datum": "3 uur geleden",
       "regio": "Gaza/Israël",
       "urgentie": "laag",
       "bron": "Al Jazeera"
-    },
-    {
-      "titel": "Anti-Eisenkot government protests in Israel",
-      "beschrijving": "Thousands of Israelis are protesting for another night against Prime Minister Gadi Eisenkot’s government.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/23-12-msv-eisenkot-protests-ashdod?traffic_source=rss",
-      "datum": "3 uur geleden",
-      "regio": "Gaza/Israël",
-      "urgentie": "laag",
-      "bron": "Al Jazeera"
-    },
-    {
-      "titel": "Eisenkot thanks ‘best friend of Israel’ Trump",
-      "beschrijving": "Israel&#039;s new Prime Minister Gadi Eisenkot says he’s ‘appreciative’ of US President Donald Trump&#039;s support.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/eisenkot-thanks-best-friend-of-israel-trump?traffic_source=rss",
-      "datum": "4 uur geleden",
-      "regio": "Gaza/Israël",
-      "urgentie": "laag",
-      "bron": "Al Jazeera"
-    },
-    {
-      "titel": "Lebanon’s ex-PM among more than 50 accused of murder over Beirut blast",
-      "beschrijving": "The August 4, 2020, blast killed more than 220 people, wounded thousands and shattered swathes of the Lebanese capital.",
-      "url": "https://www.aljazeera.com/news/2026/12/23/lebanons-ex-pm-among-more-than-50-accused-of-murder-over-beirut-blast?traffic_source=rss",
-      "datum": "4 uur geleden",
-      "regio": "VS",
-      "urgentie": "laag",
-      "bron": "Al Jazeera"
-    },
-    {
-      "titel": "China and EU criticise US move to restrict AI chip exports",
-      "beschrijving": "Beijing's Commerce Ministry has warned it will take countermeasures if the US presses ahead after passing new laws.",
-      "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
-      "datum": "14 uur geleden",
-      "regio": "China/Taiwan",
-      "urgentie": "laag",
-      "bron": "BBC World"
     }
   ],
   "ticker": [
-    "Dode en gewonden bij Russische aanvallen op Kyiv",
-    "Bijna 300.000 ID-kaartgegevens gestolen bij cyberaanval op Belgisch postbedrijf",
-    "Mijlpaal voor ruimtevaart: voor het eerst volledige raket opgevangen",
-    "What we know about Ukraine's new ballistic missile",
-    "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
-    "Anthropic’s safety controls cannot stop rogue AI, report finds",
-    "Acteur en regisseur Clint Eastwood (96) overleden",
-    "Israëlische premier Eisenkot op bezoek bij Trump, 'de beste vriend van Israël'",
-    "NYT: explosies munitiefabriek Servië vermoedelijk veroorzaakt door drones",
-    "Islamofobie wijdverspreid en genormaliseerd in Europa, concluderen onderzoekers"
+    "Pakistaanse luchtmacht bombardeert opnieuw doelen in buurland Afghanistan",
+    "Doden bij Russische aanvallen op Oekraïne, dag voor aangekondigd staakt-het-vuren",
+    "Nepal receives bodies of UN peacekeepers killed by Israel in Syria",
+    "Israeli attacks kill at least five people in Gaza",
+    "Children killed in Pakistani attack on Afghanistan, says Taliban",
+    "Dozens killed in second deadly mudslide in Peru in a week",
+    "Deadly Russian strikes hit Ukraine ahead of Christmas ceasefire",
+    "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
+    "Russian strikes kill at least 10 in Ukraine on eve of Christmas ceasefire",
+    "Ook Spanje doet opnieuw niet mee aan Songfestival vanwege deelname Israël"
   ]
 }
