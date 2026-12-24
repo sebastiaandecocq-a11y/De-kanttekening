@@ -1,47 +1,110 @@
 {
-  "bijgewerkt": "24 Dec 2026 15:31 UTC",
+  "bijgewerkt": "24 Dec 2026 21:09 UTC",
   "artikelen": [
     {
       "titel": "Zeker 27 doden bij zelfmoordaanslag Pakistan, door niemand opgeëist",
       "beschrijving": "Bij een zelfmoordaanslag in het noordwesten van Pakistan zijn zeker 27 mensen om het leven gekomen. De slachtoffers waren bezoekers van een uitvaart in de plaats Qambar Khel in de provincie Pakhtunkhwa, aan de grens met Afghanistan. Zeker twintig mensen raakten gewond. Van sommigen is de toestand kritiek. Het ministerie van Informatie van de provincie verwacht dat het dodental nog oploopt. Artsen ",
       "url": "https://nos.nl/l/2645220",
-      "datum": "4 uur geleden",
+      "datum": "10 uur geleden",
       "regio": "Wereld",
       "urgentie": "hoog",
       "bron": "NOS"
     },
     {
-      "titel": "Grote aanvallen blijven uit, kerstbestand Rusland-Oekraïne lijkt het te houden",
-      "beschrijving": "De eerste uren van het kerstbestand tussen Rusland en Oekraïne zijn voor zover bekend zonder grote aanvallen op elkaar verlopen. Het bestand lijkt daarom vooralsnog stand te houden. President Zelensky zei aan het begin van de middag dat er sinds het begin van de dag geen Russische raketaanvallen, bombardementen door gevechtsvliegtuigen of massale droneaanvallen zijn geweest. \"Helaas worden er echt",
-      "url": "https://nos.nl/l/2645205",
-      "datum": "8 uur geleden",
+      "titel": "Three killed, several injured in Damascus taxi explosion",
+      "beschrijving": "At least three people were killed and seven others injured when a taxi exploded near a security checkpoint.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/three-killed-several-injured-in-damascus-taxi-explosion?traffic_source=rss",
+      "datum": "1 uur geleden",
+      "regio": "Wereld",
+      "urgentie": "hoog",
+      "bron": "Al Jazeera"
+    },
+    {
+      "titel": "At least 19 people killed in suicide bombing at Pakistan funeral",
+      "beschrijving": "Local media reports suggest the death toll from the explosion in the Khyber Pakhtunkhwa province may rise further.",
+      "url": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&at_campaign=rss",
+      "datum": "5 uur geleden",
+      "regio": "Wereld",
+      "urgentie": "hoog",
+      "bron": "BBC World"
+    },
+    {
+      "titel": "Could temporary ceasefires lead to lasting peace in Ukraine?",
+      "beschrijving": "Zelenskyy and EU call for short pauses to become long-term peace.",
+      "url": "https://www.aljazeera.com/video/inside-story/2026/12/24/could-temporary-ceasefires-lead-to-lasting-peace-in-ukraine?traffic_source=rss",
+      "datum": "49 min geleden",
       "regio": "Oekraïne",
-      "urgentie": "hoog",
-      "bron": "NOS"
+      "urgentie": "midden",
+      "bron": "Al Jazeera"
     },
     {
-      "titel": "Two killed, several injured in car explosion in Syria’s Damascus",
-      "beschrijving": "Syria&#039;s Internal Security Forces say blast took place &#039;in a taxi&#039; in the Mezzeh district.",
-      "url": "https://www.aljazeera.com/news/2026/12/24/several-injured-in-car-explosion-in-the-syrias-damascus?traffic_source=rss",
-      "datum": "30 min geleden",
+      "titel": "Ethiopia’s Abiy warns Sudan’s paramilitary RSF to stay away from border",
+      "beschrijving": "Sudan’s army says drones have attacked from Ethiopian territory, stoking fears of a wider regional conflict.",
+      "url": "https://www.aljazeera.com/news/2026/12/24/ethiopias-abiy-warns-sudans-paramilitary-rsf-to-stay-away-from-border?traffic_source=rss",
+      "datum": "3 uur geleden",
       "regio": "Wereld",
-      "urgentie": "hoog",
+      "urgentie": "midden",
       "bron": "Al Jazeera"
     },
     {
       "titel": "Prominent Zimbabwean anti-sanctions activist shot dead in South Africa",
       "beschrijving": "The 40-year-old campaigned against sanctions though he was more critical of Zimbabwe's president of late.",
       "url": "https://www.bbc.co.uk/news/articles/cw0779pndgngo?at_medium=RSS&at_campaign=rss",
-      "datum": "2 uur geleden",
+      "datum": "8 uur geleden",
       "regio": "Wereld",
       "urgentie": "midden",
       "bron": "BBC World"
     },
     {
+      "titel": "115 mensen omgekomen bij overstromingen in Congo",
+      "beschrijving": "In de Congolese hoofdstad Kinshasa zijn de afgelopen week zeker 115 mensen omgekomen door overstromingen. Dat meldt persbureau Reuters op basis van een verklaring van het ministerie van Volksgezondheid. De overstromingen werden veroorzaakt door hevige regenval. \"De voornaamste oorzaken zijn instortende muren, aardverschuivingen en buiten hun oevers tredende rivieren\", zegt de gouverneur van Kinsha",
+      "url": "https://nos.nl/l/2645278",
+      "datum": "1 uur geleden",
+      "regio": "Afrika",
+      "urgentie": "laag",
+      "bron": "NOS"
+    },
+    {
+      "titel": "Zes doden door blikseminslag tijdens voetbalwedstrijd in Zuid-Afrika",
+      "beschrijving": "In Zuid-Afrika zijn zes doden gevallen door een blikseminslag tijdens een voetbalwedstrijd op een amateurtoernooi. Zeker tien mensen raakten gewond bij het sportevenement in Raphahlelo, een dorp in het uiterste noordoosten van het land. De autoriteiten melden dat in een verklaring. Meerdere amateurvoetballers werden dodelijk getroffen door bliksem. Er is niet bekendgemaakt of de wedstrijd op het m",
+      "url": "https://nos.nl/l/2645276",
+      "datum": "1 uur geleden",
+      "regio": "Wereld",
+      "urgentie": "laag",
+      "bron": "NOS"
+    },
+    {
+      "titel": "Met een politieke campagne wil China de Ryukyu-eilanden wegtrekken bij Japan",
+      "beschrijving": "Nu de relatie met Japan verslechtert, wordt in China steeds openlijker de vraag gesteld of de Ryukyu-eilanden wel bij Japan horen. Sommigen pleiten voor onafhankelijkheid van de strategisch gelegen eilandengroep in de Oost-Chinese Zee. Met tienduizenden Amerikaanse soldaten op hun eilanden en China aan de overkant voelen de bewoners zich klemgezet tussen de grootmachten. Kilometerslange hekken met",
+      "url": "https://nos.nl/l/2645274",
+      "datum": "1 uur geleden",
+      "regio": "China/Taiwan",
+      "urgentie": "laag",
+      "bron": "NOS"
+    },
+    {
+      "titel": "AfD stelt stafchef van Justitie aan die linkse demonstrant bewust aanreed",
+      "beschrijving": "In Duitsland kan de AfD rekenen op kritiek na de aanstelling van de nieuwe stafchef voor het ministerie van Justitie van Saksen-Anhalt. De man in kwestie, Felix Cassel, werd in 2024 veroordeeld tot zeven maanden voorwaardelijke gevangenisstraf. Vijf jaar eerder, in 2019, reed Cassel na een AfD-bijeenkomst in Keulen een linkse tegendemonstrant aan. Volgens de rechtbank reed Cassel recht op hem af \"",
+      "url": "https://nos.nl/l/2645269",
+      "datum": "2 uur geleden",
+      "regio": "Wereld",
+      "urgentie": "laag",
+      "bron": "NOS"
+    },
+    {
+      "titel": "Astronauten 'aan de wandel' om kapotte pomp van ruimtestation ISS te repareren",
+      "beschrijving": "Zo'n 400 kilometer boven de aarde zijn twee astronauten bezig met een reparatieklus aan de buitenkant van het internationale ruimtestation ISS. Er is een pompmodule kapot en die moet worden hersteld om de temperatuur aan boord stabiel te houden. Normaal gesproken wordt een ruimtewandeling, oftewel een spacewalk, weken of zelfs maanden van tevoren ingepland en voorbereid. Er is nu echter sprake van",
+      "url": "https://nos.nl/l/2645259",
+      "datum": "4 uur geleden",
+      "regio": "Wereld",
+      "urgentie": "laag",
+      "bron": "NOS"
+    },
+    {
       "titel": "Koning Filip gebruikt kersttoespraak voor uithaal naar ruziënde Belgische politici",
       "beschrijving": "De Belgische koning Filip heeft in zijn kersttoespraak harde woorden gesproken over de politieke situatie in zijn land. Er is sprake van collectief falen, aldus de vorst. Het kabinet van premier De Wever viel anderhalve week geleden, nadat er maandenlang tevergeefs was onderhandeld over een nieuwe begroting en bijbehorende miljardenbezuinigingen. De kabinetsval ging gepaard met zware verwijten ove",
       "url": "https://nos.nl/l/2645242",
-      "datum": "1 uur geleden",
+      "datum": "7 uur geleden",
       "regio": "Wereld",
       "urgentie": "laag",
       "bron": "NOS"
@@ -50,7 +113,7 @@
       "titel": "Met Catherine Pollard krijgt de VN voor het eerst in 81 jaar een vrouw aan het roer",
       "beschrijving": "Catherine Pollard geeft vanaf 1 januari twee maanden leiding aan de Verenigde Naties als waarnemend secretaris-generaal. Ze is de eerste vrouw op de hoogste positie van de organisatie, die 81 jaar bestaat. Pollard is de tijdelijke opvolger van António Guterres, die terugtreedt na een ambtstermijn van tien jaar. Haar aanstelling geeft de diep verdeelde Veiligheidsraad langer de tijd om zijn opvolge",
       "url": "https://nos.nl/l/2645231",
-      "datum": "3 uur geleden",
+      "datum": "9 uur geleden",
       "regio": "Wereld",
       "urgentie": "laag",
       "bron": "NOS"
@@ -59,7 +122,7 @@
       "titel": "Ex-partner gooit in Parijs babytweeling van driehoog uit raam, meisje overleden",
       "beschrijving": "In een voorstad van Parijs heeft een 48-jarige man gistermiddag een tweeling van drie maanden van driehoog uit het raam gegooid. Franse media melden dat een van de twee meisjes is overleden. De dader is vermoedelijk de ex-partner van de moeder van de tweeling. Hij zou niet de vader van de meisjes zijn. Het zusje van het overleden meisje ligt nog altijd op de intensive care; haar toestand is kritie",
       "url": "https://nos.nl/l/2645223",
-      "datum": "4 uur geleden",
+      "datum": "10 uur geleden",
       "regio": "Wereld",
       "urgentie": "laag",
       "bron": "NOS"
@@ -68,88 +131,25 @@
       "titel": "China zuivert door: opnieuw een leider weg na beschuldiging van corruptie",
       "beschrijving": "De burgemeester van de miljoenenstad Chongqing is uit zijn ambt gezet na corruptiebeschuldigingen. Het is de zoveelste grote stadsbestuurder die plaats heeft moeten maken. Eerder kwamen ook de leiders van Shanghai, Wuhan en Shenzhen al in de problemen. In aanloop naar het vijfjaarlijkse Partijcongres waarbij Chinese leider Xi waarschijnlijk voor zijn vierde termijn zal gaan, lijkt het aantal corru",
       "url": "https://nos.nl/l/2645219",
-      "datum": "4 uur geleden",
+      "datum": "10 uur geleden",
       "regio": "China/Taiwan",
       "urgentie": "laag",
       "bron": "NOS"
     },
     {
-      "titel": "Cadeautjes tussen het puin: sobere kerst in Venezuela na verwoestende aardbeving",
-      "beschrijving": "Precies een half jaar geleden, op 24 juni, werd Venezuela opgeschrikt door een dubbele aardbeving waarbij ruim 6500 doden en meer dan 225.000 gewonden vielen. De twee aardbevingen hadden een kracht van 7,2 en 7,5 en volgden elkaar razendsnel op: er zat slechts 32 seconden tussen. De NOS was kort na de ramp in Venezuela om verslag te doen. Er waren grote verwoestingen, onder meer in de hoofdstad Ca",
-      "url": "https://nos.nl/l/2645218",
-      "datum": "5 uur geleden",
-      "regio": "Wereld",
-      "urgentie": "laag",
-      "bron": "NOS"
-    },
-    {
-      "titel": "Nieuwe premier van Servië wacht lastige balanceeract tussen EU en Rusland",
-      "beschrijving": "Met de 59-jarige Dejan Soskic heeft de Servische Studentenlijst zijn enige parlementslid met politiek-bestuurlijke ervaring als kandidaat-premier naar voren geschoven. Hoogleraar economie Soskic was van 2010 tot 2012 president van de Nationale Bank van Servië, totdat de Servische Progressieve Partij van oud-president Aleksandar Vucic aan de macht kwam. Toen duidelijk werd dat die de onafhankelijkh",
-      "url": "https://nos.nl/l/2645200",
-      "datum": "9 uur geleden",
-      "regio": "Oekraïne",
-      "urgentie": "laag",
-      "bron": "NOS"
-    },
-    {
-      "titel": "Wekdienst 24/12: Ontknoping Serious Request • Uitspraak over AI-brillen",
-      "beschrijving": "Goedemorgen! Het is de dag van kerstavond en dat betekent dat de drie 3FM-dj's vanavond het Glazen Huis in Arnhem verlaten. En in Amsterdam doet de rechtbank uitspraak over een eventueel verbod op AI-brillen. Eerst het weer: Het is bewolkt en regionaal valt een tijd regen of motregen. Elders is het droog en in Zeeland kan de zon kortstondig doorbreken. Vanmiddag is het overal een tijdje droog, maa",
-      "url": "https://nos.nl/l/2645198",
-      "datum": "9 uur geleden",
-      "regio": "Europa",
-      "urgentie": "laag",
-      "bron": "NOS"
-    },
-    {
-      "titel": "Grootste supermaan sinds 2018, voor het eerst in 100 jaar met kerst",
-      "beschrijving": "Vannacht was de grootste volle maan te zien sinds 2018. Dat komt doordat de zogeheten supermaan dichter bij de aarde staat dan normaal. Het is meer dan een eeuw geleden dat de supermaan rond Kerstmis te zien is. Precies om 02.28 uur Nederlandse tijd was het volle maan. Door de bewolking was de supermaan in Nederland op de meeste plekken niet goed te zien. Een supermaan staat op zo'n 357.000 kilome",
-      "url": "https://nos.nl/l/2645194",
-      "datum": "10 uur geleden",
-      "regio": "Wereld",
-      "urgentie": "laag",
-      "bron": "NOS"
-    },
-    {
-      "titel": "Turkiye drops S-400s for F-35s: Is Russia losing the global arms market?",
-      "beschrijving": "Ankara edges closer to rejoining the F-35 programme, provided it relinquishes ownership of its Russian defence systems.",
-      "url": "https://www.aljazeera.com/news/2026/12/24/turkiye-drops-s-400s-for-f-35s-is-russia-losing-the-global-arms-market?traffic_source=rss",
-      "datum": "52 min geleden",
-      "regio": "Oekraïne",
-      "urgentie": "laag",
-      "bron": "Al Jazeera"
-    },
-    {
-      "titel": "Musk confirms Ukraine Starlink slowdown: Did Kyiv breach SpaceX contract?",
-      "beschrijving": "SpaceX defends Starlink limits in Ukraine, saying its use for military drone operations are against peaceful use policy.",
-      "url": "https://www.aljazeera.com/news/2026/12/24/musk-confirms-ukraine-starlink-slowdown-did-kyiv-breach-spacex-contract?traffic_source=rss",
-      "datum": "54 min geleden",
-      "regio": "Oekraïne",
-      "urgentie": "laag",
-      "bron": "Al Jazeera"
-    },
-    {
-      "titel": "From ‘shareholder’ to mere neighbour? Why Iran is lashing out at Iraq",
-      "beschrijving": "Experts say al-Zaidi’s push to curb Iran’s influence and deepen US ties risks turning Iraq into a direct battleground.",
-      "url": "https://www.aljazeera.com/features/2026/12/24/from-shareholder-to-mere-neighbour-why-iran-is-lashing-out-at-iraq?traffic_source=rss",
+      "titel": "Explosion hits vehicles in former Kataib Hezbollah stronghold in Iraq",
+      "beschrijving": "Iraqi army reports &#039;explosion&#039; in Jurf al-Sakhar while security sources say Kataib Hezbollah members killed.",
+      "url": "https://www.aljazeera.com/news/2026/12/24/drone-strikes-hit-vehicles-in-former-kataib-hezbollah-stronghold-in-iraq?traffic_source=rss",
       "datum": "1 uur geleden",
-      "regio": "Iran",
-      "urgentie": "laag",
-      "bron": "Al Jazeera"
-    },
-    {
-      "titel": "‘New wine in old bottles’: EU, Israel agree to reset ties under Eisenkot",
-      "beschrijving": "Relations between the European Union and Israel had deteriorated sharply under Netanyahu.",
-      "url": "https://www.aljazeera.com/news/2026/12/24/eu-israel-reset-roadmap-what-to-know?traffic_source=rss",
-      "datum": "2 uur geleden",
       "regio": "Gaza/Israël",
       "urgentie": "laag",
       "bron": "Al Jazeera"
     },
     {
-      "titel": "Ukraine and European allies call for 48-hour truce to extend into January",
-      "beschrijving": "Kyiv, along with several nations including the UK and France, propose a current ceasefire is extended for two weeks - if not longer.",
+      "titel": "Zelensky and Putin say truce largely holding as Ukraine and allies call for extension",
+      "beschrijving": "The Ukrainian leader said the situation was \"calm in most sectors\" while his Russian counterpart said \"minor violations\" were of \"no significant consequence\".",
       "url": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
-      "datum": "2 uur geleden",
+      "datum": "3 uur geleden",
       "regio": "Oekraïne",
       "urgentie": "laag",
       "bron": "BBC World"
@@ -158,17 +158,8 @@
       "titel": "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
       "beschrijving": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity.",
       "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
-      "datum": "2 uur geleden",
+      "datum": "8 uur geleden",
       "regio": "Oekraïne",
-      "urgentie": "laag",
-      "bron": "BBC World"
-    },
-    {
-      "titel": "A stormy Christmas Eve and more travel disruption ahead for millions of Americans",
-      "beschrijving": "The US North East and North West will wake up to heavy rain and flood warnings as hundreds more flights are delayed or cancelled.",
-      "url": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss",
-      "datum": "37 min geleden",
-      "regio": "Wereld",
       "urgentie": "laag",
       "bron": "BBC World"
     },
@@ -176,7 +167,7 @@
       "titel": "US and China agree to extend trade truce by six months",
       "beschrijving": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.",
       "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
-      "datum": "1 uur geleden",
+      "datum": "6 uur geleden",
       "regio": "China/Taiwan",
       "urgentie": "laag",
       "bron": "BBC World"
@@ -184,14 +175,14 @@
   ],
   "ticker": [
     "Zeker 27 doden bij zelfmoordaanslag Pakistan, door niemand opgeëist",
-    "Grote aanvallen blijven uit, kerstbestand Rusland-Oekraïne lijkt het te houden",
-    "Two killed, several injured in car explosion in Syria’s Damascus",
+    "Three killed, several injured in Damascus taxi explosion",
+    "At least 19 people killed in suicide bombing at Pakistan funeral",
+    "Could temporary ceasefires lead to lasting peace in Ukraine?",
+    "Ethiopia’s Abiy warns Sudan’s paramilitary RSF to stay away from border",
     "Prominent Zimbabwean anti-sanctions activist shot dead in South Africa",
-    "Koning Filip gebruikt kersttoespraak voor uithaal naar ruziënde Belgische politici",
-    "Met Catherine Pollard krijgt de VN voor het eerst in 81 jaar een vrouw aan het roer",
-    "Ex-partner gooit in Parijs babytweeling van driehoog uit raam, meisje overleden",
-    "China zuivert door: opnieuw een leider weg na beschuldiging van corruptie",
-    "Cadeautjes tussen het puin: sobere kerst in Venezuela na verwoestende aardbeving",
-    "Nieuwe premier van Servië wacht lastige balanceeract tussen EU en Rusland"
+    "115 mensen omgekomen bij overstromingen in Congo",
+    "Zes doden door blikseminslag tijdens voetbalwedstrijd in Zuid-Afrika",
+    "Met een politieke campagne wil China de Ryukyu-eilanden wegtrekken bij Japan",
+    "AfD stelt stafchef van Justitie aan die linkse demonstrant bewust aanreed"
   ]
 }
