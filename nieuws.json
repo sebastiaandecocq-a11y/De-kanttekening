@@ -1,38 +1,92 @@
 {
-  "bijgewerkt": "24 Dec 2026 07:11 UTC",
+  "bijgewerkt": "24 Dec 2026 15:31 UTC",
   "artikelen": [
     {
-      "titel": "Saudi forces down missile, drones as Houthis claim hits on energy sites",
-      "beschrijving": "Houthis claim attacks on 3 energy sites in Saudi Arabia after strikes hit Sanaa, al-Jawf, Taiz, Saada, Ibb, Dhale, Lahj.",
-      "url": "https://www.aljazeera.com/news/2026/12/24/saudi-forces-down-missile-drones-as-houthis-claim-hits-on-energy-sites?traffic_source=rss",
-      "datum": "2 uur geleden",
+      "titel": "Zeker 27 doden bij zelfmoordaanslag Pakistan, door niemand opgeëist",
+      "beschrijving": "Bij een zelfmoordaanslag in het noordwesten van Pakistan zijn zeker 27 mensen om het leven gekomen. De slachtoffers waren bezoekers van een uitvaart in de plaats Qambar Khel in de provincie Pakhtunkhwa, aan de grens met Afghanistan. Zeker twintig mensen raakten gewond. Van sommigen is de toestand kritiek. Het ministerie van Informatie van de provincie verwacht dat het dodental nog oploopt. Artsen ",
+      "url": "https://nos.nl/l/2645220",
+      "datum": "4 uur geleden",
+      "regio": "Wereld",
+      "urgentie": "hoog",
+      "bron": "NOS"
+    },
+    {
+      "titel": "Grote aanvallen blijven uit, kerstbestand Rusland-Oekraïne lijkt het te houden",
+      "beschrijving": "De eerste uren van het kerstbestand tussen Rusland en Oekraïne zijn voor zover bekend zonder grote aanvallen op elkaar verlopen. Het bestand lijkt daarom vooralsnog stand te houden. President Zelensky zei aan het begin van de middag dat er sinds het begin van de dag geen Russische raketaanvallen, bombardementen door gevechtsvliegtuigen of massale droneaanvallen zijn geweest. \"Helaas worden er echt",
+      "url": "https://nos.nl/l/2645205",
+      "datum": "8 uur geleden",
+      "regio": "Oekraïne",
+      "urgentie": "hoog",
+      "bron": "NOS"
+    },
+    {
+      "titel": "Two killed, several injured in car explosion in Syria’s Damascus",
+      "beschrijving": "Syria&#039;s Internal Security Forces say blast took place &#039;in a taxi&#039; in the Mezzeh district.",
+      "url": "https://www.aljazeera.com/news/2026/12/24/several-injured-in-car-explosion-in-the-syrias-damascus?traffic_source=rss",
+      "datum": "30 min geleden",
       "regio": "Wereld",
       "urgentie": "hoog",
       "bron": "Al Jazeera"
     },
     {
-      "titel": "Two-day Christmas ceasefire between Ukraine and Russia in force after heavy bombardment",
-      "beschrijving": "Ukrainians are hoping the first nationwide truce since the spring will bring some relief at the end of another year of war.",
-      "url": "https://www.bbc.co.uk/news/articles/c9m228j70d4go?at_medium=RSS&at_campaign=rss",
-      "datum": "1 min geleden",
-      "regio": "Oekraïne",
-      "urgentie": "hoog",
+      "titel": "Prominent Zimbabwean anti-sanctions activist shot dead in South Africa",
+      "beschrijving": "The 40-year-old campaigned against sanctions though he was more critical of Zimbabwe's president of late.",
+      "url": "https://www.bbc.co.uk/news/articles/cw0779pndgngo?at_medium=RSS&at_campaign=rss",
+      "datum": "2 uur geleden",
+      "regio": "Wereld",
+      "urgentie": "midden",
       "bron": "BBC World"
     },
     {
-      "titel": "Russia, Ukraine begin Christmas ceasefire after a day of deadly strikes",
-      "beschrijving": "Trump calls the 48-hour truce a step towards peace and urges both sides to &#039;fully honour their commitments&#039;.",
-      "url": "https://www.aljazeera.com/news/2026/12/24/russia-ukraine-begin-christmas-ceasefire-after-a-day-of-deadly-strikes?traffic_source=rss",
+      "titel": "Koning Filip gebruikt kersttoespraak voor uithaal naar ruziënde Belgische politici",
+      "beschrijving": "De Belgische koning Filip heeft in zijn kersttoespraak harde woorden gesproken over de politieke situatie in zijn land. Er is sprake van collectief falen, aldus de vorst. Het kabinet van premier De Wever viel anderhalve week geleden, nadat er maandenlang tevergeefs was onderhandeld over een nieuwe begroting en bijbehorende miljardenbezuinigingen. De kabinetsval ging gepaard met zware verwijten ove",
+      "url": "https://nos.nl/l/2645242",
       "datum": "1 uur geleden",
-      "regio": "Oekraïne",
-      "urgentie": "midden",
-      "bron": "Al Jazeera"
+      "regio": "Wereld",
+      "urgentie": "laag",
+      "bron": "NOS"
+    },
+    {
+      "titel": "Met Catherine Pollard krijgt de VN voor het eerst in 81 jaar een vrouw aan het roer",
+      "beschrijving": "Catherine Pollard geeft vanaf 1 januari twee maanden leiding aan de Verenigde Naties als waarnemend secretaris-generaal. Ze is de eerste vrouw op de hoogste positie van de organisatie, die 81 jaar bestaat. Pollard is de tijdelijke opvolger van António Guterres, die terugtreedt na een ambtstermijn van tien jaar. Haar aanstelling geeft de diep verdeelde Veiligheidsraad langer de tijd om zijn opvolge",
+      "url": "https://nos.nl/l/2645231",
+      "datum": "3 uur geleden",
+      "regio": "Wereld",
+      "urgentie": "laag",
+      "bron": "NOS"
+    },
+    {
+      "titel": "Ex-partner gooit in Parijs babytweeling van driehoog uit raam, meisje overleden",
+      "beschrijving": "In een voorstad van Parijs heeft een 48-jarige man gistermiddag een tweeling van drie maanden van driehoog uit het raam gegooid. Franse media melden dat een van de twee meisjes is overleden. De dader is vermoedelijk de ex-partner van de moeder van de tweeling. Hij zou niet de vader van de meisjes zijn. Het zusje van het overleden meisje ligt nog altijd op de intensive care; haar toestand is kritie",
+      "url": "https://nos.nl/l/2645223",
+      "datum": "4 uur geleden",
+      "regio": "Wereld",
+      "urgentie": "laag",
+      "bron": "NOS"
+    },
+    {
+      "titel": "China zuivert door: opnieuw een leider weg na beschuldiging van corruptie",
+      "beschrijving": "De burgemeester van de miljoenenstad Chongqing is uit zijn ambt gezet na corruptiebeschuldigingen. Het is de zoveelste grote stadsbestuurder die plaats heeft moeten maken. Eerder kwamen ook de leiders van Shanghai, Wuhan en Shenzhen al in de problemen. In aanloop naar het vijfjaarlijkse Partijcongres waarbij Chinese leider Xi waarschijnlijk voor zijn vierde termijn zal gaan, lijkt het aantal corru",
+      "url": "https://nos.nl/l/2645219",
+      "datum": "4 uur geleden",
+      "regio": "China/Taiwan",
+      "urgentie": "laag",
+      "bron": "NOS"
+    },
+    {
+      "titel": "Cadeautjes tussen het puin: sobere kerst in Venezuela na verwoestende aardbeving",
+      "beschrijving": "Precies een half jaar geleden, op 24 juni, werd Venezuela opgeschrikt door een dubbele aardbeving waarbij ruim 6500 doden en meer dan 225.000 gewonden vielen. De twee aardbevingen hadden een kracht van 7,2 en 7,5 en volgden elkaar razendsnel op: er zat slechts 32 seconden tussen. De NOS was kort na de ramp in Venezuela om verslag te doen. Er waren grote verwoestingen, onder meer in de hoofdstad Ca",
+      "url": "https://nos.nl/l/2645218",
+      "datum": "5 uur geleden",
+      "regio": "Wereld",
+      "urgentie": "laag",
+      "bron": "NOS"
     },
     {
       "titel": "Nieuwe premier van Servië wacht lastige balanceeract tussen EU en Rusland",
       "beschrijving": "Met de 59-jarige Dejan Soskic heeft de Servische Studentenlijst zijn enige parlementslid met politiek-bestuurlijke ervaring als kandidaat-premier naar voren geschoven. Hoogleraar economie Soskic was van 2010 tot 2012 president van de Nationale Bank van Servië, totdat de Servische Progressieve Partij van oud-president Aleksandar Vucic aan de macht kwam. Toen duidelijk werd dat die de onafhankelijkh",
       "url": "https://nos.nl/l/2645200",
-      "datum": "59 min geleden",
+      "datum": "9 uur geleden",
       "regio": "Oekraïne",
       "urgentie": "laag",
       "bron": "NOS"
@@ -41,7 +95,7 @@
       "titel": "Wekdienst 24/12: Ontknoping Serious Request • Uitspraak over AI-brillen",
       "beschrijving": "Goedemorgen! Het is de dag van kerstavond en dat betekent dat de drie 3FM-dj's vanavond het Glazen Huis in Arnhem verlaten. En in Amsterdam doet de rechtbank uitspraak over een eventueel verbod op AI-brillen. Eerst het weer: Het is bewolkt en regionaal valt een tijd regen of motregen. Elders is het droog en in Zeeland kan de zon kortstondig doorbreken. Vanmiddag is het overal een tijdje droog, maa",
       "url": "https://nos.nl/l/2645198",
-      "datum": "1 uur geleden",
+      "datum": "9 uur geleden",
       "regio": "Europa",
       "urgentie": "laag",
       "bron": "NOS"
@@ -50,148 +104,94 @@
       "titel": "Grootste supermaan sinds 2018, voor het eerst in 100 jaar met kerst",
       "beschrijving": "Vannacht was de grootste volle maan te zien sinds 2018. Dat komt doordat de zogeheten supermaan dichter bij de aarde staat dan normaal. Het is meer dan een eeuw geleden dat de supermaan rond Kerstmis te zien is. Precies om 02.28 uur Nederlandse tijd was het volle maan. Door de bewolking was de supermaan in Nederland op de meeste plekken niet goed te zien. Een supermaan staat op zo'n 357.000 kilome",
       "url": "https://nos.nl/l/2645194",
-      "datum": "2 uur geleden",
+      "datum": "10 uur geleden",
       "regio": "Wereld",
       "urgentie": "laag",
       "bron": "NOS"
     },
     {
-      "titel": "Duitse tiener reist 150 kilometer aan buitenkant van hogesnelheidstrein",
-      "beschrijving": "Een Duitse tiener heeft een levensgevaarlijke reis gemaakt op de koppeling tussen twee rijtuigen van een hogesnelheidstrein. De trein reed van Hamburg naar Hannover, een reis van zo'n 150 kilometer, schrijven Duitse media. Spoorwegmedewerkers alarmeerden de politie toen ze zagen dat de jongen van de ICE-trein stapte op het centraal station van Hannover. De jongen sloeg op de vlucht maar werd korte",
-      "url": "https://nos.nl/l/2645193",
-      "datum": "2 uur geleden",
-      "regio": "Wereld",
-      "urgentie": "laag",
-      "bron": "NOS"
-    },
-    {
-      "titel": "Delen van de VS getroffen door noodweer vlak voor feestdagen",
-      "beschrijving": "Delen van de Verenigde Staten zijn vlak voor de feestdagen getroffen door noodweer. Door het extreme weer worden miljoenen Amerikanen geraakt, schrijven Amerikaanse media. In de staten Iowa en Minnesota in het noorden van de VS, kwamen automobilisten vast te zitten door de sneeuw. Ook vonden daar tientallen ongelukken op de weg plaats. Op sommige plekken in Iowa viel er volgens de weerautoriteiten",
-      "url": "https://nos.nl/l/2645192",
-      "datum": "3 uur geleden",
-      "regio": "VS",
-      "urgentie": "laag",
-      "bron": "NOS"
-    },
-    {
-      "titel": "SpaceX erkent inperken satellietcommunicatie in Oekraïne vanwege inzet drones",
-      "beschrijving": "Het Amerikaanse ruimtevaartbedrijf SpaceX heeft bevestigd dat het in oktober snelheidsbeperkingen heeft opgelegd aan Oekraïense drones vanwege schending van de voorwaarden van zijn satellietsysteem Starlink. Het bedrijf van Elon Musk zegt in een verklaring dat Oekraïne nooit toestemming heeft gekregen om de Starlink-diensten, inclusief de militaire variant Starshield, in te zetten in diens droneoo",
-      "url": "https://nos.nl/l/2645191",
-      "datum": "4 uur geleden",
-      "regio": "Oekraïne",
-      "urgentie": "laag",
-      "bron": "NOS"
-    },
-    {
-      "titel": "Chilenen vrezen voor verontreiniging van hun drinkwater door lozingen in rivier",
-      "beschrijving": "Inwoners van de Chileense hoofdstad Santiago vrezen voor de kwaliteit van hun drinkwater nadat de Mapocho-rivier, die een half miljoen Chilenen van water voorziet, dit weekend groen is geworden. Oorzaak is een serie lozingen van vervuild water bij kopermijn Los Bronces door mijnbouwbedrijf Anglo-American. De lozingen zijn al bijna een maand gaande. Volgens Chileense media lekt er in ieder geval si",
-      "url": "https://nos.nl/l/2645190",
-      "datum": "5 uur geleden",
-      "regio": "Wereld",
-      "urgentie": "laag",
-      "bron": "NOS"
-    },
-    {
-      "titel": "VS en China verlengen pauze in handelsconflict met zes maanden",
-      "beschrijving": "De Verenigde Staten en China hebben de pauze in hun handelsconflict met zes maanden verlengd, tot 10 juli 2027. Dat heeft de regering-Trump bekendgemaakt. Het Chinese ministerie van Handel bevestigt de verlenging. Daarmee lijkt verdere escalatie van het handelsconflict tussen China en de VS voorlopig bezworen. De landen hebben afgesproken de wederzijdse importheffingen laag te houden en exportbepe",
-      "url": "https://nos.nl/l/2645189",
-      "datum": "7 uur geleden",
-      "regio": "China/Taiwan",
-      "urgentie": "laag",
-      "bron": "NOS"
-    },
-    {
-      "titel": "Gaan Iran en VS escaleren? 'De huidige situatie is onhoudbaar'",
-      "beschrijving": "Wat gaat de volgende fase zijn van de oorlog in het Midden-Oosten? De nieuwe Israëlische premier Gadi Eisenkot bracht gisteren een bezoek aan de Amerikaanse president Donald Trump. Trump gaf daarbij aan dat de VS en Israël \"geen plannen\" hebben om Iran weer aan te vallen, omdat Iran zowel economisch als militair in zwaar weer verkeert. Tegelijkertijd gaan de aanvallen in het Midden-Oosten verder. ",
-      "url": "https://nos.nl/l/2645188",
-      "datum": "7 uur geleden",
-      "regio": "Iran",
-      "urgentie": "laag",
-      "bron": "NOS"
-    },
-    {
-      "titel": "Geen Nieuwsuur tijdens de feestdagen",
-      "beschrijving": "De redactie van Nieuwsuur wenst iedereen fijne feestdagen. Tijdens de kerstdagen zijn er geen uitzendingen. Zondag 27 december zijn we er weer: 22.00 uur op NPO2. Bekijk ondertussen onze verhalen op YouTube, zoals de nieuwste video over het kerstbestand in tussen Rusland en Oekraïne:",
-      "url": "https://nos.nl/l/2645182",
-      "datum": "8 uur geleden",
-      "regio": "Oekraïne",
-      "urgentie": "laag",
-      "bron": "NOS"
-    },
-    {
-      "titel": "Why I find little comfort in the Christmas truce in Ukraine",
-      "beschrijving": "Even on days when the fighting stops, we cannot escape the memories of war or the fear of what comes next.",
-      "url": "https://www.aljazeera.com/opinions/2026/12/24/why-i-find-little-comfort-in-the-christmas-truce-in-ukraine?traffic_source=rss",
-      "datum": "24 min geleden",
+      "titel": "Turkiye drops S-400s for F-35s: Is Russia losing the global arms market?",
+      "beschrijving": "Ankara edges closer to rejoining the F-35 programme, provided it relinquishes ownership of its Russian defence systems.",
+      "url": "https://www.aljazeera.com/news/2026/12/24/turkiye-drops-s-400s-for-f-35s-is-russia-losing-the-global-arms-market?traffic_source=rss",
+      "datum": "52 min geleden",
       "regio": "Oekraïne",
       "urgentie": "laag",
       "bron": "Al Jazeera"
     },
     {
-      "titel": "‘He wants to tell stories again’: How reading sessions help Gaza children",
-      "beschrijving": "Gaza reading campaing gives children space to express themselves, reconnect with learning and find moments of joy.",
-      "url": "https://www.aljazeera.com/news/2026/12/24/he-wants-to-tell-stories-again-how-reading-sessions-help-gaza-children?traffic_source=rss",
-      "datum": "41 min geleden",
+      "titel": "Musk confirms Ukraine Starlink slowdown: Did Kyiv breach SpaceX contract?",
+      "beschrijving": "SpaceX defends Starlink limits in Ukraine, saying its use for military drone operations are against peaceful use policy.",
+      "url": "https://www.aljazeera.com/news/2026/12/24/musk-confirms-ukraine-starlink-slowdown-did-kyiv-breach-spacex-contract?traffic_source=rss",
+      "datum": "54 min geleden",
+      "regio": "Oekraïne",
+      "urgentie": "laag",
+      "bron": "Al Jazeera"
+    },
+    {
+      "titel": "From ‘shareholder’ to mere neighbour? Why Iran is lashing out at Iraq",
+      "beschrijving": "Experts say al-Zaidi’s push to curb Iran’s influence and deepen US ties risks turning Iraq into a direct battleground.",
+      "url": "https://www.aljazeera.com/features/2026/12/24/from-shareholder-to-mere-neighbour-why-iran-is-lashing-out-at-iraq?traffic_source=rss",
+      "datum": "1 uur geleden",
+      "regio": "Iran",
+      "urgentie": "laag",
+      "bron": "Al Jazeera"
+    },
+    {
+      "titel": "‘New wine in old bottles’: EU, Israel agree to reset ties under Eisenkot",
+      "beschrijving": "Relations between the European Union and Israel had deteriorated sharply under Netanyahu.",
+      "url": "https://www.aljazeera.com/news/2026/12/24/eu-israel-reset-roadmap-what-to-know?traffic_source=rss",
+      "datum": "2 uur geleden",
       "regio": "Gaza/Israël",
       "urgentie": "laag",
       "bron": "Al Jazeera"
     },
     {
-      "titel": "Serbia’s ex-central bank chief Dejan Soskic asked to form next government",
-      "beschrijving": "Student movement that won October&#039;s election names Soskic its prime minister designate.",
-      "url": "https://www.aljazeera.com/news/2026/12/24/serbias-ex-central-bank-chief-dejan-soskic-asked-to-form-next-government?traffic_source=rss",
-      "datum": "1 uur geleden",
-      "regio": "Wereld",
-      "urgentie": "laag",
-      "bron": "Al Jazeera"
-    },
-    {
-      "titel": "Finland shoots down flying object, probes suspected airspace violation",
-      "beschrijving": "Authorities launch probe into suspected territorial violation after shooting down a possible drone or missile.",
-      "url": "https://www.aljazeera.com/news/2026/12/24/finland-shoots-down-flying-object-probes-suspected-airspace-violation?traffic_source=rss",
-      "datum": "3 uur geleden",
-      "regio": "Wereld",
-      "urgentie": "laag",
-      "bron": "Al Jazeera"
-    },
-    {
-      "titel": "US and China agree to extend trade truce by six months",
-      "beschrijving": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.",
-      "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
+      "titel": "Ukraine and European allies call for 48-hour truce to extend into January",
+      "beschrijving": "Kyiv, along with several nations including the UK and France, propose a current ceasefire is extended for two weeks - if not longer.",
+      "url": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
       "datum": "2 uur geleden",
-      "regio": "China/Taiwan",
-      "urgentie": "laag",
-      "bron": "BBC World"
-    },
-    {
-      "titel": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
-      "beschrijving": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity.",
-      "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
-      "datum": "7 uur geleden",
       "regio": "Oekraïne",
       "urgentie": "laag",
       "bron": "BBC World"
     },
     {
-      "titel": "Severe weather sweeps across US on busiest travel day before Christmas",
-      "beschrijving": "Blizzard warnings are in place across large parts of the central US, with the threat of flash flooding and tornadoes in the south.",
+      "titel": "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
+      "beschrijving": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity.",
+      "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
+      "datum": "2 uur geleden",
+      "regio": "Oekraïne",
+      "urgentie": "laag",
+      "bron": "BBC World"
+    },
+    {
+      "titel": "A stormy Christmas Eve and more travel disruption ahead for millions of Americans",
+      "beschrijving": "The US North East and North West will wake up to heavy rain and flood warnings as hundreds more flights are delayed or cancelled.",
       "url": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss",
-      "datum": "5 uur geleden",
+      "datum": "37 min geleden",
       "regio": "Wereld",
+      "urgentie": "laag",
+      "bron": "BBC World"
+    },
+    {
+      "titel": "US and China agree to extend trade truce by six months",
+      "beschrijving": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.",
+      "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
+      "datum": "1 uur geleden",
+      "regio": "China/Taiwan",
       "urgentie": "laag",
       "bron": "BBC World"
     }
   ],
   "ticker": [
-    "Saudi forces down missile, drones as Houthis claim hits on energy sites",
-    "Two-day Christmas ceasefire between Ukraine and Russia in force after heavy bombardment",
-    "Russia, Ukraine begin Christmas ceasefire after a day of deadly strikes",
-    "Nieuwe premier van Servië wacht lastige balanceeract tussen EU en Rusland",
-    "Wekdienst 24/12: Ontknoping Serious Request • Uitspraak over AI-brillen",
-    "Grootste supermaan sinds 2018, voor het eerst in 100 jaar met kerst",
-    "Duitse tiener reist 150 kilometer aan buitenkant van hogesnelheidstrein",
-    "Delen van de VS getroffen door noodweer vlak voor feestdagen",
-    "SpaceX erkent inperken satellietcommunicatie in Oekraïne vanwege inzet drones",
-    "Chilenen vrezen voor verontreiniging van hun drinkwater door lozingen in rivier"
+    "Zeker 27 doden bij zelfmoordaanslag Pakistan, door niemand opgeëist",
+    "Grote aanvallen blijven uit, kerstbestand Rusland-Oekraïne lijkt het te houden",
+    "Two killed, several injured in car explosion in Syria’s Damascus",
+    "Prominent Zimbabwean anti-sanctions activist shot dead in South Africa",
+    "Koning Filip gebruikt kersttoespraak voor uithaal naar ruziënde Belgische politici",
+    "Met Catherine Pollard krijgt de VN voor het eerst in 81 jaar een vrouw aan het roer",
+    "Ex-partner gooit in Parijs babytweeling van driehoog uit raam, meisje overleden",
+    "China zuivert door: opnieuw een leider weg na beschuldiging van corruptie",
+    "Cadeautjes tussen het puin: sobere kerst in Venezuela na verwoestende aardbeving",
+    "Nieuwe premier van Servië wacht lastige balanceeract tussen EU en Rusland"
   ]
 }
