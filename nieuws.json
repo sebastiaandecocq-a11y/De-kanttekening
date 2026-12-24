@@ -1,48 +1,30 @@
 {
-  "bijgewerkt": "23 Dec 2026 19:50 UTC",
+  "bijgewerkt": "24 Dec 2026 00:02 UTC",
   "artikelen": [
     {
       "titel": "23/12 in Nieuwsuur: Kerst in Oekraïne • Anton Corbijn: fotograaf én regisseur • Racistische aanvallen op Arabieren in Israël",
       "beschrijving": "Kerst in Oekraïne Oekraïne gaat zijn vijfde kerstmis in sinds de Russische invasie in Oekraïne in 2022. Vanavond zou er een tijdelijk kerstbestand moeten ingaan, maar de wapens zijn nog niet neergelegd. Bij Russische aanvallen op Kyiv en andere Oekraïense steden zijn vannacht en vanochtend zeker tien mensen gedood en tientallen anderen zijn gewond geraakt. Hoe is het gemoed van de Oekraïners aan d",
       "url": "https://nos.nl/l/2645124",
-      "datum": "5 uur geleden",
+      "datum": "10 uur geleden",
       "regio": "Oekraïne",
       "urgentie": "hoog",
       "bron": "NOS"
     },
     {
-      "titel": "Six killed in South Africa by lightning strike during football match",
-      "beschrijving": "The tragedy occurred at a sports ground in Raphahlelo village, in Limpopo province, northeast of Johannesburg.",
-      "url": "https://www.aljazeera.com/sports/2026/12/23/six-killed-in-south-africa-by-lightening-strike-during-football-match?traffic_source=rss",
-      "datum": "30 min geleden",
-      "regio": "Wereld",
-      "urgentie": "hoog",
-      "bron": "Al Jazeera"
-    },
-    {
-      "titel": "Dozens killed in second deadly mudslide in Peru in a week",
-      "beschrijving": "The mudslides come during increased rain and flooding linked to this year's strongest-ever El Niño phenomenon.",
-      "url": "https://www.bbc.co.uk/news/articles/c8755641ylxeo?at_medium=RSS&at_campaign=rss",
-      "datum": "9 uur geleden",
-      "regio": "Wereld",
-      "urgentie": "hoog",
-      "bron": "BBC World"
-    },
-    {
       "titel": "Frankrijk vervroegt presidentsverkiezingen, eerste ronde valt samen met Parijs-Roubaix",
       "beschrijving": "De Franse presidentsverkiezingen volgend jaar zijn met een week vervroegd. Dat heeft het Élysée, het presidentiële paleis in Parijs, besloten. De eerste ronde is op zondag 11 april, de tweede volgt op zondag 25 april. Aanvankelijk stonden de twee verkiezingsrondes gepland op 17 april en 2 mei. Dat is precies een dag na 1 mei, de Dag van de Arbeid. Dat is een feestdag in Frankrijk waarop de meeste ",
       "url": "https://nos.nl/l/2645169",
-      "datum": "2 min geleden",
+      "datum": "4 uur geleden",
       "regio": "Wereld",
       "urgentie": "midden",
       "bron": "NOS"
     },
     {
-      "titel": "Is NATO still fit for purpose? Military chief on a changing threat",
-      "beschrijving": "NATO&#039;s military chief says the alliance is investing in filling gaps as the US scales down its commitments.",
-      "url": "https://www.aljazeera.com/video/talk-to-al-jazeera/2026/12/23/is-nato-still-fit-for-purpose-military-chief-on-a-changing-threat?traffic_source=rss",
-      "datum": "2 uur geleden",
-      "regio": "Europa",
+      "titel": "Zelenskyy condemns Russian strikes ahead of Christmas ceasefire",
+      "beschrijving": "Ukrainian President Volodymyr Zelenskyy condemned Russian missile and drone strikes ahead of the agreed upon ceasefire.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/zelenskyy-condemns-russian-strikes-ahead-of-christmas-ceasefire?traffic_source=rss",
+      "datum": "38 min geleden",
+      "regio": "Oekraïne",
       "urgentie": "midden",
       "bron": "Al Jazeera"
     },
@@ -50,7 +32,7 @@
       "titel": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
       "beschrijving": "Those killed include a mother and her two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands.",
       "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
-      "datum": "1 uur geleden",
+      "datum": "5 uur geleden",
       "regio": "Oekraïne",
       "urgentie": "midden",
       "bron": "BBC World"
@@ -59,16 +41,43 @@
       "titel": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
       "beschrijving": "In his first meeting with the US president, the new Israeli prime minister described Trump as the \"best friend of Israel\".",
       "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
-      "datum": "4 uur geleden",
+      "datum": "8 uur geleden",
       "regio": "Gaza/Israël",
       "urgentie": "midden",
       "bron": "BBC World"
     },
     {
+      "titel": "VS en China verlengen handelsakkoord met zes maanden",
+      "beschrijving": "De Verenigde Staten en China hebben hun handelsakkoord met zes maanden verlengd, tot 10 juli 2027. Dat heeft de regering-Trump bekendgemaakt. Daarmee lijkt de handelsoorlog tussen China en de VS voorlopig bezworen. De landen hebben afgesproken de wederzijdse importheffingen laag te houden en exportbeperkingen te versoepelen. Vorig jaar bestookten de twee landen elkaar voortdurend met importheffing",
+      "url": "https://nos.nl/l/2645189",
+      "datum": "45 min geleden",
+      "regio": "China/Taiwan",
+      "urgentie": "laag",
+      "bron": "NOS"
+    },
+    {
+      "titel": "Gaan Iran en VS escaleren? 'De huidige situatie is onhoudbaar'",
+      "beschrijving": "Wat gaat de volgende fase zijn van de oorlog in het Midden-Oosten? De nieuwe Israëlische premier Gadi Eisenkot bracht gisteren een bezoek aan de Amerikaanse president Donald Trump. Trump gaf daarbij aan dat de VS en Israël \"geen plannen\" hebben om Iran weer aan te vallen, omdat Iran zowel economisch als militair in zwaar weer verkeert. Tegelijkertijd gaan de aanvallen in het Midden-Oosten verder. ",
+      "url": "https://nos.nl/l/2645188",
+      "datum": "45 min geleden",
+      "regio": "Iran",
+      "urgentie": "laag",
+      "bron": "NOS"
+    },
+    {
+      "titel": "Geen Nieuwsuur tijdens de feestdagen",
+      "beschrijving": "De redactie van Nieuwsuur wenst iedereen fijne feestdagen. Tijdens de kerstdagen zijn er geen uitzendingen. Zondag 27 december zijn we er weer: 22.00 uur op NPO2. Bekijk ondertussen onze verhalen op YouTube, zoals de nieuwste video over het kerstbestand in tussen Rusland en Oekraïne:",
+      "url": "https://nos.nl/l/2645182",
+      "datum": "1 uur geleden",
+      "regio": "Oekraïne",
+      "urgentie": "laag",
+      "bron": "NOS"
+    },
+    {
       "titel": "Diep in Finland halen straaljagers voor het eerst vermoedelijke drone neer",
       "beschrijving": "De Finse luchtmacht zegt een vermoedelijke drone uit de lucht te hebben geschoten. Finse straaljagers hebben het vliegende object een tijd gevolgd en vervolgens boven Centraal-Finland neergehaald. Het is nog onduidelijk van wie het object is en of er explosieven aan boord waren. De Finse luchtmacht zegt dat de vermoedelijke drone vanuit het oosten afkomstig is. De grens met Rusland ligt zo'n 200 k",
       "url": "https://nos.nl/l/2645150",
-      "datum": "3 uur geleden",
+      "datum": "7 uur geleden",
       "regio": "Oekraïne",
       "urgentie": "laag",
       "bron": "NOS"
@@ -77,7 +86,7 @@
       "titel": "Prominente Hongkongse activist Jimmy Lai opgenomen in ziekenhuis",
       "beschrijving": "Mediamagnaat en prodemocratisch activist Jimmy Lai is in Hongkong opgenomen in het ziekenhuis, melden verschillende media. De 79-jarige Lai wordt gezien als boegbeeld voor democratie en persvrijheid in Hongkong. Hij zit een gevangenisstraf van twintig jaar uit. Bij het ziekenhuis zijn meerdere politiebussen te zien. De autoriteiten bevestigen de ziekenhuisopname niet en zeggen dat ze geen uitsprak",
       "url": "https://nos.nl/l/2645146",
-      "datum": "3 uur geleden",
+      "datum": "8 uur geleden",
       "regio": "Wereld",
       "urgentie": "laag",
       "bron": "NOS"
@@ -86,7 +95,7 @@
       "titel": "Rusland bestookt Oekraïne vlak voor kerstbestand, dodental opgelopen naar vijftien",
       "beschrijving": "In Kyiv en andere Oekraïense steden is het dodental na Russische aanvallen opgelopen tot vijftien. Ook zijn er tientallen gewonden, schrijft The Kyiv Independent. De Russische aanvallen met ballistische raketten, kruisraketten en drones begonnen gisteravond en duurden tot vanmiddag. Volgens de Oekraïense president Zelensky waren er zes aanvalsgolven, op onder meer Kyiv, Zaporizja en Donetsk. Doelw",
       "url": "https://nos.nl/l/2645145",
-      "datum": "4 uur geleden",
+      "datum": "8 uur geleden",
       "regio": "Oekraïne",
       "urgentie": "laag",
       "bron": "NOS"
@@ -95,7 +104,7 @@
       "titel": "Eerst zien, dan geloven: in Kyiv overheerst wantrouwen rond kerstbestand",
       "beschrijving": "Voor het eerst sinds de grootschalige Russische invasie van Oekraïne is er voor de feestdagen een wapenstilstand afgekondigd. In Kyiv, de Oekraïense hoofdstad die al maanden vrijwel dagelijks onder vuur ligt, wantrouwen inwoners de belofte van Rusland om zich aan de door de VS bemiddelde gevechtspauze te houden. \"Ik vertrouw Rusland voor geen meter\", zegt de 59-jarige Veronika Behoen tegen de NOS.",
       "url": "https://nos.nl/l/2645135",
-      "datum": "4 uur geleden",
+      "datum": "9 uur geleden",
       "regio": "Oekraïne",
       "urgentie": "laag",
       "bron": "NOS"
@@ -104,70 +113,43 @@
       "titel": "Aardverschuiving in zuiden Peru, zeker 54 doden",
       "beschrijving": "Bij een aardverschuiving op een doorgaande weg in Peru zijn zeker 54 mensen om het leven gekomen. De ramp vond plaats in het zuiden van het land bij de plaats San Gabán. De weg is een belangrijke verbindingsweg tussen Peru en Brazilië. De slachtoffers zaten in auto's en bussen die onder de aarde bedolven raakten. Zeker honderd mensen zijn met verwondingen naar het ziekenhuis gebracht. 60 mensen wo",
       "url": "https://nos.nl/l/2645129",
-      "datum": "5 uur geleden",
+      "datum": "9 uur geleden",
       "regio": "Wereld",
       "urgentie": "laag",
       "bron": "NOS"
     },
     {
-      "titel": "Ook Spanje doet opnieuw niet mee aan Songfestival vanwege deelname Israël",
-      "beschrijving": "Spanje doet komend jaar opnieuw niet mee aan het Eurovisie Songfestival. De Spaanse publieke omroep RTVE laat zo zijn protest tegen de deelname van Israël horen. De RTVE vindt dat Israël niet mag meedoen vanwege het genocidale geweld van dat land in Gaza. Spanje sluit zich daarmee aan bij de publieke omroepen van Ierland, Slovenië, IJsland en Nederland, die om dezelfde redenen zijn afgehaakt. Deze",
-      "url": "https://nos.nl/l/2645115",
-      "datum": "7 uur geleden",
-      "regio": "Gaza/Israël",
-      "urgentie": "laag",
-      "bron": "NOS"
-    },
-    {
-      "titel": "'Amerikaanse inlichtingendiensten vonden Nvidia-chips in Iraanse drones'",
-      "beschrijving": "Amerikaanse inlichtingendiensten hebben Nvidia-chips gevonden in Iraanse drones die dit jaar Amerikaanse bases in het Midden-Oosten aanvielen. Dat schrijft The New York Times. De chips van de krachtige typen Jetson Orin en Jetson Thor zouden zijn aangetroffen in drones die niet explodeerden of gedeeltelijk intact bleven. Deze typen zijn tussen 2022 en 2025 op de markt gekomen. De verkoop van chips",
-      "url": "https://nos.nl/l/2645112",
-      "datum": "8 uur geleden",
+      "titel": "Myanmar to pause offensives over Christmas as air strikes continue",
+      "beschrijving": "President Min Aung Hlaing says offensives will stop from December 24 to 26. The opposition calls the move untrustworthy.",
+      "url": "https://www.aljazeera.com/news/2026/12/23/myanmar-to-pause-offensives-over-christmas-as-air-strikes-continue?traffic_source=rss",
+      "datum": "24 min geleden",
       "regio": "Wereld",
-      "urgentie": "laag",
-      "bron": "NOS"
-    },
-    {
-      "titel": "Hollywoodsterren staan stil bij overlijden van 'no nonsense' Clint Eastwood",
-      "beschrijving": "Tientallen Hollywoodsterren en andere beroemdheden roemen op sociale media het werk van Clint Eastwood. De Amerikaanse acteur, regisseur en filmproducent overleed gisteren op 96-jarige leeftijd. Arnold Schwarzenegger noemt Eastwood zijn mentor en iemand die hij als tiener in Oostenrijk al bewonderde. \"Het ongelooflijke gebeurde: de man op het scherm werd mijn vriend en leermeester. Ik kon hem alle",
-      "url": "https://nos.nl/l/2645111",
-      "datum": "8 uur geleden",
-      "regio": "Wereld",
-      "urgentie": "laag",
-      "bron": "NOS"
-    },
-    {
-      "titel": "The ‘Arab Hunt’: Palestinians targeted amid pro-Netanyahu protests",
-      "beschrijving": "Palestinian citizens of Israel face racist attacks, threats and intimidation by pro-Netanyahu protesters.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/the-arab-hunt-palestinians-targeted-amid-pro-netanyahu-protests?traffic_source=rss",
-      "datum": "40 min geleden",
-      "regio": "Gaza/Israël",
       "urgentie": "laag",
       "bron": "Al Jazeera"
     },
     {
-      "titel": "IBU ban on Russian athletes remains in place after CAS ruling",
-      "beschrijving": "Russian biathlon federation fails in Court of Arbitration for Sport challenge over ban during war on Ukraine.",
-      "url": "https://www.aljazeera.com/sports/2026/12/23/ibu-ban-on-russian-athletes-remains-in-place-after-cas-ruling?traffic_source=rss",
-      "datum": "1 uur geleden",
-      "regio": "Oekraïne",
-      "urgentie": "laag",
-      "bron": "Al Jazeera"
-    },
-    {
-      "titel": "Argentina approves tax breaks to attract AI data centre investment",
-      "beschrijving": "Milei seeks to boost the economy ahead of next year&#039;s elections, but critics warn of risks to water and energy supplies.",
-      "url": "https://www.aljazeera.com/economy/2026/12/23/argentina-approves-tax-breaks-to-attract-ai-data-centre-investment?traffic_source=rss",
+      "titel": "International force to deploy to Gaza by February: Board of Peace official",
+      "beschrijving": "Board of Peace senior adviser Gruenbaum says Hamas must demilitarise, diplomatic pathway has &#039;concrete timeline&#039;.",
+      "url": "https://www.aljazeera.com/news/2026/12/23/international-force-to-deploy-to-gaza-by-february-board-of-peace-official?traffic_source=rss",
       "datum": "2 uur geleden",
-      "regio": "Wereld",
+      "regio": "Gaza/Israël",
       "urgentie": "laag",
       "bron": "Al Jazeera"
+    },
+    {
+      "titel": "Severe weather sweeps across US on busiest travel day before Christmas",
+      "beschrijving": "Blizzard warnings are in place across large parts of the central US, with the threat of flash flooding and tornadoes in the south.",
+      "url": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss",
+      "datum": "26 min geleden",
+      "regio": "Wereld",
+      "urgentie": "laag",
+      "bron": "BBC World"
     },
     {
       "titel": "Hollywood remembers 'extraordinary' Clint Eastwood after death aged 96",
       "beschrijving": "Arnold Schwarzenegger is among the stars paying tribute to the acclaimed actor and director.",
       "url": "https://www.bbc.co.uk/news/articles/cmeww1742pv7o?at_medium=RSS&at_campaign=rss",
-      "datum": "3 uur geleden",
+      "datum": "7 uur geleden",
       "regio": "Wereld",
       "urgentie": "laag",
       "bron": "BBC World"
@@ -176,7 +158,7 @@
       "titel": "Finland says unmanned object shot down after crossing eastern border with Russia",
       "beschrijving": "Officials said the object was likely an unmanned aircraft or missile, but refused to say on whether it had been fired from Russia.",
       "url": "https://www.bbc.co.uk/news/articles/cw200m0pekdro?at_medium=RSS&at_campaign=rss",
-      "datum": "2 uur geleden",
+      "datum": "7 uur geleden",
       "regio": "Oekraïne",
       "urgentie": "laag",
       "bron": "BBC World"
@@ -184,14 +166,14 @@
   ],
   "ticker": [
     "23/12 in Nieuwsuur: Kerst in Oekraïne • Anton Corbijn: fotograaf én regisseur • Racistische aanvallen op Arabieren in Israël",
-    "Six killed in South Africa by lightning strike during football match",
-    "Dozens killed in second deadly mudslide in Peru in a week",
     "Frankrijk vervroegt presidentsverkiezingen, eerste ronde valt samen met Parijs-Roubaix",
-    "Is NATO still fit for purpose? Military chief on a changing threat",
+    "Zelenskyy condemns Russian strikes ahead of Christmas ceasefire",
     "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
     "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
+    "VS en China verlengen handelsakkoord met zes maanden",
+    "Gaan Iran en VS escaleren? 'De huidige situatie is onhoudbaar'",
+    "Geen Nieuwsuur tijdens de feestdagen",
     "Diep in Finland halen straaljagers voor het eerst vermoedelijke drone neer",
-    "Prominente Hongkongse activist Jimmy Lai opgenomen in ziekenhuis",
-    "Rusland bestookt Oekraïne vlak voor kerstbestand, dodental opgelopen naar vijftien"
+    "Prominente Hongkongse activist Jimmy Lai opgenomen in ziekenhuis"
   ]
 }
