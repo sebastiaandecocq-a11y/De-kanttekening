@@ -1,11 +1,20 @@
 {
-  "bijgewerkt": "26 Dec 2026 20:41 UTC",
+  "bijgewerkt": "27 Dec 2026 00:26 UTC",
   "artikelen": [
+    {
+      "titel": "Israël bombardeert Gaza en Libanon, meldt aanval op Hezbollah-kopstuk",
+      "beschrijving": "Het Israëlische leger heeft vandaag zowel aanvallen op de Gazastrook uitgevoerd als iets ten zuiden van de Libanese hoofdstad Beiroet. In Gaza werden tien doden gemeld en in Libanon zou een kopstuk van de militaire tak van Hezbollah zijn geraakt. Er is echter nog veel onduidelijk over het bombardement in Libanon en hoeveel slachtoffers er zijn gevallen. Het leger van Israël stelt dat stafchef Bila",
+      "url": "https://nos.nl/l/2645444",
+      "datum": "3 uur geleden",
+      "regio": "Gaza/Israël",
+      "urgentie": "hoog",
+      "bron": "NOS"
+    },
     {
       "titel": "Pakistan sluit kantoor Al Jazeera om berichtgeving over aanval op goudmijn",
       "beschrijving": "Pakistan heeft het kantoor van nieuwszender Al Jazeera in de hoofdstad Islamabad gesloten. Volgens het land heeft de Qatarese zender zich bij de berichtgeving over een aanval op een goudmijn niet aan de wettelijke voorschriften gehouden. Al Jazeera had de daders terroristen moeten noemen, stelt de Pakistaanse regering. De regering zegt het verwerpelijk en onacceptabel te vinden dat ze door de zend",
       "url": "https://nos.nl/l/2645432",
-      "datum": "3 uur geleden",
+      "datum": "7 uur geleden",
       "regio": "Wereld",
       "urgentie": "hoog",
       "bron": "NOS"
@@ -14,24 +23,15 @@
       "titel": "Honderden doden bij vijf uur durend gevecht na aanval Boko Haram op leger Tsjaad",
       "beschrijving": "Bij een omvangrijke aanval van de jihadistische groepering Boko Haram op het leger van Tsjaad zijn donderdag 56 militairen om het leven gekomen, aldus een woordvoerder van het Tsjadische leger. Ook raakten 145 militairen gewond. De aanval vond plaats in de regio rond het Tsjaadmeer, in het westen van het land, nabij de grens met buurland Niger. De gewapende groep bestormde daar een militaire patro",
       "url": "https://nos.nl/l/2645393",
-      "datum": "10 uur geleden",
+      "datum": "13 uur geleden",
       "regio": "Wereld",
       "urgentie": "hoog",
       "bron": "NOS"
     },
     {
-      "titel": "Ukraine accuses Russia of firing North Korean missiles at Kyiv power plant",
-      "beschrijving": "Zelenskyy warns that Moscow is stockpiling missiles for a new &#039;massive&#039; strike before the end of the year.",
-      "url": "https://www.aljazeera.com/news/2026/12/26/ukraine-accuses-russia-of-firing-north-korean-missiles-at-kyiv-power-plant?traffic_source=rss",
-      "datum": "1 uur geleden",
-      "regio": "Oekraïne",
-      "urgentie": "hoog",
-      "bron": "Al Jazeera"
-    },
-    {
-      "titel": "Missile debris kills two women in Riyadh as Yemen fighting intensifies",
-      "beschrijving": "First conflict-related deaths in Riyadh since October come as renewed fighting deepens Yemen’s humanitarian crisis.",
-      "url": "https://www.aljazeera.com/news/2026/12/26/missile-debris-kills-two-women-in-riyadh-as-yemen-fighting-intensifies?traffic_source=rss",
+      "titel": "Halal butchery in France faces online Islamophobic attacks",
+      "beschrijving": "A halal butchery in Bordeaux, France, has been the target of online anti-Muslim attacks.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/halal-butchery-in-france-faces-online-islamophobic-attacks?traffic_source=rss",
       "datum": "2 uur geleden",
       "regio": "Wereld",
       "urgentie": "hoog",
@@ -41,7 +41,7 @@
       "titel": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
       "beschrijving": "Finland's defence minister said it took the \"suspected territorial violation\" seriously and an investigation has been launched.",
       "url": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
-      "datum": "3 uur geleden",
+      "datum": "7 uur geleden",
       "regio": "Oekraïne",
       "urgentie": "hoog",
       "bron": "BBC World"
@@ -50,34 +50,52 @@
       "titel": "At least 14 elderly people killed in retirement home fire in Brazil",
       "beschrijving": "A number of others were rescued from the facility in the southern Santa Catarina state, officials say.",
       "url": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&at_campaign=rss",
-      "datum": "8 uur geleden",
+      "datum": "12 uur geleden",
       "regio": "Wereld",
       "urgentie": "hoog",
       "bron": "BBC World"
     },
     {
-      "titel": "US lawmakers increasingly warn Trump against taking military action in Cuba",
-      "beschrijving": "President Trump&#039;s escalating pressure on Havana has raised fears of another US military intervention in Latin America.",
-      "url": "https://www.aljazeera.com/news/2026/12/26/us-lawmakers-increasingly-warn-trump-against-taking-military-action-in-cuba?traffic_source=rss",
-      "datum": "4 uur geleden",
-      "regio": "VS",
+      "titel": "Poland and Finland report new Russian military airspace violations",
+      "beschrijving": "The latest incidents raise more concerns that Russia’s war in Ukraine could spread to NATO countries",
+      "url": "https://www.aljazeera.com/news/2026/12/26/poland-and-finland-report-new-russian-military-airspace-violations?traffic_source=rss",
+      "datum": "3 uur geleden",
+      "regio": "Oekraïne",
       "urgentie": "midden",
       "bron": "Al Jazeera"
+    },
+    {
+      "titel": "Hezbollah's top military commander targeted in air strike, Israel says",
+      "beschrijving": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
+      "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+      "datum": "2 uur geleden",
+      "regio": "Gaza/Israël",
+      "urgentie": "midden",
+      "bron": "BBC World"
     },
     {
       "titel": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
       "beschrijving": "His warning comes after one person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odesa.",
       "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-      "datum": "7 uur geleden",
+      "datum": "11 uur geleden",
       "regio": "Oekraïne",
       "urgentie": "midden",
       "bron": "BBC World"
     },
     {
+      "titel": "Franse judobroers verrichten heldendaad door skiër uit lawine te redden",
+      "beschrijving": "Twee jonge Franse judoka's hebben op kerstavond een heldendaad verricht. Dayyan en Shain Boulemtafes redden een skiër die door een lawine bedolven werd. Dayyan Boulemtafes (21) veroverde dit jaar brons op de EK en WK judo, maar werd op kerst pas echt beroemd in Frankrijk. Samen met zijn 17-jarige broer (ook een talentvol judoka) kreeg hij de complimenten van de Franse reddingsdienst vanwege hun ra",
+      "url": "https://nos.nl/l/2645446",
+      "datum": "2 uur geleden",
+      "regio": "Wereld",
+      "urgentie": "laag",
+      "bron": "NOS"
+    },
+    {
       "titel": "Opnieuw mensen verdrukt in Nigeria, slachtoffers wilden gratis eten ophalen",
       "beschrijving": "In Centraal-Nigeria zijn vandaag minstens twintig doden gevallen door drukte bij een voedseldistributiepunt. Vanwege kerst werd er gratis eten uitgedeeld. Zeker twintig vrouwen zijn in de chaos verdrukt, melden de lokale autoriteiten. Gisteren, op eerste kerstdag, gebeurde iets vergelijkbaars in het zuiden van het land. In de stad Calabar kwamen zeker negentien mensen om het leven vanwege een geru",
       "url": "https://nos.nl/l/2645429",
-      "datum": "4 uur geleden",
+      "datum": "8 uur geleden",
       "regio": "Wereld",
       "urgentie": "laag",
       "bron": "NOS"
@@ -86,7 +104,7 @@
       "titel": "Hevige sneeuwval Oostenrijk leidt tot verhoogd lawinegevaar en afgesloten wegen",
       "beschrijving": "Vanwege zware sneeuwval in Oostenrijk geldt op meerdere plekken een hoog lawinegevaar. Sommige wegen zijn afgesloten en het dorp Prägraten am Grossvenediger is zelfs sinds gisteravond onbereikbaar. Meer dan 1100 inwoners en toeristen zitten daardoor vast. Naar verwachting is het dorp in de loop van de avond weer bereikbaar. Volgens nieuwssite Salzburg24 zijn hulpdiensten bezig met het weghalen van",
       "url": "https://nos.nl/l/2645424",
-      "datum": "4 uur geleden",
+      "datum": "8 uur geleden",
       "regio": "Wereld",
       "urgentie": "laag",
       "bron": "NOS"
@@ -95,7 +113,7 @@
       "titel": "Moeder en dochter die vastzaten op Duitse luchthaven uitgezet naar Syrië",
       "beschrijving": "De Syrische vrouw en haar dochtertje van 4 die wekenlang vastzaten in een opvangcentrum op de luchthaven van München, zijn het land uitgezet. De twee zijn vanochtend per vliegtuig teruggebracht naar de Syrische hoofdstad Damascus, meldde hun advocaat vandaag. Aan het eind van de middag bevestigden de betrokken autoriteiten aan Duitse media dat de deportatie heeft plaatsgevonden. \"De twee personen ",
       "url": "https://nos.nl/l/2645416",
-      "datum": "5 uur geleden",
+      "datum": "9 uur geleden",
       "regio": "Midden-Oosten",
       "urgentie": "laag",
       "bron": "NOS"
@@ -104,7 +122,7 @@
       "titel": "Hongarije ontworstelt zich aan Orbán, hoelang blijft hij zelf nog buiten schot?",
       "beschrijving": "Voor Hongarije breekt een spannend jaar aan. De nieuwe regering moet de grote verwachtingen over het post-Orbántijdperk waarmaken. Na zestien jaar werd in april dit jaar de autoritaire leider Viktor Orbán weggestemd. Een juichende menigte ging de straat op. De overweldigende verkiezingszege van Péter Magyar en zijn Tisza-partij maakte de weg vrij voor democratische hervormingen. \"De steen op mijn ",
       "url": "https://nos.nl/l/2645413",
-      "datum": "5 uur geleden",
+      "datum": "9 uur geleden",
       "regio": "Wereld",
       "urgentie": "laag",
       "bron": "NOS"
@@ -113,7 +131,7 @@
       "titel": "Vervangen door AI: hoogopgeleide techwerkers in Silicon Valley vinden geen baan",
       "beschrijving": "AI zorgt voor nieuwe goudkoorts onder beleggers en durfkapitalisten binnen en ver buiten techstad San Francisco. Maar de mensen die techbedrijven als Amazon, Google en Meta groot maakten, zijn steeds minder zeker van hun baan. Een grote ontslaggolf door AI blijft vooralsnog uit, maar starters leggen het steeds vaker af tegen kunstmatige intelligentie. Acht jaar geleden was het een golden ticket, z",
       "url": "https://nos.nl/l/2645394",
-      "datum": "9 uur geleden",
+      "datum": "13 uur geleden",
       "regio": "Wereld",
       "urgentie": "laag",
       "bron": "NOS"
@@ -122,76 +140,58 @@
       "titel": "17 doden in Ecuador door aardverschuivingen na hevige regenval",
       "beschrijving": "In het noorden van Ecuador zijn gisteren zeker 17 mensen omgekomen door aardverschuivingen veroorzaakt door hevige regenval. Dat melden de autoriteiten van het land. De doden vielen in de kustprovincie Esmeraldas. Onder de slachtoffers zou een gezin zijn, aldus de tv-zender Ecuavisa. Ook zou er een minderjarig meisje zijn omgekomen. Zij kwam in de gelijknamige stad Esmeraldas vast te zitten in een",
       "url": "https://nos.nl/l/2645383",
-      "datum": "12 uur geleden",
+      "datum": "16 uur geleden",
       "regio": "Wereld",
       "urgentie": "laag",
       "bron": "NOS"
     },
     {
-      "titel": "Kerstdrama in Brazilië: brand in verzorgingshuis kost 14 ouderen het leven",
-      "beschrijving": "Bij een brand in een verzorgingshuis in Brazilië zijn op eerste kerstdag veertien doden gevallen. Zeven mensen zijn door hulpdiensten gered en naar het ziekenhuis gebracht. Volgens de Braziliaanse krant O Globo zijn de doden allemaal ouderen die in het verzorgingshuis woonden. De hulpdiensten kregen om ongeveer 19.30 uur een melding binnen van de brand in het verzorgingstehuis in de gemeente Porto",
-      "url": "https://nos.nl/l/2645380",
-      "datum": "13 uur geleden",
-      "regio": "Wereld",
-      "urgentie": "laag",
-      "bron": "NOS"
-    },
-    {
-      "titel": "Wekdienst 26/12: Protesten in Israël • Tweede kerstdag",
-      "beschrijving": "Goedemorgen op deze tweede kerstdag! In Israël worden opnieuw protesten verwacht en Rijkswaterstaat waarschuwt voor drukte richting meubelboulevards, tuincentra en fashion outlets. Eerst het weer: Vandaag is het overwegend bewolkt en valt er soms motregen. Het wordt maximaal 12 graden bij een matige tot aan zee krachtige zuidwestenwind. De verwachting voor de komende dagen zie je in deze video, he",
-      "url": "https://nos.nl/l/2645373",
-      "datum": "14 uur geleden",
-      "regio": "Wereld",
-      "urgentie": "laag",
-      "bron": "NOS"
-    },
-    {
-      "titel": "Can the US block China’s access to AI chips?",
-      "beschrijving": "Trump says he will sign a bill tightening export controls.",
-      "url": "https://www.aljazeera.com/video/inside-story/2026/12/26/can-the-us-block-chinas-access-to-ai-chips?traffic_source=rss",
-      "datum": "1 uur geleden",
-      "regio": "China/Taiwan",
+      "titel": "Iran war live: Israel claims killing Hezbollah official; Iraq on high alert",
+      "beschrijving": "Israel&#039;s military claims killing Hezbollah chief of staff as the group&#039;s supporters resume protests in Beirut.",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/27/iran-war-live-israel-claims-killing-hezbollah-official-iraq-on-high-alert?traffic_source=rss",
+      "datum": "26 min geleden",
+      "regio": "Gaza/Israël",
       "urgentie": "laag",
       "bron": "Al Jazeera"
     },
     {
-      "titel": "Iran says oil tanker ablaze after sea mine collision in Hormuz",
-      "beschrijving": "An oil tanker caught fire after hitting a naval mine in the Strait of Hormuz, Iran’s navy said.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/iran-says-oil-tanker-ablaze-after-sea-mine-collision-in-hormuz?traffic_source=rss",
-      "datum": "3 uur geleden",
-      "regio": "Iran",
+      "titel": "Iraq deploys forces, Kataib Hezbollah issues US embassy alert: What we know",
+      "beschrijving": "Iraq deploys security forces as Kataib Hezbollah warns residents to avoid the US Embassy and banks linked to the PM.",
+      "url": "https://www.aljazeera.com/news/2026/12/26/iraq-deploys-forces-kataib-hezbollah-issues-us-embassy-alert-what-we-know?traffic_source=rss",
+      "datum": "33 min geleden",
+      "regio": "Gaza/Israël",
       "urgentie": "laag",
       "bron": "Al Jazeera"
     },
     {
-      "titel": "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC",
-      "beschrijving": "The official claims Turkey told Khalil al-Hayya they had tracked secret messages indicating an Israeli plot to kill Hamas leaders there.",
-      "url": "https://www.bbc.co.uk/news/articles/crz99gl7dpdzo?at_medium=RSS&at_campaign=rss",
+      "titel": "Netanyahu rallies thousands against Israel’s new government in Tel Aviv",
+      "beschrijving": "According to police, five officers hurt and three &#039;rioters&#039; arrested after protesters clashed with security forces.",
+      "url": "https://www.aljazeera.com/news/2026/12/26/netanyahu-rallies-thousands-against-israels-new-government-in-tel-aviv?traffic_source=rss",
       "datum": "1 uur geleden",
       "regio": "Gaza/Israël",
       "urgentie": "laag",
-      "bron": "BBC World"
+      "bron": "Al Jazeera"
     },
     {
-      "titel": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
-      "beschrijving": "The attack, in the Lake Chad region, comes amid a resurgence of jihadist violence affecting several West African nations.",
-      "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
-      "datum": "5 uur geleden",
+      "titel": "How Europe’s security organisation narrowly avoided a breakdown",
+      "beschrijving": "An eleventh-hour diplomatic compromise in Vienna has pulled the OSCE back from the brink of institutional paralysis.",
+      "url": "https://www.aljazeera.com/news/2026/12/26/how-europes-security-organisation-narrowly-avoided-a-breakdown?traffic_source=rss",
+      "datum": "1 uur geleden",
       "regio": "Wereld",
       "urgentie": "laag",
-      "bron": "BBC World"
+      "bron": "Al Jazeera"
     }
   ],
   "ticker": [
+    "Israël bombardeert Gaza en Libanon, meldt aanval op Hezbollah-kopstuk",
     "Pakistan sluit kantoor Al Jazeera om berichtgeving over aanval op goudmijn",
     "Honderden doden bij vijf uur durend gevecht na aanval Boko Haram op leger Tsjaad",
-    "Ukraine accuses Russia of firing North Korean missiles at Kyiv power plant",
-    "Missile debris kills two women in Riyadh as Yemen fighting intensifies",
+    "Halal butchery in France faces online Islamophobic attacks",
     "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
     "At least 14 elderly people killed in retirement home fire in Brazil",
-    "US lawmakers increasingly warn Trump against taking military action in Cuba",
+    "Poland and Finland report new Russian military airspace violations",
+    "Hezbollah's top military commander targeted in air strike, Israel says",
     "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
-    "Opnieuw mensen verdrukt in Nigeria, slachtoffers wilden gratis eten ophalen",
-    "Hevige sneeuwval Oostenrijk leidt tot verhoogd lawinegevaar en afgesloten wegen"
+    "Franse judobroers verrichten heldendaad door skiër uit lawine te redden"
   ]
 }
