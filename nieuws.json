@@ -1,74 +1,83 @@
 {
-  "bijgewerkt": "31 Dec 2026 16:07 UTC",
+  "bijgewerkt": "31 Dec 2026 22:31 UTC",
   "artikelen": [
     {
       "titel": "Ethiopië beschuldigt Sudan van aanval op grensdorp met burgerslachtoffers",
       "beschrijving": "In de grensregio tussen Ethiopië en Sudan zijn opnieuw dodelijke beschietingen gemeld. De Ethiopische regering beschuldigt het Sudanese regeringsleger ervan een Ethiopisch dorp te hebben aangevallen. Daarbij zouden talloze burgerslachtoffers zijn gevallen. De Sudanese autoriteiten doen de aantijgingen af als onzin. De militaire spanningen tussen de twee buurlanden zijn recent hoog opgelopen. Er zi",
       "url": "https://nos.nl/l/2645982",
-      "datum": "5 uur geleden",
+      "datum": "11 uur geleden",
       "regio": "Afrika",
       "urgentie": "hoog",
       "bron": "NOS"
     },
     {
-      "titel": "Iraq to Sudan: 27 Al Jazeera journalists killed since 1996",
-      "beschrijving": "Iraq to Sudan: 27 Al Jazeera journalists killed since 1996",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/iraq-to-sudan-27-al-jazeera-journalists-killed-since-1996?traffic_source=rss",
-      "datum": "2 uur geleden",
-      "regio": "Wereld",
-      "urgentie": "hoog",
-      "bron": "Al Jazeera"
-    },
-    {
-      "titel": "Dozens killed after avalanche buries village in Kashmir",
-      "beschrijving": "At least 65 people have been killed after an avalanche buried a remote village in Kashmir’s Gurez Valley.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/dozens-killed-after-avalanche-buries-village-in-kashmir?traffic_source=rss",
-      "datum": "2 uur geleden",
-      "regio": "Wereld",
-      "urgentie": "hoog",
-      "bron": "Al Jazeera"
-    },
-    {
-      "titel": "Yemeni parties demand UN action after Houthi attack kills two in Taiz",
-      "beschrijving": "Political bloc says Houthi attack hit residential areas in besieged Taiz, killing two and wounding at least 47.",
-      "url": "https://www.aljazeera.com/news/2026/12/31/yemeni-parties-demand-un-action-after-houthi-attack-kills-two-in-taiz?traffic_source=rss",
-      "datum": "3 uur geleden",
-      "regio": "Wereld",
-      "urgentie": "hoog",
-      "bron": "Al Jazeera"
-    },
-    {
-      "titel": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
-      "beschrijving": "Al-Tayeb Hassan died in an attack on a hotel, Al Jazeera says, amid reports of multiple explosions across Gedaref city.",
-      "url": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss",
-      "datum": "5 uur geleden",
-      "regio": "Wereld",
-      "urgentie": "hoog",
-      "bron": "BBC World"
-    },
-    {
-      "titel": "Woolworths says cyber-attack cost the Australian supermarket giant $647m",
-      "beschrijving": "The retailer shut down its website earlier this month after hackers gained access to its systems.",
-      "url": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss",
-      "datum": "14 uur geleden",
-      "regio": "Wereld",
-      "urgentie": "hoog",
-      "bron": "BBC World"
-    },
-    {
-      "titel": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire under way",
-      "beschrijving": "A teenager was killed by a Russian drone in the Ukrainian city of Kharkiv on the first day of the 48-hour truce, the mayor said.",
-      "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+      "titel": "UN Condemns drone strike that killed Al Jazeera cameraman in Sudan",
+      "beschrijving": "UN spokesperson Stephane Dujarric condemned a drone strike on a hotel in Sudan that killed Al Jazeera cameraman",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/un-condemns-drone-strike-that-killed-al-jazeera-cameraman-in-sudan?traffic_source=rss",
       "datum": "1 uur geleden",
+      "regio": "Wereld",
+      "urgentie": "hoog",
+      "bron": "Al Jazeera"
+    },
+    {
+      "titel": "Pakistan says 23 soldiers, 45 fighters killed in two provinces",
+      "beschrijving": "Eighteen soldiers died in a drone attack on a security post in Balochistan near the Afghan border, military says.",
+      "url": "https://www.aljazeera.com/news/2026/12/31/pakistan-says-23-soldiers-45-fighters-killed-in-two-provinces?traffic_source=rss",
+      "datum": "1 uur geleden",
+      "regio": "Wereld",
+      "urgentie": "hoog",
+      "bron": "Al Jazeera"
+    },
+    {
+      "titel": "Colombian president warns of ‘intensified offensive’ after new drone attack",
+      "beschrijving": "President Abelardo de la Espriella said two soldiers were killed by an armed faction linked to FARC splinter group.",
+      "url": "https://www.aljazeera.com/news/2026/12/31/colombian-president-warns-of-intensified-offensive-after-new-drone-attack?traffic_source=rss",
+      "datum": "1 uur geleden",
+      "regio": "Wereld",
+      "urgentie": "hoog",
+      "bron": "Al Jazeera"
+    },
+    {
+      "titel": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
+      "beschrijving": "The 48-hour truce appears to be largely holding despite claims of violations from both sides, as Ukraine says three people were killed in the first day.",
+      "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+      "datum": "2 uur geleden",
       "regio": "Oekraïne",
       "urgentie": "midden",
       "bron": "BBC World"
     },
     {
+      "titel": "Skiongeluk in Oostenrijk eist leven van 14-jarige Nederlandse jongen",
+      "beschrijving": "Een 14-jarige Nederlandse jongen is overleden aan de gevolgen van een skiongeluk in de Oostenrijkse deelstaat Tirol. Dat meldt de politie van Tirol. Het ongeluk gebeurde gisterochtend rond 09.20 uur in het skigebied Fiss-Ladis. De jongen was aan het skiën op een zwarte piste, samen met zijn moeder en vrienden. Volgens de Oostenrijkse politie ging de jongen waarschijnlijk te snel op de steile helli",
+      "url": "https://nos.nl/l/2646034",
+      "datum": "1 uur geleden",
+      "regio": "Wereld",
+      "urgentie": "laag",
+      "bron": "NOS"
+    },
+    {
+      "titel": "Iconische 'Marlboro-man' Peter Walker overleden",
+      "beschrijving": "Peter Walker, die in de jaren 50 het boegbeeld werd van de Marlboro-sigaretten, is overleden. Hij is 99 jaar geworden. De reclame met de zogenoemde 'Marlboro-man' werd iconisch en zette het merk op de kaart als dé sigaret voor de echte man. Gekleed als cowboy en gezeten op een paard moest Walker met zijn toegeknepen blik het merk een masculiener imago geven. Als ware hij Lucky Luke keek hij uit ov",
+      "url": "https://nos.nl/l/2646030",
+      "datum": "3 uur geleden",
+      "regio": "Wereld",
+      "urgentie": "laag",
+      "bron": "NOS"
+    },
+    {
+      "titel": "Dodental na lawine in Kashmir naar 65, reddingsoperatie verloopt stroef",
+      "beschrijving": "Het dodental van de lawine in het Indiase deel van Kashmir is opgelopen naar 65, melden de Indiase autoriteiten. Nog altijd worden veel mensen vermist, al worden geen aantallen meer genoemd. Vanochtend was er nog sprake van tientallen vermisten. Het dorpje Gund Gul Sheikh in de Gurez-vallei in de Himalaya is volgens berichten het hardst getroffen. Hoogstwaarschijnlijk werd het dorpje twee of drie ",
+      "url": "https://nos.nl/l/2646022",
+      "datum": "6 uur geleden",
+      "regio": "Wereld",
+      "urgentie": "laag",
+      "bron": "NOS"
+    },
+    {
       "titel": "Russische oorlogskas loopt EU-miljarden mis na importverbod op vloeibaar gas",
       "beschrijving": "Vanaf morgen mogen EU-landen geen vloeibaar gas (lng) meer importeren vanuit Rusland, bijna vijf jaar na de grootschalige Russische inval in Oekraïne. De stap maakt EU-landen, die dit jaar nog voor miljarden euro's Russisch gas kochten, afhankelijker van de Verenigde Staten. De Oekraïense Valeria Izjyk lobbyt al enige tijd in Brussel voor maatregelen als deze. Ze is het er dan ook mee eens. \"Het s",
       "url": "https://nos.nl/l/2646011",
-      "datum": "55 min geleden",
+      "datum": "7 uur geleden",
       "regio": "Oekraïne",
       "urgentie": "laag",
       "bron": "NOS"
@@ -77,16 +86,16 @@
       "titel": "Australische supermarktketen loopt honderden miljoenen aan omzet mis door hack",
       "beschrijving": "De grootste supermarktketen van Australië, Woolworths, zegt vanwege de gevolgen van een cyberaanval een enorm bedrag aan omzet te zijn misgelopen tijdens een van de drukste periodes van het jaar. Begin deze maand verschaften cybercriminelen zich meermaals toegang tot de systemen van de keten, iets waar klanten nog altijd last van ondervinden. Woolworths haalde daarop zijn website offline. Daarnaas",
       "url": "https://nos.nl/l/2646010",
-      "datum": "59 min geleden",
+      "datum": "7 uur geleden",
       "regio": "Wereld",
       "urgentie": "laag",
       "bron": "NOS"
     },
     {
       "titel": "Vierde besmetting vastgesteld bij uitbraak MERS-virus in China",
-      "beschrijving": "Na drie recente besmettingen is in China nu nog een besmetting met het MERS-virus vastgesteld. De persoon is positief getest, maar vertoont geen symptomen. De Wereldgezondheidsorganisatie (WHO) meldt dat in een update over de uitbraak in de Chinese regio Xinjiang. Het totale aantal vastgestelde besmettingen staat nu op vier. De nieuwe patiënt behoort tot het huishouden van een andere patiënt. Net ",
+      "beschrijving": "Na drie recente besmettingen is in China nu nog een besmetting met het MERS-virus vastgesteld. De persoon is positief getest, maar vertoont geen symptomen. De Wereldgezondheidsorganisatie (WHO) meldt dat in een update over de uitbraak in de Chinese regio Xinjiang. Het totale aantal vastgestelde besmettingen met het Middle East Respiratory Syndrome staat nu op vier. De nieuwe patiënt behoort tot he",
       "url": "https://nos.nl/l/2646009",
-      "datum": "1 uur geleden",
+      "datum": "7 uur geleden",
       "regio": "China/Taiwan",
       "urgentie": "laag",
       "bron": "NOS"
@@ -95,7 +104,7 @@
       "titel": "Tienduizenden veenomaden moeten van regering in Niger dit jaar nog het land uit",
       "beschrijving": "In het West-Afrikaanse Niger hebben tienduizenden Arabische nomaden de afgelopen tijd gedwongen het land verlaten. De regering verdenkt de Mahamid-Arabieren van het steunen van jihadistische groeperingen en geeft ze tot vandaag de tijd om te vertrekken. De vluchtelingen gaan vooral naar de buurlanden Nigeria en Tsjaad, waar ze in kampen belanden. De Mahamid vormen een nomadische etnische groep die",
       "url": "https://nos.nl/l/2646008",
-      "datum": "1 uur geleden",
+      "datum": "7 uur geleden",
       "regio": "Wereld",
       "urgentie": "laag",
       "bron": "NOS"
@@ -104,7 +113,7 @@
       "titel": "Brits gezin mag geen dieren meer houden na verwaarlozen van ruim tachtig honden",
       "beschrijving": "Een Brits gezin heeft een levenslang verbod op het houden van dieren gekregen, na het verwaarlozen van ruim tachtig honden en twee katten. De dieren leefden in vieze omstandigheden en hadden te weinig voedsel en water. Sommige honden hadden geïnfecteerde wonden. Eén hond had een onbehandelde gebroken poot. De rechter oordeelde gisteren dat het echtpaar, Delphine (60) en David (61) Parkes, en hun 2",
       "url": "https://nos.nl/l/2646003",
-      "datum": "2 uur geleden",
+      "datum": "8 uur geleden",
       "regio": "Wereld",
       "urgentie": "laag",
       "bron": "NOS"
@@ -113,85 +122,67 @@
       "titel": "Trump ondertekent wet die Chinese auto's tot minstens 2042 in de ban doet",
       "beschrijving": "President Trump heeft een wet ondertekend die de import en verkoop van Chinese auto's in de VS tot 2042 verbiedt. Naast deze wet voor personenauto's, wordt een verbod op de import van zware vrachtwagens en bussen uit China verlengd tot 2032. Congresleden maakten zich zorgen dat de auto-import uit China een bedreiging zou kunnen vormen voor de werkgelegenheid in de VS. Als Chinese autofabrikanten e",
       "url": "https://nos.nl/l/2645991",
-      "datum": "3 uur geleden",
+      "datum": "9 uur geleden",
       "regio": "China/Taiwan",
       "urgentie": "laag",
       "bron": "NOS"
     },
     {
-      "titel": "Man schiet Roma meisje (9) dood in Hongarije, had mogelijk racistisch motief",
-      "beschrijving": "In het westen van Hongarije is gisteravond een 9-jarig meisje doodgeschoten. Het slachtoffer was volgens premier Magyar afkomstig uit de Roma gemeenschap, de grootste etnische minderheid van het land. Een 56-jarige man is opgepakt als verdachte. Magyar zegt op sociale media dat de schutter mogelijk een racistisch motief had. De 56-jarige zou voorafgaand aan de schietpartij racistische bedreigingen",
-      "url": "https://nos.nl/l/2645966",
-      "datum": "7 uur geleden",
-      "regio": "Wereld",
-      "urgentie": "laag",
-      "bron": "NOS"
-    },
-    {
-      "titel": "Zeker 28 doden en tientallen vermisten in Indiaas dorp na lawine",
-      "beschrijving": "In een dorp in het Indiase deel van Kashmir zijn na een lawine de lichamen van 28 mensen geborgen. Tientallen mensen worden nog vermist, zeggen de lokale autoriteiten. In het afgelegen dorp Sheikh bij de grens met Pakistan zijn huizen bedolven onder de sneeuw. Er is weinig hoop dat er nog overlevenden worden gevonden. In het Himalayagebied is de afgelopen dagen veel sneeuw gevallen. In Noord-India",
-      "url": "https://nos.nl/l/2645960",
-      "datum": "7 uur geleden",
-      "regio": "Wereld",
-      "urgentie": "laag",
-      "bron": "NOS"
-    },
-    {
-      "titel": "Bus met toeristen stort in ravijn in Turkije, 23 doden",
-      "beschrijving": "Bij een busongeluk in het oosten van Turkije zijn 23 mensen om het leven gekomen. De bus met toeristen raakte in de provincie Erzurum van de weg en stortte zo'n 50 meter naar beneden in een ravijn: Zeker 25 inzittenden zijn gewond geraakt. De Turkse minister van Binnenlandse Zaken, Mustafa Çiftçi, spreekt op X van 23 omgekomen landgenoten. Of alle slachtoffers de Turkse nationaliteit hebben, is ni",
-      "url": "https://nos.nl/l/2645949",
-      "datum": "8 uur geleden",
-      "regio": "Midden-Oosten",
-      "urgentie": "laag",
-      "bron": "NOS"
-    },
-    {
-      "titel": "MSF France president calls Israel’s UNICEF board seat ‘unacceptable’",
-      "beschrijving": "Isabelle Defourny says the appointment contradicts the UN&#039;s mission, as Israel prepares to begin yearlong term.",
-      "url": "https://www.aljazeera.com/news/2026/12/31/msf-france-president-calls-israels-unicef-board-seat-unacceptable?traffic_source=rss",
-      "datum": "18 min geleden",
+      "titel": "‘Nothing changed’ in Israeli violations of Palestinian rights in 2026: UN",
+      "beschrijving": "Rights office says killings, displacement and annexation of Palestinian land persisted through December with impunity.",
+      "url": "https://www.aljazeera.com/news/2026/12/31/nothing-changed-in-israeli-violations-of-palestinian-rights-in-2026-un?traffic_source=rss",
+      "datum": "3 uur geleden",
       "regio": "Gaza/Israël",
       "urgentie": "laag",
       "bron": "Al Jazeera"
     },
     {
-      "titel": "Palestinian-American detained by Israel on hunger strike, says family",
-      "beschrijving": "Hatem Mohtaseb&#039;s family have had no contact with him since Sunday and say they have been left in the dark.",
-      "url": "https://www.aljazeera.com/news/2026/12/31/palestinian-american-detained-by-israel-on-hunger-strike-says-family?traffic_source=rss",
-      "datum": "22 min geleden",
-      "regio": "Gaza/Israël",
-      "urgentie": "laag",
-      "bron": "Al Jazeera"
-    },
-    {
-      "titel": "Why was JD Vance missing when Trump announced the Cuba strikes?",
-      "beschrijving": "Trump, Rubio and Hegseth have all defended Monday&#039;s attack, but the vice president has stayed out of public view.",
-      "url": "https://www.aljazeera.com/news/2026/12/31/why-was-jd-vance-missing-when-trump-announced-the-cuba-strikes?traffic_source=rss",
-      "datum": "2 uur geleden",
-      "regio": "VS",
-      "urgentie": "laag",
-      "bron": "Al Jazeera"
-    },
-    {
-      "titel": "‘I just want it to end’: Cubans reflect on the US strikes in Havana",
-      "beschrijving": "Residents in Havana&#039;s Casablanca neighbourhood say they were terrified by Monday&#039;s US bombing campaign at a nearby site.",
-      "url": "https://www.aljazeera.com/features/longform/2026/12/31/i-just-want-it-to-end-cubans-reflect-on-the-us-strikes-in-havana?traffic_source=rss",
-      "datum": "2 uur geleden",
+      "titel": "Could the war in Sudan spread beyond its borders?",
+      "beschrijving": "Tensions between Khartoum and Addis Ababa are surging.",
+      "url": "https://www.aljazeera.com/video/inside-story/2026/12/31/could-the-war-in-sudan-spread-beyond-its-borders?traffic_source=rss",
+      "datum": "3 uur geleden",
       "regio": "Wereld",
       "urgentie": "laag",
       "bron": "Al Jazeera"
+    },
+    {
+      "titel": "'The toughest year for Cubans' - BBC reports from Havana",
+      "beschrijving": "The BBC's Will Grant reports from the streets of Havana, Cuba, where tensions remain high following US strikes.",
+      "url": "https://www.bbc.co.uk/news/videos/crx22yjz8q5eo?at_medium=RSS&at_campaign=rss",
+      "datum": "1 uur geleden",
+      "regio": "Wereld",
+      "urgentie": "laag",
+      "bron": "BBC World"
+    },
+    {
+      "titel": "Trump says US working to get stranded Americans out of Cuba",
+      "beschrijving": "The US president said he had been briefed on Israeli intelligence that Cuba could target his Florida estate - though Israel's former prime minister has denied knowledge of this.",
+      "url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
+      "datum": "44 min geleden",
+      "regio": "Gaza/Israël",
+      "urgentie": "laag",
+      "bron": "BBC World"
+    },
+    {
+      "titel": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
+      "beschrijving": "Oil prices jump more than 6% on the reports that the US president discussed resuming major combat operations at a meeting on Wednesday.",
+      "url": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss",
+      "datum": "9 uur geleden",
+      "regio": "Iran",
+      "urgentie": "laag",
+      "bron": "BBC World"
     }
   ],
   "ticker": [
     "Ethiopië beschuldigt Sudan van aanval op grensdorp met burgerslachtoffers",
-    "Iraq to Sudan: 27 Al Jazeera journalists killed since 1996",
-    "Dozens killed after avalanche buries village in Kashmir",
-    "Yemeni parties demand UN action after Houthi attack kills two in Taiz",
-    "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
-    "Woolworths says cyber-attack cost the Australian supermarket giant $647m",
-    "Russia and Ukraine swap hundreds more prisoners as new year ceasefire under way",
+    "UN Condemns drone strike that killed Al Jazeera cameraman in Sudan",
+    "Pakistan says 23 soldiers, 45 fighters killed in two provinces",
+    "Colombian president warns of ‘intensified offensive’ after new drone attack",
+    "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
+    "Skiongeluk in Oostenrijk eist leven van 14-jarige Nederlandse jongen",
+    "Iconische 'Marlboro-man' Peter Walker overleden",
+    "Dodental na lawine in Kashmir naar 65, reddingsoperatie verloopt stroef",
     "Russische oorlogskas loopt EU-miljarden mis na importverbod op vloeibaar gas",
-    "Australische supermarktketen loopt honderden miljoenen aan omzet mis door hack",
-    "Vierde besmetting vastgesteld bij uitbraak MERS-virus in China"
+    "Australische supermarktketen loopt honderden miljoenen aan omzet mis door hack"
   ]
 }
