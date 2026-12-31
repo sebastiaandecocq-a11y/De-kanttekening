@@ -1,83 +1,92 @@
 {
-  "bijgewerkt": "31 Dec 2026 00:56 UTC",
+  "bijgewerkt": "31 Dec 2026 07:48 UTC",
   "artikelen": [
     {
       "titel": "Duitsland verdenkt twee Letten van voorbereiden aanslag op defensiebedrijf",
       "beschrijving": "Het Openbaar Ministerie (OM) in Duitsland verdenkt twee Letten van het voorbereiden van een aanslag op een defensiebedrijf in opdracht van Rusland. Dat bedrijf maakt onderdelen voor onderscheppingsdrones die door de legers van de NAVO en het Oekraïense leger worden gebruikt. De mannen (26 en 34 jaar) zouden via een tussenpersoon opdracht hebben gekregen om bij het bedrijf brand te stichten. Ze wer",
       "url": "https://nos.nl/l/2645907",
-      "datum": "6 uur geleden",
+      "datum": "13 uur geleden",
       "regio": "Oekraïne",
       "urgentie": "hoog",
       "bron": "NOS"
     },
     {
-      "titel": "Israeli president condemns racism after attacks on Palestinian citizens",
-      "beschrijving": "Herzog tells Palestinian citizens of Israel that there is ‘zero tolerance’ for racism in any form.",
-      "url": "https://www.aljazeera.com/news/2026/12/30/israeli-president-condemns-racism-after-attacks-on-palestinian-citizens?traffic_source=rss",
-      "datum": "1 uur geleden",
+      "titel": "Israel killed one Palestinian every six hours in 2026, B’Tselem says",
+      "beschrijving": "Israeli rights group documents 1,535 Palestinian deaths as demolitions in the occupied West Bank hit a 20-year high.",
+      "url": "https://www.aljazeera.com/news/2026/12/31/israel-killed-one-palestinian-every-six-hours-in-2026-btselem-says?traffic_source=rss",
+      "datum": "59 min geleden",
       "regio": "Gaza/Israël",
       "urgentie": "hoog",
       "bron": "Al Jazeera"
     },
     {
-      "titel": "How are Cubans reacting to the US attack on Havana?",
-      "beschrijving": "Cuban leaders rally against US attacks, call for unity as uncertainty lingers over capital.",
-      "url": "https://www.aljazeera.com/news-analysis/2026/12/30/how-are-cubans-reacting-to-the-us-attack-on-havana?traffic_source=rss",
-      "datum": "2 uur geleden",
-      "regio": "Wereld",
-      "urgentie": "hoog",
-      "bron": "Al Jazeera"
-    },
-    {
-      "titel": "Sudan presents UN with evidence of drone attacks from Ethiopia",
-      "beschrijving": "Sudan&#039;s foreign minister has accused Ethiopia of allowing its territory to be used for attacks.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/30-12-clip-sudan-accuses-ethiopia-rsf-attacks?traffic_source=rss",
-      "datum": "3 uur geleden",
-      "regio": "Wereld",
-      "urgentie": "hoog",
-      "bron": "Al Jazeera"
-    },
-    {
-      "titel": "Analysis: Vance and Rubio navigate 2028 election tightrope after Cuba attack",
-      "beschrijving": "The two potential presidential contenders have to balance Trump’s legacy-defining ambitions with a frustrated Republican base.",
-      "url": "https://www.bbc.co.uk/news/articles/c9gkkg7pr32no?at_medium=RSS&at_campaign=rss",
-      "datum": "6 uur geleden",
-      "regio": "VS",
-      "urgentie": "hoog",
-      "bron": "BBC World"
-    },
-    {
-      "titel": "Bonding at Bite Club: The shark attack survivor group you hope to never join",
-      "beschrijving": "Dave Pearson founded the unusual club 15 years ago after finding it difficult to cope with his experience.",
-      "url": "https://www.bbc.co.uk/news/articles/cmwy07x8xn96o?at_medium=RSS&at_campaign=rss",
+      "titel": "Woolworths says cyber-attack cost the Australian supermarket giant $647m",
+      "beschrijving": "The retailer shut down its website earlier this month after hackers gained access to its systems.",
+      "url": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss",
       "datum": "5 uur geleden",
       "regio": "Wereld",
       "urgentie": "hoog",
       "bron": "BBC World"
     },
     {
-      "titel": "‘A sad, sick joke’: Schumer picks pro-Israel Fetterman for top Senate panel",
-      "beschrijving": "The Democrat&#039;s appointment to the Foreign Relations Committee highlights party divisions over Israel and Gaza.",
-      "url": "https://www.aljazeera.com/news/2026/12/30/a-sad-sick-joke-schumer-picks-pro-israel-fetterman-for-top-senate-panel?traffic_source=rss",
-      "datum": "3 uur geleden",
-      "regio": "Gaza/Israël",
-      "urgentie": "midden",
-      "bron": "Al Jazeera"
+      "titel": "Analysis: Vance and Rubio navigate 2028 election tightrope after Cuba attack",
+      "beschrijving": "The two potential presidential contenders have to balance Trump’s legacy-defining ambitions with a frustrated Republican base.",
+      "url": "https://www.bbc.co.uk/news/articles/c9gkkg7pr32no?at_medium=RSS&at_campaign=rss",
+      "datum": "12 uur geleden",
+      "regio": "VS",
+      "urgentie": "hoog",
+      "bron": "BBC World"
     },
     {
-      "titel": "Second 48-hour ceasefire between Ukraine and Russia takes effect",
-      "beschrijving": "The New Year truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides.",
+      "titel": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
+      "beschrijving": "Al-Tayeb Hassan died in an attack on a hotel, Al Jazeera says, amid reports of multiple explosions across Gedaref city.",
+      "url": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss",
+      "datum": "1 uur geleden",
+      "regio": "Wereld",
+      "urgentie": "hoog",
+      "bron": "BBC World"
+    },
+    {
+      "titel": "New year ceasefire between Russia and Ukraine appears to be holding",
+      "beschrijving": "The truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides.",
       "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
-      "datum": "3 uur geleden",
+      "datum": "58 min geleden",
       "regio": "Oekraïne",
       "urgentie": "midden",
       "bron": "BBC World"
     },
     {
+      "titel": "Bus met toeristen stort in ravijn in Turkije, 23 doden",
+      "beschrijving": "Bij een busongeluk in het oosten van Turkije zijn 23 mensen om het leven gekomen. De bus met toeristen raakte in de provincie Erzurum van de weg en stortte zo'n 50 meter naar beneden in een ravijn. Zeker 25 inzittenden zijn gewond geraakt. De Turkse minister van Binnenlandse Zaken, Mustafa Çiftçi, spreekt op X van 23 omgekomen landgenoten. Of alle slachtoffers de Turkse nationaliteit hebben, is ni",
+      "url": "https://nos.nl/l/2645949",
+      "datum": "16 min geleden",
+      "regio": "Midden-Oosten",
+      "urgentie": "laag",
+      "bron": "NOS"
+    },
+    {
+      "titel": "Wekdienst 31/12: Oudjaarsavond met vuurwerkverbod • Nieuwjaarsbestand Oekraïne ingegaan",
+      "beschrijving": "Goedemorgen! Het is vandaag oudjaarsdag en voor het eerst geldt een landelijk vuurwerkverbod voor consumenten. Het is ook de laatste dag waarop je kunt overstappen van zorgverzekering. Eerst het weer: Het is een mix van opklaringen en buien, met kans op hagel, onweer en windstoten. In de loop van de ochtend klaart het vanuit het westen op. In de middag weer buien met kans op onweer en hagel. Het w",
+      "url": "https://nos.nl/l/2645937",
+      "datum": "2 uur geleden",
+      "regio": "Oekraïne",
+      "urgentie": "laag",
+      "bron": "NOS"
+    },
+    {
+      "titel": "CNN: Cubaanse drones kunnen VS niet bereiken, blijkt uit recente CIA-analyse",
+      "beschrijving": "De Amerikaanse inlichtingendienst CIA zegt in een recente analyse dat Cuba's zelfgemaakte drones niet in staat zijn het Amerikaanse vasteland te bereiken. Dat meldt CNN op basis van drie ingewijden. Deze CIA-informatie van de afgelopen twee maanden gaat lijnrecht in tegen woorden van president Trump. Die stelde na de aanval op Cuba van maandag dat Cubaanse drones een direct gevaar vormden voor de ",
+      "url": "https://nos.nl/l/2645934",
+      "datum": "3 uur geleden",
+      "regio": "VS",
+      "urgentie": "laag",
+      "bron": "NOS"
+    },
+    {
       "titel": "Na de bommen op Cuba verlangt Little Havana naar 'Cuba Libre': 'Ik hoop het nog mee te maken'",
       "beschrijving": "Daags na de Amerikaanse aanvallen op faciliteiten in de haven van Havana is de vraag die Cubanen in Miami bezighoudt: hoe nu verder? Vrijwel alle Amerikaanse Cubanen zien het regime liever vandaag dan morgen vertrekken. Maar hoe, en tegen welke prijs, daarover zijn de meningen verdeeld. In Little Havana, hartje Miami, is het feest voorbij. Toeristen vullen de straten, maken foto's van de oudere Cu",
       "url": "https://nos.nl/l/2645930",
-      "datum": "2 uur geleden",
+      "datum": "9 uur geleden",
       "regio": "Wereld",
       "urgentie": "laag",
       "bron": "NOS"
@@ -86,7 +95,7 @@
       "titel": "Nieuw bestand tussen Rusland en Oekraïne ingegaan, na dag vol wapengekletter",
       "beschrijving": "Om 22.01 uur Nederlandse tijd is een nieuw bestand ingegaan in de oorlog tussen Rusland en Oekraïne. Het gaat om het tweede van de drie staakt-het-vurens waarover deze maand afspraken werden gemaakt. Het bestand duurt 48 uur, dus tot 22.01 uur op nieuwjaarsdag. Het is nog onduidelijk in hoeverre beide partijen zich gaan houden aan de afspraak om de wapens neer te leggen. Het vorige bestand, met Ke",
       "url": "https://nos.nl/l/2645921",
-      "datum": "3 uur geleden",
+      "datum": "10 uur geleden",
       "regio": "Oekraïne",
       "urgentie": "laag",
       "bron": "NOS"
@@ -95,7 +104,7 @@
       "titel": "Verdachte Leverkusen wilde flat laten instorten, verdenking uitgebreid tot achtvoudige moord",
       "beschrijving": "Het Openbaar Ministerie heeft de verdenking uitgebreid tegen een bewoner van de flat in Leverkusen die maandagnacht instortte. De 56-jarige man werd tot vandaag verdacht van het veroorzaken van een explosie met dodelijk gevolg. Hij wordt nu verdacht van het plegen van een achtvoudige moord. Bij het onderzoeken van de telefoons van de man zou zijn gebleken dat hij op zoek is geweest naar een manier",
       "url": "https://nos.nl/l/2645920",
-      "datum": "3 uur geleden",
+      "datum": "10 uur geleden",
       "regio": "Wereld",
       "urgentie": "laag",
       "bron": "NOS"
@@ -104,7 +113,7 @@
       "titel": "Saddam Haftar wil president worden van een verenigd Libië, maar die kans is klein",
       "beschrijving": "Het oosten van Libië heeft een nieuwe militair leider: Saddam Haftar. Vernoemd naar de oud-dictator van Irak, Saddam Hoessein, en telg uit de invloedrijke Haftar-familie, die al jaren de macht heeft in Oost-Libië. Saddam volgt zijn vader op, de 83-jarige Khalifa Haftar. Die nomineerde zijn jongste zoon om het leiderschap van hem over te nemen, waarmee de grip van de familie op Oost-Libië nog stevi",
       "url": "https://nos.nl/l/2645918",
-      "datum": "4 uur geleden",
+      "datum": "10 uur geleden",
       "regio": "Midden-Oosten",
       "urgentie": "laag",
       "bron": "NOS"
@@ -113,7 +122,7 @@
       "titel": "Moederbedrijf Snapchat schikt voor honderden miljoenen en past app aan voor minderjarigen",
       "beschrijving": "Techbedrijf Snap, bekend van het socialemediaplatform Snapchat, heeft een schikking getroffen met bijna veertig Amerikaanse staten die het bedrijf hadden aangeklaagd. Snap betaalt een bedrag van minstens 350 miljoen dollar en belooft om Snapchat veiliger te maken voor kinderen. In ruil laten de staten de zaak vallen. Snapchat draait vooral om het versturen van foto's en video's die na het openen d",
       "url": "https://nos.nl/l/2645912",
-      "datum": "5 uur geleden",
+      "datum": "12 uur geleden",
       "regio": "Wereld",
       "urgentie": "laag",
       "bron": "NOS"
@@ -122,76 +131,67 @@
       "titel": "Ierse activist Philomena Lee (93), die halve eeuw naar haar zoon zocht, overleden",
       "beschrijving": "Op 93-jarige leeftijd is de Ierse activist Philomena Lee overleden. Ze werd bekend door haar jarenlange, vergeefse zoektocht naar de zoon die ze moest afstaan toen hij 3 jaar was. Het was de inspiratie voor de voor vier Oscars genomineerde film Philomena uit 2013, waarin Judi Dench haar speelde. Lee beviel in 1952 op 19-jarige leeftijd van zoon Anthony. Haar familie stuurde hen naar een tehuis voo",
       "url": "https://nos.nl/l/2645902",
-      "datum": "7 uur geleden",
+      "datum": "14 uur geleden",
       "regio": "Wereld",
       "urgentie": "laag",
       "bron": "NOS"
     },
     {
-      "titel": "'Klanten uitmelken als koeien', CEO moederbedrijf Gucci zegt sorry om uitspraken",
-      "beschrijving": "De topman van het Franse luxeconcern Kering, moederbedrijf van Gucci, heeft zijn excuses aangeboden voor uitspraken over de klanten van het modemerk. In een uitgelekte video beschreef Luca de Meo klanten die meer dan tienduizenden euro's per jaar spenderen aan Gucci onder meer als \"gekke mensen\". In een nieuwe video op LinkedIn noemt hij de uitspraken die hij deed op een interne bijeenkomst op 4 d",
-      "url": "https://nos.nl/l/2645901",
-      "datum": "7 uur geleden",
-      "regio": "Wereld",
-      "urgentie": "laag",
-      "bron": "NOS"
-    },
-    {
-      "titel": "Nederlandse snowboarder (22) overleden in Oostenrijk",
-      "beschrijving": "Een Nederlandse snowboarder van 22 is in Oostenrijk om het leven gekomen. Hij was tijdens een afdaling van de piste afgeraakt en vervolgens tegen een boom gebotst. Daarbij liep hij een zware hoofdwond op. Volgens Oostenrijkse media was de man met zijn familie op vakantie. Zijn familie is opgevangen en heeft ondersteuning gekregen. Het ongeluk gebeurde in het skigebied Steinplatte, niet ver van de ",
-      "url": "https://nos.nl/l/2645900",
-      "datum": "7 uur geleden",
-      "regio": "Wereld",
-      "urgentie": "laag",
-      "bron": "NOS"
-    },
-    {
-      "titel": "Oekraïne en Rusland laten honderden krijgsgevangenen gaan voor nieuwjaarsbestand",
-      "beschrijving": "Aan de vooravond van een nieuwjaarsbestand hebben Oekraïne en Rusland opnieuw krijgsgevangenen uitgewisseld. Dat deden ze op de grens van Oekraïne en Belarus, een bondgenoot van Rusland. Beide landen droegen 350 gevangenen over. De afspraken over de gevangenenruil werden eerder deze maand gemaakt, na bemiddeling van de VS en de Verenigde Arabische Emiraten. Morgen vindt opnieuw een overdracht plaa",
-      "url": "https://nos.nl/l/2645899",
-      "datum": "7 uur geleden",
-      "regio": "Oekraïne",
-      "urgentie": "laag",
-      "bron": "NOS"
-    },
-    {
-      "titel": "Why does Gadarif matter in Sudan’s war?",
-      "beschrijving": "Its farms, grain reserves and border location give Gadarif major economic and military importance.",
-      "url": "https://www.aljazeera.com/news/2026/12/31/why-does-gadarif-matter-in-sudans-war?traffic_source=rss",
-      "datum": "49 min geleden",
+      "titel": "Who can hold the US accountable for the Havana strike?",
+      "beschrijving": "The UN must not allow a permanent member of the Security Council to use the veto as a licence for impunity.",
+      "url": "https://www.aljazeera.com/opinions/2026/12/31/who-can-hold-the-us-accountable-for-the-havana-strike?traffic_source=rss",
+      "datum": "23 min geleden",
       "regio": "Wereld",
       "urgentie": "laag",
       "bron": "Al Jazeera"
     },
     {
-      "titel": "Iran war live: More tankers catch fire after hitting Strait of Hormuz mines",
-      "beschrijving": "More tankers catch fire after hitting mines in the Strait of Hormuz as Trump prepares to meet his team on Iran combat.",
-      "url": "https://www.aljazeera.com/news/liveblog/2026/12/31/iran-war-live-more-tankers-catch-fire-after-hitting-strait-of-hormuz-mines?traffic_source=rss",
-      "datum": "55 min geleden",
-      "regio": "Iran",
+      "titel": "On the streets of Sudan, hopes of unity fade as war barrels into 2027",
+      "beschrijving": "Sudanese families want to return home, reopen businesses and get their children back to school.",
+      "url": "https://www.aljazeera.com/news/2026/12/31/on-the-streets-of-sudan-hopes-of-unity-fade-as-war-barrels-into-2027?traffic_source=rss",
+      "datum": "34 min geleden",
+      "regio": "Wereld",
       "urgentie": "laag",
       "bron": "Al Jazeera"
     },
     {
-      "titel": "Will the US strike on Cuba bolster China’s claim on Taiwan?",
-      "beschrijving": "Trump seems to have thrown his weight behind Beijing on the issue.",
-      "url": "https://www.aljazeera.com/video/inside-story/2026/12/30/will-the-us-strike-on-cuba-bolster-chinas-claim-on-taiwan?traffic_source=rss",
-      "datum": "3 uur geleden",
-      "regio": "China/Taiwan",
+      "titel": "Shamans in Peru urge peace, warn of natural disasters in 2027",
+      "beschrijving": "A group of Shamans in Peru called for peace particularly between the United States and Cuba.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/shamans-in-peru-urge-peace-warn-of-natural-disasters-in-2027?traffic_source=rss",
+      "datum": "40 min geleden",
+      "regio": "Wereld",
       "urgentie": "laag",
       "bron": "Al Jazeera"
+    },
+    {
+      "titel": "I study war for a living. Here’s why I’m hopeful about 2027",
+      "beschrijving": "The world is at war. But that’s not the whole story.",
+      "url": "https://www.aljazeera.com/opinions/2026/12/31/i-study-war-for-a-living-heres-why-im-hopeful-about-2027?traffic_source=rss",
+      "datum": "1 uur geleden",
+      "regio": "Wereld",
+      "urgentie": "laag",
+      "bron": "Al Jazeera"
+    },
+    {
+      "titel": "Bishop says more than 30 Christians beheaded in Mozambique",
+      "beschrijving": "The latest attacks have drawn condemnation from countries around the world.",
+      "url": "https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o?at_medium=RSS&at_campaign=rss",
+      "datum": "6 uur geleden",
+      "regio": "Wereld",
+      "urgentie": "laag",
+      "bron": "BBC World"
     }
   ],
   "ticker": [
     "Duitsland verdenkt twee Letten van voorbereiden aanslag op defensiebedrijf",
-    "Israeli president condemns racism after attacks on Palestinian citizens",
-    "How are Cubans reacting to the US attack on Havana?",
-    "Sudan presents UN with evidence of drone attacks from Ethiopia",
+    "Israel killed one Palestinian every six hours in 2026, B’Tselem says",
+    "Woolworths says cyber-attack cost the Australian supermarket giant $647m",
     "Analysis: Vance and Rubio navigate 2028 election tightrope after Cuba attack",
-    "Bonding at Bite Club: The shark attack survivor group you hope to never join",
-    "‘A sad, sick joke’: Schumer picks pro-Israel Fetterman for top Senate panel",
-    "Second 48-hour ceasefire between Ukraine and Russia takes effect",
-    "Na de bommen op Cuba verlangt Little Havana naar 'Cuba Libre': 'Ik hoop het nog mee te maken'",
-    "Nieuw bestand tussen Rusland en Oekraïne ingegaan, na dag vol wapengekletter"
+    "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
+    "New year ceasefire between Russia and Ukraine appears to be holding",
+    "Bus met toeristen stort in ravijn in Turkije, 23 doden",
+    "Wekdienst 31/12: Oudjaarsavond met vuurwerkverbod • Nieuwjaarsbestand Oekraïne ingegaan",
+    "CNN: Cubaanse drones kunnen VS niet bereiken, blijkt uit recente CIA-analyse",
+    "Na de bommen op Cuba verlangt Little Havana naar 'Cuba Libre': 'Ik hoop het nog mee te maken'"
   ]
 }
