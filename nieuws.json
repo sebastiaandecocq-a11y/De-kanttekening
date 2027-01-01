@@ -1,65 +1,110 @@
 {
-  "bijgewerkt": "01 Jan 2027 12:20 UTC",
+  "bijgewerkt": "01 Jan 2027 20:43 UTC",
   "artikelen": [
     {
-      "titel": "Zeker twaalf doden gemeld in Gaza door Israëlische aanvallen",
-      "beschrijving": "Bij Israëlische aanvallen op Gaza zijn volgens Palestijnse functionarissen zeker twaalf mensen gedood. Onder meer Gaza-Stad en het vluchtelingenkamp Nuseirat waren doelwit van luchtaanvallen. In Gaza-Stad kwamen zeker zeven mensen om het leven, allemaal van dezelfde familie. Volgens Al Jazeera zijn er ook twee kinderen onder de slachtoffers. In Nuseirat werd onder meer een voertuig getroffen door ",
+      "titel": "Dodelijkste aanvallen op Gaza sinds aantreden Eisenkot",
+      "beschrijving": "Het dodenaantal in Gaza na Israëlische aanvallen is gestegen naar twintig, zo melden Palestijnse bronnen. Daarmee is het de dodelijkste dag sinds Gadi Eisenkot op 10 december premier werd van Israël. De aanvallen waren verdeeld over de gehele Gazastrook. In Gaza-Stad kwamen zeker zeven mensen om het leven, allemaal van dezelfde familie. Volgens Al Jazeera zijn er ook twee kinderen onder de slachto",
       "url": "https://nos.nl/l/2646079",
-      "datum": "1 uur geleden",
+      "datum": "9 uur geleden",
       "regio": "Gaza/Israël",
       "urgentie": "hoog",
       "bron": "NOS"
     },
     {
-      "titel": "At least 4 killed in flash flooding on Indonesia’s Sulawesi",
-      "beschrijving": "Search and rescue teams continue looking for 13 missing residents, official says.",
-      "url": "https://www.aljazeera.com/news/2027/1/1/at-least-4-killed-in-flash-flooding-on-indonesias-sulawesi?traffic_source=rss",
-      "datum": "29 min geleden",
-      "regio": "Wereld",
+      "titel": "Two Palestinian children injured during Israeli settler attack in West Bank",
+      "beschrijving": "Palestine Red Crescent Society says small children sustained injuries after being pepper-sprayed by Israeli settlers.",
+      "url": "https://www.aljazeera.com/news/2027/1/1/two-palestinian-children-injured-during-israeli-settler-attack-in-west-bank?traffic_source=rss",
+      "datum": "3 uur geleden",
+      "regio": "Gaza/Israël",
       "urgentie": "hoog",
       "bron": "Al Jazeera"
     },
     {
-      "titel": "Ukraine reports six civilians killed during new year truce with Russia",
-      "beschrijving": "Fighting continued on parts of the front line, but the truce largely held for civilians in Ukrainian and Russian cities.",
-      "url": "https://www.aljazeera.com/news/2027/1/1/ukraine-reports-six-civilians-killed-during-new-year-truce-with-russia?traffic_source=rss",
-      "datum": "1 uur geleden",
-      "regio": "Oekraïne",
+      "titel": "Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say",
+      "beschrijving": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
+      "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
+      "datum": "34 min geleden",
+      "regio": "Gaza/Israël",
       "urgentie": "hoog",
-      "bron": "Al Jazeera"
-    },
-    {
-      "titel": "Cuba ready for ‘serious’ US talks after attack: What do Havana, Trump want?",
-      "beschrijving": "Cuba has stressed that the US should respect Havana&#039;s sovereignty and international law.",
-      "url": "https://www.aljazeera.com/news/2027/1/1/cuba-ready-for-serious-us-talks-after-attack-what-do-havana-trump-want?traffic_source=rss",
-      "datum": "1 uur geleden",
-      "regio": "VS",
-      "urgentie": "hoog",
-      "bron": "Al Jazeera"
-    },
-    {
-      "titel": "Why is Trump invoking a Cold War-era anti-communist law after Cuba attack?",
-      "beschrijving": "The Communist Control Act has rarely been used. Critics fear Trump might use it to target opponents on the left.",
-      "url": "https://www.aljazeera.com/news/2027/1/1/why-is-trump-invoking-a-cold-war-era-anti-communist-law-after-cuba-attack?traffic_source=rss",
-      "datum": "1 uur geleden",
-      "regio": "VS",
-      "urgentie": "hoog",
-      "bron": "Al Jazeera"
-    },
-    {
-      "titel": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
-      "beschrijving": "The 48-hour truce appears to be largely holding despite claims of violations from both sides, as Ukraine says three people were killed in the first day.",
-      "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
-      "datum": "16 uur geleden",
-      "regio": "Oekraïne",
-      "urgentie": "midden",
       "bron": "BBC World"
+    },
+    {
+      "titel": "Jaar na exit Maduro: oliedeals met VS, minder repressie, maar geen verkiezingen",
+      "beschrijving": "Voor Venezuela loopt een bewogen jaar ten einde. Dat begon met explosies in hoofdstad Caracas, in de vroege ochtend van 3 januari, de dag dat de VS president Maduro en zijn echtgenote ontvoerde naar New York. Een halfjaar later volgde een dubbele aardbeving met zeker 6500 doden tot gevolg. Hoe is het nu in Venezuela, waar de overgebleven regering van Maduro onder Amerikaanse druk allerlei concessi",
+      "url": "https://nos.nl/l/2646127",
+      "datum": "1 uur geleden",
+      "regio": "Wereld",
+      "urgentie": "midden",
+      "bron": "NOS"
+    },
+    {
+      "titel": "Venezuelan opposition leader Machado calls for protests demanding elections",
+      "beschrijving": "Maria Corina Machado is seeking to pressure the country&#039;s interim government to commit to a presidential vote.",
+      "url": "https://www.aljazeera.com/news/2027/1/1/venezuelan-opposition-leader-machado-calls-for-protests-demanding-elections?traffic_source=rss",
+      "datum": "1 uur geleden",
+      "regio": "Wereld",
+      "urgentie": "midden",
+      "bron": "Al Jazeera"
+    },
+    {
+      "titel": "Oekraïne en Rusland beschuldigen elkaar van schenden nieuwjaarsbestand",
+      "beschrijving": "Oekraïne en Rusland beschuldigen elkaar van het schenden van het tijdelijke bestand, dat tot 22.01 uur Nederlandse tijd op nieuwjaarsavond geldt. Het 48-urige bestand ging woensdag in. Sindsdien zouden er volgens de landen duizenden schendingen hebben plaatsgevonden, al zijn er geen meldingen over grootschalige luchtaanvallen. Het Oekraïense leger zegt dat er zes mensen zijn gedood en vijftien men",
+      "url": "https://nos.nl/l/2646129",
+      "datum": "35 min geleden",
+      "regio": "Oekraïne",
+      "urgentie": "laag",
+      "bron": "NOS"
+    },
+    {
+      "titel": "Kleurenfoto's teruggevonden van Opstand Warschau in 1944",
+      "beschrijving": "Een Pools museum heeft kleurenfoto's teruggevonden van de Poolse opstand in 1944 tegen de nazi-bezetters. Het Museum Opstand Warschau noemt het unieke afbeeldingen, omdat er tot nu toe alleen zwart-witbeelden bekend waren. Het gaat om 21 foto's die via een antiekverkoper bij het museum terechtkwamen. Het museum is van plan in mei een tentoonstelling te wijden aan de beelden. Als voorproefje daarva",
+      "url": "https://nos.nl/l/2646124",
+      "datum": "1 uur geleden",
+      "regio": "Wereld",
+      "urgentie": "laag",
+      "bron": "NOS"
+    },
+    {
+      "titel": "550.000 Franse huishoudens zonder stroom door storm Eric, vele bomen op spoor",
+      "beschrijving": "Frankrijk is in de ban van de eerste storm van het jaar: storm Eric. Als gevolg daarvan zitten 550.000 huishoudens zonder elektriciteit. De problemen spelen in regio's in het noordwesten en midden van het land, waaronder Bretagne, Normandië en de Bourgogne. Volgens de Franse spoorwegen zijn er 500 tot 700 bomen op sporen gevallen op verschillende plekken in het land. \"De eerste schattingen wijzen ",
+      "url": "https://nos.nl/l/2646111",
+      "datum": "3 uur geleden",
+      "regio": "Wereld",
+      "urgentie": "laag",
+      "bron": "NOS"
+    },
+    {
+      "titel": "Louie Pérez (73) van Los Lobos overleden, bekend van hit La Bamba",
+      "beschrijving": "Louie Pérez, een van de oprichters van de band Los Lobos, is op 73-jarige leeftijd overleden. Dat schrijft de band op de eigen website. Los Lobos scoorde hun grootste hit in 1987: La Bamba. In de verklaring van de band staat dat ze meer dan vijftig jaar een leven vol muziek, vriendschap, gelach en broederschap hebben gedeeld. De bandleden zeggen dat er geen woorden zijn om het verdriet uit te druk",
+      "url": "https://nos.nl/l/2646109",
+      "datum": "4 uur geleden",
+      "regio": "Wereld",
+      "urgentie": "laag",
+      "bron": "NOS"
+    },
+    {
+      "titel": "Mamdani één jaar burgemeester van New York, dit is de balans",
+      "beschrijving": "Een miljoen huurders halen opgelucht adem: hun huur mag twee jaar niet stijgen. Werkende ouders juichen om gratis kinderopvang voor 2-jarigen en maaltijdbezorgers vieren dat bezorgplatforms eindelijk worden aangepakt. Na een jaar is Zohran Mamdani nog steeds populair: zijn waardering is grotendeels op peil gebleven, iets wat nieuwe burgemeesters zelden lukt. Toch blijven er zorgen. Mamdani scoort ",
+      "url": "https://nos.nl/l/2646100",
+      "datum": "5 uur geleden",
+      "regio": "Wereld",
+      "urgentie": "laag",
+      "bron": "NOS"
+    },
+    {
+      "titel": "Istanbul begint het jaar met massale mars voor Gaza",
+      "beschrijving": "Terwijl een groot deel van Istanbul na het vieren van oud en nieuw nog in bed lag, kozen velen anderen om vroeg op te staan. De vissers maken op de beroemde Galatabrug op Nieuwjaarsdag plaats voor tienduizenden demonstranten met Turkse en Palestijnse vlaggen. Na het ochtendgebed kwamen zij bijeen op de brug om aandacht te vragen voor Gaza. Sommige arriveerden met de boot, anderen moesten flink wat",
+      "url": "https://nos.nl/l/2646099",
+      "datum": "5 uur geleden",
+      "regio": "Gaza/Israël",
+      "urgentie": "laag",
+      "bron": "NOS"
     },
     {
       "titel": "Jongetje na dagen gered uit sneeuw na lawine in Indiaas dorp Kashmir",
       "beschrijving": "In het Indiase deel van Kashmir is na een lawine een jongen van 6 of 7 jaar oud levend onder de sneeuw vandaan gehaald. Dat melden de lokale autoriteiten. Hij had meerdere dagen onder de sneeuw vastgezeten in de Gurez-vallei. Nadat hij was gered, was hij volgens lokale media in shock. De politie meldt dat er inmiddels 31 lichamen zijn geborgen. Volgens de laatste cijfers van het Indiase leger zijn",
       "url": "https://nos.nl/l/2646072",
-      "datum": "2 uur geleden",
+      "datum": "11 uur geleden",
       "regio": "Wereld",
       "urgentie": "laag",
       "bron": "NOS"
@@ -68,130 +113,85 @@
       "titel": "Hof Californië handhaaft doodstraf, voorstel om straffen om te zetten afgewezen",
       "beschrijving": "De doodstraffen van honderden gevangenen in Californië worden niet omgezet in levenslang. Het Hooggerechtshof van de staat heeft een verzoek van gouverneur Gavin Newsom afgewezen. Newsom kondigde begin november aan dat hij de doodstraffen van alle 548 terdoodveroordeelden in de Amerikaanse staat wil omzetten in levenslange gevangenisstraffen zonder uitzicht op vervroegde vrijlating. Voor 382 van h",
       "url": "https://nos.nl/l/2646066",
+      "datum": "12 uur geleden",
+      "regio": "Wereld",
+      "urgentie": "laag",
+      "bron": "NOS"
+    },
+    {
+      "titel": "Ethiopia’s PM accuses unnamed ‘external parties’ of exploiting Sudan war",
+      "beschrijving": "Khartoum has accused Ethiopia of attacking Sudan through the paramilitary RSF - an accusation Addis Ababa rejects.",
+      "url": "https://www.aljazeera.com/news/2027/1/1/ethiopias-pm-accuses-unnamed-external-parties-of-exploiting-sudan-war?traffic_source=rss",
+      "datum": "44 min geleden",
+      "regio": "VS",
+      "urgentie": "laag",
+      "bron": "Al Jazeera"
+    },
+    {
+      "titel": "Jerusalem Daily: Israeli army vehicle tries to run over journalists",
+      "beschrijving": "Jerusalem Daily: Israeli army vehicle tries to run over journalists",
+      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/jerusalem-daily-israeli-army-vehicle-tries-to-run-over-journalists?traffic_source=rss",
+      "datum": "1 uur geleden",
+      "regio": "Gaza/Israël",
+      "urgentie": "laag",
+      "bron": "Al Jazeera"
+    },
+    {
+      "titel": "Government accuses Houthis of shelling mosque in Yemen’s Taiz",
+      "beschrijving": "Yemen’s army says it has launched a counterattack in Mashraa and Hadnan, in the mountains overlooking Taiz.",
+      "url": "https://www.aljazeera.com/news/2027/1/1/government-accuses-houthis-of-shelling-mosque-in-yemens-taiz?traffic_source=rss",
+      "datum": "2 uur geleden",
+      "regio": "Wereld",
+      "urgentie": "laag",
+      "bron": "Al Jazeera"
+    },
+    {
+      "titel": "Cuba relying on China to develop drones, US intel assessment claims",
+      "beschrijving": "The new report reveals Havana&#039;s growing military ties with Beijing amid growing questions over the US attack.",
+      "url": "https://www.aljazeera.com/news/2027/1/1/cuba-relying-on-china-to-develop-drones-us-intel-assessment-claims-report?traffic_source=rss",
       "datum": "3 uur geleden",
-      "regio": "Wereld",
-      "urgentie": "laag",
-      "bron": "NOS"
-    },
-    {
-      "titel": "Wekdienst 1/1: Het nieuwe jaar is begonnen • Nieuwjaarsbrand Zwitserland wordt herdacht",
-      "beschrijving": "Goedemorgen! Het is 1 januari. Ondanks het vuurwerkverbod is Nederland vannacht knallend het nieuwe jaar ingegaan. De NOS wenst u een gelukkig 2027. Eerst het weer: Er is veel bewolking en vanuit het zuiden gaat het regenen. Het wordt 5 of 6 graden, maar in de regen wordt het enkele graden kouder en valt soms ook wat natte sneeuw. Er staat een matige tot krachtige zuidoostenwind. Later draait de w",
-      "url": "https://nos.nl/l/2646055",
-      "datum": "6 uur geleden",
-      "regio": "Wereld",
-      "urgentie": "laag",
-      "bron": "NOS"
-    },
-    {
-      "titel": "Nachtelijke herdenking in Crans-Montana, jaar na fatale cafébrand",
-      "beschrijving": "In het Zwitserse bergdorp Crans-Montana is stilgestaan bij de dodelijke cafébrand van een jaar geleden. Honderden overlevenden en nabestaanden waren afgekomen op de nachtelijke herdenking, kort na de jaarwisseling. In de nieuwjaarsnacht van 2026 kwamen 41 bezoekers van de bar Le Constellation om het leven toen brand uitbrak. Hun namen en foto's staan op een monument in het dorp. Bij de brand raakt",
-      "url": "https://nos.nl/l/2646049",
-      "datum": "9 uur geleden",
-      "regio": "Wereld",
-      "urgentie": "laag",
-      "bron": "NOS"
-    },
-    {
-      "titel": "Skiongeluk in Oostenrijk eist leven van 14-jarige Nederlandse jongen",
-      "beschrijving": "Een 14-jarige Nederlandse jongen is overleden aan de gevolgen van een skiongeluk in de Oostenrijkse deelstaat Tirol. Dat meldt de politie van Tirol. Het ongeluk gebeurde gisterochtend rond 09.20 uur in het skigebied Fiss-Ladis. De jongen was aan het skiën op een zwarte piste, samen met zijn moeder en vrienden. Volgens de Oostenrijkse politie ging de jongen waarschijnlijk te snel op de steile helli",
-      "url": "https://nos.nl/l/2646034",
-      "datum": "15 uur geleden",
-      "regio": "Wereld",
-      "urgentie": "laag",
-      "bron": "NOS"
-    },
-    {
-      "titel": "Iconische 'Marlboro-man' Peter Walker overleden",
-      "beschrijving": "Peter Walker, die in de jaren 50 het boegbeeld werd van de Marlboro-sigaretten, is overleden. Hij is 99 jaar geworden. De reclame met de zogenoemde 'Marlboro-man' werd iconisch en zette het merk op de kaart als dé sigaret voor de echte man. Gekleed als cowboy en gezeten op een paard moest Walker met zijn toegeknepen blik het merk een masculiener imago geven. Als ware hij Lucky Luke keek hij uit ov",
-      "url": "https://nos.nl/l/2646030",
-      "datum": "17 uur geleden",
-      "regio": "Wereld",
-      "urgentie": "laag",
-      "bron": "NOS"
-    },
-    {
-      "titel": "Dodental na lawine in Kashmir naar 65, reddingsoperatie verloopt stroef",
-      "beschrijving": "Het dodental van de lawine in het Indiase deel van Kashmir is opgelopen naar 65, melden de Indiase autoriteiten. Nog altijd worden veel mensen vermist, al worden geen aantallen meer genoemd. Vanochtend was er nog sprake van tientallen vermisten. Het dorpje Gund Gul Sheikh in de Gurez-vallei in de Himalaya is volgens berichten het hardst getroffen. Hoogstwaarschijnlijk werd het dorpje twee of drie ",
-      "url": "https://nos.nl/l/2646022",
-      "datum": "19 uur geleden",
-      "regio": "Wereld",
-      "urgentie": "laag",
-      "bron": "NOS"
-    },
-    {
-      "titel": "Russische oorlogskas loopt EU-miljarden mis na importverbod op vloeibaar gas",
-      "beschrijving": "Vanaf morgen mogen EU-landen geen vloeibaar gas (lng) meer importeren vanuit Rusland, bijna vijf jaar na de grootschalige Russische inval in Oekraïne. De stap maakt EU-landen, die dit jaar nog voor miljarden euro's Russisch gas kochten, afhankelijker van de Verenigde Staten. De Oekraïense Valeria Izjyk lobbyt al enige tijd in Brussel voor maatregelen als deze. Ze is het er dan ook mee eens. \"Het s",
-      "url": "https://nos.nl/l/2646011",
-      "datum": "21 uur geleden",
-      "regio": "Oekraïne",
-      "urgentie": "laag",
-      "bron": "NOS"
-    },
-    {
-      "titel": "Australische supermarktketen loopt honderden miljoenen aan omzet mis door hack",
-      "beschrijving": "De grootste supermarktketen van Australië, Woolworths, zegt vanwege de gevolgen van een cyberaanval een enorm bedrag aan omzet te zijn misgelopen tijdens een van de drukste periodes van het jaar. Begin deze maand verschaften cybercriminelen zich meermaals toegang tot de systemen van de keten, iets waar klanten nog altijd last van ondervinden. Woolworths haalde daarop zijn website offline. Daarnaas",
-      "url": "https://nos.nl/l/2646010",
-      "datum": "21 uur geleden",
-      "regio": "Wereld",
-      "urgentie": "laag",
-      "bron": "NOS"
-    },
-    {
-      "titel": "Indian-administered Kashmir mourns avalanche victims",
-      "beschrijving": "People in Indian-administered Kashmir have offered funeral prayers for victims of a devastating avalanche that killed at",
-      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/01-01-msv-gurez-avalanche-kashmir-rescue?traffic_source=rss",
-      "datum": "19 min geleden",
-      "regio": "Wereld",
-      "urgentie": "laag",
-      "bron": "Al Jazeera"
-    },
-    {
-      "titel": "Ethiopia’s elusive quest for regional hegemony",
-      "beschrijving": "Addis Ababa cannot credibly call for dialogue while actively supporting the forces waging war on Sudan.",
-      "url": "https://www.aljazeera.com/opinions/2027/1/1/ethiopias-elusive-quest-for-regional-hegemony?traffic_source=rss",
-      "datum": "20 min geleden",
-      "regio": "Wereld",
-      "urgentie": "laag",
-      "bron": "Al Jazeera"
-    },
-    {
-      "titel": "Mandarin-first in Xinjiang: What China’s new rules mean for Uighur language",
-      "beschrijving": "Latest such step by Beijing ends the Uighur language&#039;s equal status with Mandarin in Xinjiang.",
-      "url": "https://www.aljazeera.com/news/2027/1/1/mandarin-first-in-xinjiang-what-chinas-new-rules-mean-for-uighur-language?traffic_source=rss",
-      "datum": "31 min geleden",
       "regio": "China/Taiwan",
       "urgentie": "laag",
       "bron": "Al Jazeera"
     },
     {
-      "titel": "Stolen cars, lost livelihoods: Sudanese pledge to recover losses from war",
-      "beschrijving": "War-displaced owners face fraud and extortion while trying to recover stolen vehicles in Sudan.",
-      "url": "https://www.aljazeera.com/features/2027/1/1/stolen-cars-lost-livelihoods-sudanese-pledge-to-recover-losses-from-war?traffic_source=rss",
-      "datum": "1 uur geleden",
+      "titel": "New Year floods and landslides hit Indonesia",
+      "beschrijving": "Floods and landslides have affected at least six provinces in Indonesia, with at least five people killed",
+      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/new-year-floods-and-landslides-hit-indonesia?traffic_source=rss",
+      "datum": "3 uur geleden",
       "regio": "Wereld",
       "urgentie": "laag",
       "bron": "Al Jazeera"
     },
     {
-      "titel": "'Nothing imminent' planned against Iran, Trump says after reports he was weighing strikes",
-      "beschrijving": "President Trump accuses Iran of \"misbehaving\" after Tehran said it was \"locked and loaded\" to confront any new aggression.",
-      "url": "https://www.bbc.co.uk/news/articles/ckeqqr4qwpv7o?at_medium=RSS&at_campaign=rss",
-      "datum": "6 uur geleden",
-      "regio": "Iran",
+      "titel": "Inside Havana shipyard targeted by US strikes",
+      "beschrijving": "BBC correspondent Will Grant sees inside the destroyed Cuban military facility and naval shipyard, days after a US strike.",
+      "url": "https://www.bbc.co.uk/news/videos/c6pww7z5782ko?at_medium=RSS&at_campaign=rss",
+      "datum": "3 uur geleden",
+      "regio": "Wereld",
+      "urgentie": "laag",
+      "bron": "BBC World"
+    },
+    {
+      "titel": "Cuba says drones targeted in US strikes were for 'defensive' use",
+      "beschrijving": "The head of the military complex said it housed up to 30 aerial and 50 naval drones, none of which were intended for offensive use.",
+      "url": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo?at_medium=RSS&at_campaign=rss",
+      "datum": "2 uur geleden",
+      "regio": "Wereld",
       "urgentie": "laag",
       "bron": "BBC World"
     }
   ],
   "ticker": [
-    "Zeker twaalf doden gemeld in Gaza door Israëlische aanvallen",
-    "At least 4 killed in flash flooding on Indonesia’s Sulawesi",
-    "Ukraine reports six civilians killed during new year truce with Russia",
-    "Cuba ready for ‘serious’ US talks after attack: What do Havana, Trump want?",
-    "Why is Trump invoking a Cold War-era anti-communist law after Cuba attack?",
-    "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
-    "Jongetje na dagen gered uit sneeuw na lawine in Indiaas dorp Kashmir",
-    "Hof Californië handhaaft doodstraf, voorstel om straffen om te zetten afgewezen",
-    "Wekdienst 1/1: Het nieuwe jaar is begonnen • Nieuwjaarsbrand Zwitserland wordt herdacht",
-    "Nachtelijke herdenking in Crans-Montana, jaar na fatale cafébrand"
+    "Dodelijkste aanvallen op Gaza sinds aantreden Eisenkot",
+    "Two Palestinian children injured during Israeli settler attack in West Bank",
+    "Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say",
+    "Jaar na exit Maduro: oliedeals met VS, minder repressie, maar geen verkiezingen",
+    "Venezuelan opposition leader Machado calls for protests demanding elections",
+    "Oekraïne en Rusland beschuldigen elkaar van schenden nieuwjaarsbestand",
+    "Kleurenfoto's teruggevonden van Opstand Warschau in 1944",
+    "550.000 Franse huishoudens zonder stroom door storm Eric, vele bomen op spoor",
+    "Louie Pérez (73) van Los Lobos overleden, bekend van hit La Bamba",
+    "Mamdani één jaar burgemeester van New York, dit is de balans"
   ]
 }
