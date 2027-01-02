@@ -1,29 +1,29 @@
 {
-  "bijgewerkt": "01 Jan 2027 20:43 UTC",
+  "bijgewerkt": "02 Jan 2027 01:51 UTC",
   "artikelen": [
     {
-      "titel": "Dodelijkste aanvallen op Gaza sinds aantreden Eisenkot",
-      "beschrijving": "Het dodenaantal in Gaza na Israëlische aanvallen is gestegen naar twintig, zo melden Palestijnse bronnen. Daarmee is het de dodelijkste dag sinds Gadi Eisenkot op 10 december premier werd van Israël. De aanvallen waren verdeeld over de gehele Gazastrook. In Gaza-Stad kwamen zeker zeven mensen om het leven, allemaal van dezelfde familie. Volgens Al Jazeera zijn er ook twee kinderen onder de slachto",
-      "url": "https://nos.nl/l/2646079",
-      "datum": "9 uur geleden",
-      "regio": "Gaza/Israël",
+      "titel": "Missile alerts issued across Ukraine after New Year ceasefire ends",
+      "beschrijving": "Both Russia and Ukraine have accused each other of thousands of violations of the US-brokered ceasefire.",
+      "url": "https://www.aljazeera.com/news/2027/1/1/missile-alerts-issued-across-ukraine-after-new-year-ceasefire-ends?traffic_source=rss",
+      "datum": "2 uur geleden",
+      "regio": "Oekraïne",
       "urgentie": "hoog",
-      "bron": "NOS"
+      "bron": "Al Jazeera"
     },
     {
-      "titel": "Two Palestinian children injured during Israeli settler attack in West Bank",
-      "beschrijving": "Palestine Red Crescent Society says small children sustained injuries after being pepper-sprayed by Israeli settlers.",
-      "url": "https://www.aljazeera.com/news/2027/1/1/two-palestinian-children-injured-during-israeli-settler-attack-in-west-bank?traffic_source=rss",
-      "datum": "3 uur geleden",
+      "titel": "US and Israel launch joint attack on Iran, Tehran retaliates with missiles",
+      "beschrijving": "US President Donald Trump says &#039;the long wait is over&#039; as explosions are heard in Iran, Jerusalem and Tel Aviv.",
+      "url": "https://www.aljazeera.com/news/2027/1/1/explosions-heard-in-tehran-mashhad-and-other-iranian-cities?traffic_source=rss",
+      "datum": "2 uur geleden",
       "regio": "Gaza/Israël",
       "urgentie": "hoog",
       "bron": "Al Jazeera"
     },
     {
-      "titel": "Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say",
+      "titel": "Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say",
       "beschrijving": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
       "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
-      "datum": "34 min geleden",
+      "datum": "3 uur geleden",
       "regio": "Gaza/Israël",
       "urgentie": "hoog",
       "bron": "BBC World"
@@ -32,25 +32,43 @@
       "titel": "Jaar na exit Maduro: oliedeals met VS, minder repressie, maar geen verkiezingen",
       "beschrijving": "Voor Venezuela loopt een bewogen jaar ten einde. Dat begon met explosies in hoofdstad Caracas, in de vroege ochtend van 3 januari, de dag dat de VS president Maduro en zijn echtgenote ontvoerde naar New York. Een halfjaar later volgde een dubbele aardbeving met zeker 6500 doden tot gevolg. Hoe is het nu in Venezuela, waar de overgebleven regering van Maduro onder Amerikaanse druk allerlei concessi",
       "url": "https://nos.nl/l/2646127",
-      "datum": "1 uur geleden",
+      "datum": "6 uur geleden",
       "regio": "Wereld",
       "urgentie": "midden",
       "bron": "NOS"
     },
     {
-      "titel": "Venezuelan opposition leader Machado calls for protests demanding elections",
-      "beschrijving": "Maria Corina Machado is seeking to pressure the country&#039;s interim government to commit to a presidential vote.",
-      "url": "https://www.aljazeera.com/news/2027/1/1/venezuelan-opposition-leader-machado-calls-for-protests-demanding-elections?traffic_source=rss",
-      "datum": "1 uur geleden",
+      "titel": "VS en Israël vallen opnieuw Iran aan, explosies op meerdere plekken",
+      "beschrijving": "De Verenigde Staten en Israël hebben een nieuwe aanval uitgevoerd op Iran, meldt de Amerikaanse president Trump. Op verschillende plekken in Iran zijn explosies gehoord. Iraanse staatsmedia zeggen dat er ontploffingen waren in de hoofdstad Teheran en in Mashhad, de op een na grootste stad van Iran, in het noordoosten. Trump zegt dat Iran is aangevallen met raketten en drones. Hij spreekt van \"een ",
+      "url": "https://nos.nl/l/2646137",
+      "datum": "2 uur geleden",
+      "regio": "Iran",
+      "urgentie": "laag",
+      "bron": "NOS"
+    },
+    {
+      "titel": "Cuba geeft journalisten kijkje in aangevallen dronefabriek: 'Defensief bedoeld'",
+      "beschrijving": "Cuba heeft journalisten rondgeleid door de dronefabriek die deze week werd aangevallen door de VS. Het land gebruikte het bezoekje om te onderstrepen dat het wapentuig dat er gefabriceerd werd geen dreiging vormde voor de VS. \"Er was helemaal niets agressief of offensief aan\", benadrukte leidinggevende Lázaro Hernández Gómez van de Granma Militair-Industriële Onderneming bij Havana. \"Het zijn appa",
+      "url": "https://nos.nl/l/2646136",
+      "datum": "4 uur geleden",
       "regio": "Wereld",
-      "urgentie": "midden",
-      "bron": "Al Jazeera"
+      "urgentie": "laag",
+      "bron": "NOS"
+    },
+    {
+      "titel": "VK evacueert diplomaten uit Iran, geruchten over mogelijk nieuwe escalatie",
+      "beschrijving": "Het Britse ministerie van Buitenlandse Zaken heeft het personeel van de Britse ambassade in Iran teruggeroepen. Dat gebeurt vanwege de huidige \"veiligheidssituatie\". Verschillende nieuwssites hinten op een nieuwe escalatie in de Golfregio, vaak op basis van anonieme bronnen. De Amerikaanse nieuwssite Axios schrijft op basis van drie anonieme bronnen, onder wie twee Amerikaanse functionarissen, dat",
+      "url": "https://nos.nl/l/2646133",
+      "datum": "4 uur geleden",
+      "regio": "Iran",
+      "urgentie": "laag",
+      "bron": "NOS"
     },
     {
       "titel": "Oekraïne en Rusland beschuldigen elkaar van schenden nieuwjaarsbestand",
-      "beschrijving": "Oekraïne en Rusland beschuldigen elkaar van het schenden van het tijdelijke bestand, dat tot 22.01 uur Nederlandse tijd op nieuwjaarsavond geldt. Het 48-urige bestand ging woensdag in. Sindsdien zouden er volgens de landen duizenden schendingen hebben plaatsgevonden, al zijn er geen meldingen over grootschalige luchtaanvallen. Het Oekraïense leger zegt dat er zes mensen zijn gedood en vijftien men",
+      "beschrijving": "Oekraïne en Rusland beschuldigen elkaar van het schenden van het tijdelijke bestand, dat om 22.01 uur Nederlandse tijd op nieuwjaarsavond afliep. Meteen na het aflopen van het bestand meldden Oekraïense autoriteiten dat Rusland raketaanvallen uitvoert op de Oekraïense hoofdstad Kyiv. Ook andere gebieden in het noorden en midden van het land zouden bestookt worden. Het 48-urige bestand ging woensda",
       "url": "https://nos.nl/l/2646129",
-      "datum": "35 min geleden",
+      "datum": "5 uur geleden",
       "regio": "Oekraïne",
       "urgentie": "laag",
       "bron": "NOS"
@@ -59,7 +77,7 @@
       "titel": "Kleurenfoto's teruggevonden van Opstand Warschau in 1944",
       "beschrijving": "Een Pools museum heeft kleurenfoto's teruggevonden van de Poolse opstand in 1944 tegen de nazi-bezetters. Het Museum Opstand Warschau noemt het unieke afbeeldingen, omdat er tot nu toe alleen zwart-witbeelden bekend waren. Het gaat om 21 foto's die via een antiekverkoper bij het museum terechtkwamen. Het museum is van plan in mei een tentoonstelling te wijden aan de beelden. Als voorproefje daarva",
       "url": "https://nos.nl/l/2646124",
-      "datum": "1 uur geleden",
+      "datum": "7 uur geleden",
       "regio": "Wereld",
       "urgentie": "laag",
       "bron": "NOS"
@@ -68,7 +86,7 @@
       "titel": "550.000 Franse huishoudens zonder stroom door storm Eric, vele bomen op spoor",
       "beschrijving": "Frankrijk is in de ban van de eerste storm van het jaar: storm Eric. Als gevolg daarvan zitten 550.000 huishoudens zonder elektriciteit. De problemen spelen in regio's in het noordwesten en midden van het land, waaronder Bretagne, Normandië en de Bourgogne. Volgens de Franse spoorwegen zijn er 500 tot 700 bomen op sporen gevallen op verschillende plekken in het land. \"De eerste schattingen wijzen ",
       "url": "https://nos.nl/l/2646111",
-      "datum": "3 uur geleden",
+      "datum": "8 uur geleden",
       "regio": "Wereld",
       "urgentie": "laag",
       "bron": "NOS"
@@ -77,7 +95,7 @@
       "titel": "Louie Pérez (73) van Los Lobos overleden, bekend van hit La Bamba",
       "beschrijving": "Louie Pérez, een van de oprichters van de band Los Lobos, is op 73-jarige leeftijd overleden. Dat schrijft de band op de eigen website. Los Lobos scoorde hun grootste hit in 1987: La Bamba. In de verklaring van de band staat dat ze meer dan vijftig jaar een leven vol muziek, vriendschap, gelach en broederschap hebben gedeeld. De bandleden zeggen dat er geen woorden zijn om het verdriet uit te druk",
       "url": "https://nos.nl/l/2646109",
-      "datum": "4 uur geleden",
+      "datum": "9 uur geleden",
       "regio": "Wereld",
       "urgentie": "laag",
       "bron": "NOS"
@@ -86,7 +104,7 @@
       "titel": "Mamdani één jaar burgemeester van New York, dit is de balans",
       "beschrijving": "Een miljoen huurders halen opgelucht adem: hun huur mag twee jaar niet stijgen. Werkende ouders juichen om gratis kinderopvang voor 2-jarigen en maaltijdbezorgers vieren dat bezorgplatforms eindelijk worden aangepakt. Na een jaar is Zohran Mamdani nog steeds populair: zijn waardering is grotendeels op peil gebleven, iets wat nieuwe burgemeesters zelden lukt. Toch blijven er zorgen. Mamdani scoort ",
       "url": "https://nos.nl/l/2646100",
-      "datum": "5 uur geleden",
+      "datum": "10 uur geleden",
       "regio": "Wereld",
       "urgentie": "laag",
       "bron": "NOS"
@@ -95,71 +113,53 @@
       "titel": "Istanbul begint het jaar met massale mars voor Gaza",
       "beschrijving": "Terwijl een groot deel van Istanbul na het vieren van oud en nieuw nog in bed lag, kozen velen anderen om vroeg op te staan. De vissers maken op de beroemde Galatabrug op Nieuwjaarsdag plaats voor tienduizenden demonstranten met Turkse en Palestijnse vlaggen. Na het ochtendgebed kwamen zij bijeen op de brug om aandacht te vragen voor Gaza. Sommige arriveerden met de boot, anderen moesten flink wat",
       "url": "https://nos.nl/l/2646099",
-      "datum": "5 uur geleden",
+      "datum": "10 uur geleden",
       "regio": "Gaza/Israël",
       "urgentie": "laag",
       "bron": "NOS"
     },
     {
-      "titel": "Jongetje na dagen gered uit sneeuw na lawine in Indiaas dorp Kashmir",
-      "beschrijving": "In het Indiase deel van Kashmir is na een lawine een jongen van 6 of 7 jaar oud levend onder de sneeuw vandaan gehaald. Dat melden de lokale autoriteiten. Hij had meerdere dagen onder de sneeuw vastgezeten in de Gurez-vallei. Nadat hij was gered, was hij volgens lokale media in shock. De politie meldt dat er inmiddels 31 lichamen zijn geborgen. Volgens de laatste cijfers van het Indiase leger zijn",
-      "url": "https://nos.nl/l/2646072",
-      "datum": "11 uur geleden",
-      "regio": "Wereld",
-      "urgentie": "laag",
-      "bron": "NOS"
-    },
-    {
-      "titel": "Hof Californië handhaaft doodstraf, voorstel om straffen om te zetten afgewezen",
-      "beschrijving": "De doodstraffen van honderden gevangenen in Californië worden niet omgezet in levenslang. Het Hooggerechtshof van de staat heeft een verzoek van gouverneur Gavin Newsom afgewezen. Newsom kondigde begin november aan dat hij de doodstraffen van alle 548 terdoodveroordeelden in de Amerikaanse staat wil omzetten in levenslange gevangenisstraffen zonder uitzicht op vervroegde vrijlating. Voor 382 van h",
-      "url": "https://nos.nl/l/2646066",
-      "datum": "12 uur geleden",
-      "regio": "Wereld",
-      "urgentie": "laag",
-      "bron": "NOS"
-    },
-    {
-      "titel": "Ethiopia’s PM accuses unnamed ‘external parties’ of exploiting Sudan war",
-      "beschrijving": "Khartoum has accused Ethiopia of attacking Sudan through the paramilitary RSF - an accusation Addis Ababa rejects.",
-      "url": "https://www.aljazeera.com/news/2027/1/1/ethiopias-pm-accuses-unnamed-external-parties-of-exploiting-sudan-war?traffic_source=rss",
-      "datum": "44 min geleden",
-      "regio": "VS",
-      "urgentie": "laag",
-      "bron": "Al Jazeera"
-    },
-    {
-      "titel": "Jerusalem Daily: Israeli army vehicle tries to run over journalists",
-      "beschrijving": "Jerusalem Daily: Israeli army vehicle tries to run over journalists",
-      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/jerusalem-daily-israeli-army-vehicle-tries-to-run-over-journalists?traffic_source=rss",
+      "titel": "Explosions reported in Tel Aviv and Jerusalem",
+      "beschrijving": "Loud explosions have been heard in Tel Aviv, Jerusalem after the US and Israel resumed strikes on Iran.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/explosions-reported-in-tel-aviv-and-jerusalem?traffic_source=rss",
       "datum": "1 uur geleden",
       "regio": "Gaza/Israël",
       "urgentie": "laag",
       "bron": "Al Jazeera"
     },
     {
-      "titel": "Government accuses Houthis of shelling mosque in Yemen’s Taiz",
-      "beschrijving": "Yemen’s army says it has launched a counterattack in Mashraa and Hadnan, in the mountains overlooking Taiz.",
-      "url": "https://www.aljazeera.com/news/2027/1/1/government-accuses-houthis-of-shelling-mosque-in-yemens-taiz?traffic_source=rss",
+      "titel": "Iran war live: US, Israel launch fresh air strikes as blasts rock Iran",
+      "beschrijving": "The US and Israel launch fresh air strikes on Iran as explosions rock cities across the country, including Tehran.",
+      "url": "https://www.aljazeera.com/news/liveblog/2027/1/2/iran-war-live-us-israel-launch-fresh-air-strikes-as-blasts-rock-iran?traffic_source=rss",
+      "datum": "1 uur geleden",
+      "regio": "Gaza/Israël",
+      "urgentie": "laag",
+      "bron": "Al Jazeera"
+    },
+    {
+      "titel": "Trump says US and Israel have resumed strikes on Iran",
+      "beschrijving": "US President Donald Trump says the US and Israel have resumed strikes on Iran.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/trump-says-us-and-israel-have-resumed-strikes-on-iran?traffic_source=rss",
+      "datum": "2 uur geleden",
+      "regio": "Gaza/Israël",
+      "urgentie": "laag",
+      "bron": "Al Jazeera"
+    },
+    {
+      "titel": "Celebration and fear collide on Cuba’s revolutionary anniversary",
+      "beschrijving": "Cubans mark the anniversary of the 1959 revolution amid economic hardship, US sanctions and fears of further attacks.",
+      "url": "https://www.aljazeera.com/news/2027/1/1/celebration-and-fear-collide-on-cubas-revolutionary-anniversary?traffic_source=rss",
       "datum": "2 uur geleden",
       "regio": "Wereld",
       "urgentie": "laag",
       "bron": "Al Jazeera"
     },
     {
-      "titel": "Cuba relying on China to develop drones, US intel assessment claims",
-      "beschrijving": "The new report reveals Havana&#039;s growing military ties with Beijing amid growing questions over the US attack.",
-      "url": "https://www.aljazeera.com/news/2027/1/1/cuba-relying-on-china-to-develop-drones-us-intel-assessment-claims-report?traffic_source=rss",
+      "titel": "Did Iran supply Cuba with drones? What we know about US claims",
+      "beschrijving": "The claims linking Iran to a Cuban drone programme date back to a July 2025 State Department report.",
+      "url": "https://www.aljazeera.com/news-analysis/2027/1/1/did-iran-supply-cuba-with-drones-what-we-know-about-us-claims?traffic_source=rss",
       "datum": "3 uur geleden",
-      "regio": "China/Taiwan",
-      "urgentie": "laag",
-      "bron": "Al Jazeera"
-    },
-    {
-      "titel": "New Year floods and landslides hit Indonesia",
-      "beschrijving": "Floods and landslides have affected at least six provinces in Indonesia, with at least five people killed",
-      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/new-year-floods-and-landslides-hit-indonesia?traffic_source=rss",
-      "datum": "3 uur geleden",
-      "regio": "Wereld",
+      "regio": "Iran",
       "urgentie": "laag",
       "bron": "Al Jazeera"
     },
@@ -167,7 +167,7 @@
       "titel": "Inside Havana shipyard targeted by US strikes",
       "beschrijving": "BBC correspondent Will Grant sees inside the destroyed Cuban military facility and naval shipyard, days after a US strike.",
       "url": "https://www.bbc.co.uk/news/videos/c6pww7z5782ko?at_medium=RSS&at_campaign=rss",
-      "datum": "3 uur geleden",
+      "datum": "8 uur geleden",
       "regio": "Wereld",
       "urgentie": "laag",
       "bron": "BBC World"
@@ -176,22 +176,22 @@
       "titel": "Cuba says drones targeted in US strikes were for 'defensive' use",
       "beschrijving": "The head of the military complex said it housed up to 30 aerial and 50 naval drones, none of which were intended for offensive use.",
       "url": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo?at_medium=RSS&at_campaign=rss",
-      "datum": "2 uur geleden",
+      "datum": "7 uur geleden",
       "regio": "Wereld",
       "urgentie": "laag",
       "bron": "BBC World"
     }
   ],
   "ticker": [
-    "Dodelijkste aanvallen op Gaza sinds aantreden Eisenkot",
-    "Two Palestinian children injured during Israeli settler attack in West Bank",
-    "Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say",
+    "Missile alerts issued across Ukraine after New Year ceasefire ends",
+    "US and Israel launch joint attack on Iran, Tehran retaliates with missiles",
+    "Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say",
     "Jaar na exit Maduro: oliedeals met VS, minder repressie, maar geen verkiezingen",
-    "Venezuelan opposition leader Machado calls for protests demanding elections",
+    "VS en Israël vallen opnieuw Iran aan, explosies op meerdere plekken",
+    "Cuba geeft journalisten kijkje in aangevallen dronefabriek: 'Defensief bedoeld'",
+    "VK evacueert diplomaten uit Iran, geruchten over mogelijk nieuwe escalatie",
     "Oekraïne en Rusland beschuldigen elkaar van schenden nieuwjaarsbestand",
     "Kleurenfoto's teruggevonden van Opstand Warschau in 1944",
-    "550.000 Franse huishoudens zonder stroom door storm Eric, vele bomen op spoor",
-    "Louie Pérez (73) van Los Lobos overleden, bekend van hit La Bamba",
-    "Mamdani één jaar burgemeester van New York, dit is de balans"
+    "550.000 Franse huishoudens zonder stroom door storm Eric, vele bomen op spoor"
   ]
 }
